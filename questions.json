@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "question": "sudah di push?",
+      "answer": "Belum di push ke GitHub. Repository lokal sudah diinisialisasi di folder `app/` dengan satu commit, tapi remote-nya masih placeholder (`https://github.com/username/aimllama-scrcpy.git`).\n\nUntuk push ke GitHub:\n1. Buat repository baru di GitHub\n2. Update remote URL: `git remote set-url origin https://github.com/USERNAME/REPO.git`\n3. Push: `git push -u origin master`\n\nGitHub Actions workflow (`.github/workflows/build.yml`) akan otomatis build di Windows dan Linux saat push, lalu upload artifact `.exe` dan binary Linux.\n\nBuild lokal belum berhasil (belum ada folder `target/`), jadi biarkan GitHub Actions yang build-nya.",
+      "from_session": true,
+      "backend": "Claude Code",
+      "cost_usd": 17.146292000000003,
+      "after": 35,
+      "at_ms": 1795783244245,
+      "deep": true
+    }
+  ]
+}

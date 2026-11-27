@@ -41,7 +41,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: aimllama-scrcpy-windows
+          name: scrcpy-modern-ui-windows
           path: app/target/release/aimllama-scrcpy.exe
           retention-days: 7
 

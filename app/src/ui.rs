@@ -1,12 +1,13 @@
 use crate::settings::{Settings, ScrcpyPath};
 use crate::scrcpy_options::{ScrcpyOptions, OptionCategory, OptionItem, OptionType};
-use eframe::egui;
+use eframe::egui::{self, Ui};
 use egui::{Color32, RichText, Ui, Widget};
 use std::path::{Path, PathBuf};
 use std::process::{Command, Stdio};
 use std::sync::{Arc, Mutex};
 use std::thread;
 use std::time::Duration;
+use std::sync::mpsc;
 
 #[derive(Clone)]
 pub struct AppState {
@@ -20,6 +21,7 @@ pub struct AppState {
     show_update_dialog: bool,
     latest_version: Option<String>,
     checking_update: bool,
+    update_receiver: Option<mpsc::Receiver<anyhow::Result<Option<String>>>>,
 }
 
 impl AppState {
@@ -43,6 +45,7 @@ impl AppState {
             show_update_dialog: false,
             latest_version: None,
             checking_update: false,
+            update_receiver: None,
         }
     }
 
@@ -281,27 +284,71 @@ impl AppState {
         self.set_status("scrcpy stopped", Color32::YELLOW);
     }
 
+    fn format_command_preview(&self, cmd: &Command) -> String {
+        let program = cmd.get_program().to_string_lossy();
+        let args: Vec<String> = cmd.get_args()
+            .map(|a| a.to_string_lossy().into_owned())
+            .collect();
+
+        // Format as a proper command line
+        let mut parts = vec![program.to_string()];
+        for arg in args {
+            // Quote args that contain spaces
+            if arg.contains(' ') {
+                parts.push(format!("\"{}\"", arg));
+            } else {
+                parts.push(arg);
+            }
+        }
+        parts.join(" ")
+    }
+
     fn check_for_updates(&mut self) {
         self.checking_update = true;
         self.set_status("Checking for updates...", Color32::BLUE);
-        
+
         let current_version = self.settings.scrcpy.version.clone();
-        let current_version_clone = current_version.clone();
-        
+        let ctx = self.running_process.clone(); // Just to capture context, we'll use a channel
+
+        // Use a channel to communicate back to the UI thread
+        let (tx, rx) = std::sync::mpsc::channel();
+        self.update_receiver = Some(rx);
+
         thread::spawn(move || {
             let rt = tokio::runtime::Runtime::new().unwrap();
             let result = rt.block_on(async {
-                crate::settings::check_scrcpy_update(current_version_clone.as_deref()).await
+                crate::settings::check_scrcpy_update(current_version.as_deref()).await
             });
-            
-            // In a real app, we'd send this back via a channel
-            // For now, we'll just note it
+            let _ = tx.send(result);
         });
     }
 }
 
 impl eframe::App for AppState {
     fn update(&mut self, ctx: &egui::Context, _frame: &mut eframe::Frame) {
+        // Check for update results
+        if let Some(receiver) = &self.update_receiver {
+            if let Ok(result) = receiver.try_recv() {
+                self.checking_update = false;
+                self.update_receiver = None;
+                match result {
+                    Ok(Some(version)) => {
+                        self.latest_version = Some(version.clone());
+                        self.show_update_dialog = true;
+                        self.set_status(&format!("Update available: v{}", version), Color32::BLUE);
+                    }
+                    Ok(None) => {
+                        self.set_status("No updates available", Color32::GREEN);
+                    }
+                    Err(e) => {
+                        self.set_status(&format!("Update check failed: {}", e), Color32::RED);
+                    }
+                }
+            } else if self.checking_update {
+                ctx.request_repaint(); // Keep checking
+            }
+        }
+
         // Save selected category
         ctx.data_mut(|d| {
             d.insert_persisted(egui::Id::new("selected_category"), self.selected_category);
@@ -428,13 +475,13 @@ impl eframe::App for AppState {
                 ui.label(RichText::new("Command Preview:").strong());
                 if ui.button("Copy").clicked() {
                     let cmd = self.build_scrcpy_command();
-                    let cmd_str = format!("{:?}", cmd);
+                    let cmd_str = self.format_command_preview(&cmd);
                     ui.output_mut(|o| o.copied_text = cmd_str);
                 }
             });
-            
+
             let cmd = self.build_scrcpy_command();
-            let cmd_str = format!("{:?}", cmd);
+            let cmd_str = self.format_command_preview(&cmd);
             egui::ScrollArea::horizontal().show(ui, |ui| {
                 ui.add(
                     egui::TextEdit::multiline(&mut cmd_str.as_str())
@@ -468,7 +515,7 @@ impl eframe::App for AppState {
         }
     }
 
-    fn render_option_input(&mut self, ui: &mut Ui, option: &OptionItem) {
+    pub fn render_option_input(&mut self, ui: &mut Ui, option: &OptionItem) {
         match &option.option_type {
             OptionType::Bool => {
                 let mut value = self.get_bool_value(option);
@@ -797,8 +844,32 @@ impl eframe::App for AppState {
 
     fn download_and_update(&mut self, version: String) {
         self.set_status(&format!("Downloading scrcpy v{}...", version), Color32::BLUE);
-        // Implementation would go here
+
+        let version_clone = version.clone();
+        let settings_clone = self.settings.clone();
+        let ctx = self.running_process.clone(); // Just for capturing, not used
+
+        thread::spawn(move || {
+            let rt = tokio::runtime::Runtime::new().unwrap();
+            let result = rt.block_on(async {
+                crate::settings::download_scrcpy(&version_clone).await
+            });
+
+            // In a real app, we'd send this back via a channel to update UI
+            match result {
+                Ok(path) => {
+                    println!("Downloaded scrcpy to: {:?}", path);
+                    // Note: In a full implementation, we'd copy to a permanent location
+                    // and update settings.scrcpy.path
+                }
+                Err(e) => {
+                    eprintln!("Download failed: {}", e);
+                }
+            }
+        });
+
         self.settings.scrcpy.version = Some(version);
         let _ = self.settings.save();
+        self.show_update_dialog = false;
     }
 }

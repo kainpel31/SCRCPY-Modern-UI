@@ -18,7 +18,7 @@ fn main() -> eframe::Result<()> {
         viewport: egui::ViewportBuilder::default()
             .with_inner_size([1000.0, 700.0])
             .with_min_inner_size([800.0, 600.0])
-            .with_title("Aimllama Scrcpy Frontend"),
+            .with_title("SCRCPY Modern UI"),
         ..Default::default()
     };
 

@@ -3,6 +3,7 @@ use std::path::{Path, PathBuf};
 use std::process::Command;
 use dirs;
 use which::which;
+use std::fs;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Settings {
@@ -245,6 +246,15 @@ impl Settings {
 }
 
 fn find_scrcpy() -> Option<PathBuf> {
+    // First check our managed bin directory
+    if let Some(config_dir) = dirs::config_dir() {
+        let bin_dir = config_dir.join("aimllama-scrcpy").join("bin");
+        let latest_path = bin_dir.join("scrcpy.exe");
+        if latest_path.exists() {
+            return Some(latest_path);
+        }
+    }
+    // Fall back to PATH
     which("scrcpy").ok()
 }
 
@@ -277,33 +287,51 @@ pub async fn download_scrcpy(version: &str) -> anyhow::Result<PathBuf> {
         "https://github.com/Genymobile/scrcpy/releases/download/v{}/scrcpy-win64-v{}.zip",
         version, version
     );
-    
+
     let client = reqwest::Client::new();
     let response = client.get(&url).send().await?;
     let bytes = response.bytes().await?;
-    
+
     let temp_dir = std::env::temp_dir().join("aimllama-scrcpy-update");
     std::fs::create_dir_all(&temp_dir)?;
     let zip_path = temp_dir.join(format!("scrcpy-{}.zip", version));
     std::fs::write(&zip_path, bytes)?;
-    
+
     // Extract zip
     let output_dir = temp_dir.join(format!("scrcpy-{}", version));
     if output_dir.exists() {
         std::fs::remove_dir_all(&output_dir)?;
     }
-    
+
     let file = std::fs::File::open(&zip_path)?;
     let mut archive = zip::ZipArchive::new(file)?;
     archive.extract(&output_dir)?;
-    
+
     // Find scrcpy.exe
+    let mut scrcpy_exe_path = None;
     for entry in walkdir::WalkDir::new(&output_dir) {
         let entry = entry?;
         if entry.file_name().to_string_lossy().to_lowercase() == "scrcpy.exe" {
-            return Ok(entry.path().to_path_buf());
+            scrcpy_exe_path = Some(entry.path().to_path_buf());
+            break;
         }
     }
-    
-    anyhow::bail!("scrcpy.exe not found in extracted archive")
+
+    let scrcpy_exe_path = scrcpy_exe_path.ok_or_else(|| anyhow::anyhow!("scrcpy.exe not found in extracted archive"))?;
+
+    // Copy to a permanent location in config dir
+    let config_dir = dirs::config_dir()
+        .unwrap_or_else(|| PathBuf::from("."))
+        .join("aimllama-scrcpy")
+        .join("bin");
+    std::fs::create_dir_all(&config_dir)?;
+
+    let target_path = config_dir.join(format!("scrcpy-v{}.exe", version));
+    std::fs::copy(&scrcpy_exe_path, &target_path)?;
+
+    // Also create/update a "latest" symlink/copy
+    let latest_path = config_dir.join("scrcpy.exe");
+    std::fs::copy(&scrcpy_exe_path, &latest_path)?;
+
+    Ok(latest_path)
 }
