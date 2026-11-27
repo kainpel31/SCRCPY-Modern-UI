@@ -1,0 +1,1272 @@
+{
+  "id": "ev_f217bc665cd5563df1abd914be52fa787a8bab5f9e92851a34a10d40ca508b44",
+  "subject": {
+    "kind": "pe",
+    "sha256": "ed7869ce32f9c393e4ebd08e6f430e5aea56d684cde1ceb0e34d43b56c7a466f",
+    "name": "aimllama.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "start"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x140a61765",
+        "references": [
+          {
+            "from": "0x1409dd473",
+            "function": "sub_1409da280"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Start the phone's AOA (privileged injection) server from this PC using the token from `aimllama link`, and hold it up until Enter/Ctrl-C"
+      },
+      {
+        "address": "0x140a618ab",
+        "references": [
+          {
+            "from": "0x1409df81b",
+            "function": "sub_1409da280"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Start mirroring"
+      },
+      {
+        "address": "0x140a67258",
+        "references": [
+          {
+            "from": "0x1402244ff",
+            "function": "sub_1402244d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Restart"
+      },
+      {
+        "address": "0x140a6725f",
+        "references": [
+          {
+            "from": "0x140224541",
+            "function": "sub_1402244d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "restart the session on THIS device — server, sockets, video"
+      },
+      {
+        "address": "0x140a6747e",
+        "references": [
+          {
+            "from": "0x1402756a0",
+            "function": "sub_1402754e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "downloads the new setup, checks it, and runs it — Aimllama restarts on the new version"
+      },
+      {
+        "address": "0x140a67b02",
+        "references": [
+          {
+            "from": "0x14027d61f",
+            "function": "sub_14027d320"
+          }
+        ],
+        "section": ".rdata",
+        "text": "starting layout ready"
+      },
+      {
+        "address": "0x140a67f59",
+        "references": [
+          {
+            "from": "0x14025bb0a",
+            "function": "sub_14025b430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "over Wi-Fi, drops the rate by itself when frames start queueing; the link readout shows how far behind"
+      },
+      {
+        "address": "0x140a6826d",
+        "references": [
+          {
+            "from": "0x14025d03b",
+            "function": "sub_14025b430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "takes effect the next time Aimllama starts"
+      },
+      {
+        "address": "0x140a69928",
+        "references": [
+          {
+            "from": "0x140186370",
+            "function": "sub_1401813a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Stream restarted at {} Mbit/s"
+      },
+      {
+        "address": "0x140a699f7",
+        "references": [],
+        "section": ".rdata",
+        "text": "PC-hosted AOA not started: "
+      },
+      {
+        "address": "0x140a69a18",
+        "references": [
+          {
+            "from": "0x1400bb71d",
+            "function": "sub_1400bb4b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "phone overlay started — it takes over if the PC goes"
+      },
+      {
+        "address": "0x140a69a71",
+        "references": [],
+        "section": ".rdata",
+        "text": "phone overlay not started: "
+      },
+      {
+        "address": "0x140a6a010",
+        "references": [
+          {
+            "from": "0x1402c0c72",
+            "function": "sub_1402c09b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "nothing to start without a linked phoneOn the phone: Developer options → Wireless debugging → Pair device with QR code, then scan this.\tНа телефоне: Для разработчиков → Отладка по Wi-Fi → Подключить устройство с помощью QR-кода, затем отсканируйте этот код.\nPaired with {} — connecting…\tСопряжено с {} — подключение…\nConnected over Wi-Fi ({}). Tap LINK on the phone to finish.\tПодключено по Wi-Fi ({}). Нажмите LINK на телефоне, чтобы завершить.\nConnected and linked. Press Done to play.\tПодключено и связано. Нажмите «Готово», чтобы играть.\nConnected over Wi-Fi ({}). The phone appears in the list above.\tПодключено по Wi-Fi ({}). Телефон появится в списке выше.\nNo pairing request seen in three minutes. Check both are on the same Wi-Fi, or use the code below.\tЗа три минуты запроса на сопряжение не было. Проверьте, что оба устройства в одной сети Wi-Fi, или используйте код ниже.\nadb pair refused: {}\tadb pair отклонён: {}\nPaired with {}, but its connect port never showed up on mDNS. Type the IP address & port from the Wireless debugging screen below.\tСопряжено с {}, но его порт подключения так и не появился в mDNS. Введите IP-адрес и порт с экрана «Отладка по Wi-Fi» ниже.\nEnter the IP address & port and the six-digit code the phone shows.\tВведите IP-адрес и порт и шестизначный код, который показывает телефон.\nPairing failed: {}\tСопряжение не удалось: {}\nConnect failed: {}\tПодключение не удалось: {}\ncould not read the log: {}\tне удалось прочитать лог: {}\ncould not stage the log: {}\tне удалось подготовить лог: {}\nthe log is too big to send — try again after a shorter session\tлог слишком большой — попробуйте снова после более короткой сессии\ntoo many reports from this network — wait an hour\tслишком много отчётов из этой сети — подождите час\ncurl is missing — Windows 10 1803 or newer has it\tнет curl — он есть в Windows 10 1803 и новее\naimllama.com answered {}\taimllama.com ответил {}\nversion check failed (curl exit {})\tпроверка версии не удалась (код curl {})\nversion.json is missing version/url\tв version.json нет version/url\nthis copy was not installed by the setup - get the new one from the site\tэта копия установлена не через установщик - скачайте новую с сайта\ndownload failed (curl exit {})\tзагрузка не удалась (код curl {})\ndownloaded file did not match its published hash — not installed\tскачанный файл не совпал с опубликованным хешем — не установлено\ncould not start the installer: {}\tне удалось запустить установщик: {}\nsound and picture are saved separately in {}\tзвук и изображение сохранены отдельно в {}\ncould not finish the file: {}\tне удалось завершить файл: {}\nUndone: {}\tОтменено: {}\nRedone: {}\tПовторено: {}\nTHIS GAME · F1 F2 F3 swap\tЭТА ИГРА · F1 F2 F3 смена\nLayouts\tРаскладки\nneeds Pro\tнужен Pro\nmore layouts for every game\tбольше раскладок для каждой игры\nMore layouts\tБольше раскладок\nthe layout you are editing\tраскладка, которую вы редактируете\nedit layout {} — {}\tредактировать раскладку {} — {}\nsave or revert first — switching reloads from the file\tсначала сохраните или откатите — переключение загружает из файла\nempty\tпусто\nstart one from a template below\tначните с шаблона ниже\nOver the limit\tСверх лимита\nnot offered in play\tне показывается в игре\nNew\tНовая\nfrom a template\tиз шаблона\nstart a NEW numbered layout from this template\tсоздать НОВУЮ нумерованную раскладку из этого шаблона\nmade {}\tсоздана {}\nThis layout\tЭта раскладка\nname this layout\tназовите эту раскладку\nDuplicate\tДублировать\ncopy this layout into the next free slot and edit the copy\tскопировать раскладку в следующий свободный слот и редактировать копию\nsave or revert first\tсначала сохраните или откатите\ncopied to {}\tскопировано в {}\nShare\tПоделиться\nas a code\tкодом\ncopy the whole layout as one pasteable string\tскопировать всю раскладку одной строкой для вставки\ncopied · characters: {}\tскопировано · символов: {}\nreplace this layout with the code in the box\tзаменить эту раскладку кодом из поля\nloaded · keys: {}\tзагружено · клавиш: {}\nloaded · keys: {} — made for {}\tзагружено · клавиш: {} — сделано для {}\npaste a code here\tвставьте код сюда\nDelete\tУдалить\nremove th"
+      },
+      {
+        "address": "0x140a9a58e",
+        "references": [
+          {
+            "from": "0x1400fa672",
+            "function": "sub_1400fa640"
+          }
+        ],
+        "section": ".rdata",
+        "text": "could not start the installer: {}"
+      },
+      {
+        "address": "0x140a9a999",
+        "references": [],
+        "section": ".rdata",
+        "text": "could not start "
+      },
+      {
+        "address": "0x140a9cbeb",
+        "references": [
+          {
+            "from": "0x1401dec98",
+            "function": "sub_1401de9f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "click where the swipe starts"
+      },
+      {
+        "address": "0x140a9cdbb",
+        "references": [
+          {
+            "from": "0x14021b99d",
+            "function": "sub_14021b8f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "start a NEW numbered layout from this template"
+      },
+      {
+        "address": "0x140a9dfdd",
+        "references": [
+          {
+            "from": "0x14015ed7d",
+            "function": "sub_14015bcc0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Wi-Fi was queueing frames ({} ms behind) — restarted at {} Mbit/s"
+      },
+      {
+        "address": "0x140a9e302",
+        "references": [
+          {
+            "from": "0x140161ef3",
+            "function": "sub_14015bcc0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Could not start recording"
+      },
+      {
+        "address": "0x140a9e954",
+        "references": [
+          {
+            "from": "0x14010c470",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "starting session (tap injection)"
+      },
+      {
+        "address": "0x140a9ecab",
+        "references": [
+          {
+            "from": "0x140110ea6",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "(phone overlay not started on hand-back: "
+      },
+      {
+        "address": "0x140a9ef28",
+        "references": [
+          {
+            "from": "0x1400bd36e",
+            "function": "sub_1400bc0b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "display rotated and settled — restarting on the new geometry"
+      },
+      {
+        "address": "0x140a9fd6d",
+        "references": [],
+        "section": ".rdata",
+        "text": ") — not starting the server\n"
+      },
+      {
+        "address": "0x140a9fe71",
+        "references": [],
+        "section": ".rdata",
+        "text": "AOA server exited at startup ("
+      },
+      {
+        "address": "0x140a9fea9",
+        "references": [
+          {
+            "from": "0x14012340a",
+            "function": "sub_1401224a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "AOA server did not start listening within 8s"
+      },
+      {
+        "address": "0x140aa1e98",
+        "references": [
+          {
+            "from": "0x1400ec6d1",
+            "function": "sub_1400ebc40"
+          }
+        ],
+        "section": ".rdata",
+        "text": "copy-movflags+faststart"
+      },
+      {
+        "address": "0x140aa1f60",
+        "references": [
+          {
+            "from": "0x140172940",
+            "function": "sub_1401724b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "starting the video recorder — is ffmpeg on PATH?s16le-ar48000-ac-c:aaac"
+      },
+      {
+        "address": "0x140aa2080",
+        "references": [
+          {
+            "from": "0x14017319a",
+            "function": "sub_1401724b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "recording started"
+      },
+      {
+        "address": "0x140aa322b",
+        "references": [
+          {
+            "from": "0x1400f9e82",
+            "function": "sub_1400f91f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "/NORESTART"
+      },
+      {
+        "address": "0x140aa33f5",
+        "references": [
+          {
+            "from": "0x1402c2c13",
+            "function": "sub_1402c29d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "6[update] installer started - Aimllama will restart on "
+      },
+      {
+        "address": "0x140aa3a7c",
+        "references": [
+          {
+            "from": "0x1400bbcaa",
+            "function": "sub_1400bb8b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "start-foreground-service"
+      },
+      {
+        "address": "0x140aa3fac",
+        "references": [],
+        "section": ".rdata",
+        "text": "() — `start` will open a mirror window\n"
+      },
+      {
+        "address": "0x140aa3fd6",
+        "references": [
+          {
+            "from": "0x1402c4dce",
+            "function": "sub_1402c4930"
+          }
+        ],
+        "section": ".rdata",
+        "text": "[--] scrcpy-server not found — install scrcpy or set $AIMLLAMA_SCRCPY_SERVER; `start` runs headless until then\n"
+      },
+      {
+        "address": "0x140aa4162",
+        "references": [
+          {
+            "from": "0x14012ec0f",
+            "function": "sub_14012c270"
+          }
+        ],
+        "section": ".rdata",
+        "text": "starting audio output"
+      },
+      {
+        "address": "0x140aa4427",
+        "references": [],
+        "section": ".rdata",
+        "text": "9' never appeared — did the server start? version match?"
+      },
+      {
+        "address": "0x140aa4954",
+        "references": [
+          {
+            "from": "0x1401253ff",
+            "function": "sub_1401240a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "starting scrcpy-server"
+      },
+      {
+        "address": "0x140aa496a",
+        "references": [
+          {
+            "from": "0x140125dcf",
+            "function": "sub_1401240a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "asking the phone to start the game"
+      },
+      {
+        "address": "0x140aaa371",
+        "references": [],
+        "section": ".rdata",
+        "text": ": session starts failed in a row — not retrying by itself"
+      },
+      {
+        "address": "0x140aaa3ad",
+        "references": [
+          {
+            "from": "0x1409d48bc",
+            "function": "sub_1409d2f70"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Could not start a session with the phone. Replug it or check Wi-Fi, then Launch again."
+      },
+      {
+        "address": "0x140c01822",
+        "references": [
+          {
+            "from": "0x140207808",
+            "function": "sub_1402063e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "start one from a template below"
+      },
+      {
+        "address": "0x140c022b8",
+        "references": [
+          {
+            "from": "0x1401d703e",
+            "function": "sub_1401d69b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Click where the swipe starts…"
+      },
+      {
+        "address": "0x140c022fb",
+        "references": [
+          {
+            "from": "0x1401d7089",
+            "function": "sub_1401d69b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "two clicks: start, then end. Wheel up swipes this way."
+      },
+      {
+        "address": "0x140c02379",
+        "references": [
+          {
+            "from": "0x1401d74f0",
+            "function": "sub_1401d69b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Click where it starts…"
+      },
+      {
+        "address": "0x140c032d9",
+        "references": [
+          {
+            "from": "0x14025c573",
+            "function": "sub_14025b430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Start a game to switch it on for that game."
+      },
+      {
+        "address": "0x140c0b18c",
+        "references": [
+          {
+            "from": "0x1402ba7ea",
+            "function": "sub_1402ba170"
+          }
+        ],
+        "section": ".rdata",
+        "text": "UnexpectedRestartOfDataChunkSequence"
+      },
+      {
+        "address": "0x140c0c99d",
+        "references": [
+          {
+            "from": "0x140c0c9c0",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "a YAML tag starting with '!'"
+      },
+      {
+        "address": "0x140c0d296",
+        "references": [
+          {
+            "from": "0x14015e1b9",
+            "function": "sub_14015bcc0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "mouse_middlepad_apad_bpad_xpad_ypad_lbpad_rbpad_ltpad_rtpad_lspad_rspad_startpad_select"
+      },
+      {
+        "address": "0x140c10044",
+        "references": [
+          {
+            "from": "0x140a4f47f",
+            "function": "sub_140a4ca90"
+          }
+        ],
+        "section": ".rdata",
+        "text": "vkCmdSetPrimitiveRestartEnable"
+      },
+      {
+        "address": "0x140c13be0",
+        "references": [
+          {
+            "from": "0x140a0b2d2",
+            "function": "sub_140a0b2c0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Unable to load cmd_set_primitive_restart_enable"
+      },
+      {
+        "address": "0x140c1b579",
+        "references": [],
+        "section": ".rdata",
+        "text": "start byte index "
+      },
+      {
+        "address": "0x140c1b656",
+        "references": [],
+        "section": ".rdata",
+        "text": "byte range starts at "
+      },
+      {
+        "address": "0x140c1b67d",
+        "references": [],
+        "section": ".rdata",
+        "text": "start byte index "
+      },
+      {
+        "address": "0x140c1b820",
+        "references": [],
+        "section": ".rdata",
+        "text": "slice index starts at "
+      },
+      {
+        "address": "0x140c1b848",
+        "references": [],
+        "section": ".rdata",
+        "text": "range start index "
+      },
+      {
+        "address": "0x140c2aa70",
+        "references": [
+          {
+            "from": "0x1403d039c",
+            "function": "sub_1403d0230"
+          }
+        ],
+        "section": ".rdata",
+        "text": "assertion failed: self.is_char_boundary(start)"
+      },
+      {
+        "address": "0x140c2c0a0",
+        "references": [
+          {
+            "from": "0x1403aaab3",
+            "function": "sub_1403aa9a0"
+          },
+          {
+            "from": "0x1403d0382",
+            "function": "sub_1403d0230"
+          }
+        ],
+        "section": ".rdata",
+        "text": "assertion failed: char_range.start <= char_range.endC:\\Users\\windows\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\egui-0.27.2\\src\\text_selection\\text_cursor_state.rs"
+      },
+      {
+        "address": "0x140d8d8b3",
+        "references": [
+          {
+            "from": "0x140444a89",
+            "function": "sub_1404427c0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "glPrimitiveRestartIndex"
+      },
+      {
+        "address": "0x140d9267f",
+        "references": [
+          {
+            "from": "0x14048ec7c",
+            "function": "sub_14048e780"
+          },
+          {
+            "from": "0x1404a136d",
+            "function": "sub_14049d4f0"
+          },
+          {
+            "from": "0x1404a262c",
+            "function": "sub_14049d4f0"
+          },
+          {
+            "from": "0x1404a2a70",
+            "function": "sub_1404a2820"
+          }
+        ],
+        "section": ".rdata",
+        "text": "internal error: entered unreachable code: Emitting has already started!C:\\Users\\windows\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\naga-0.19.2\\src\\proc\\emitter.rs"
+      },
+      {
+        "address": "0x140d95998",
+        "references": [
+          {
+            "from": "0x140470822",
+            "function": "sub_14046fe50"
+          }
+        ],
+        "section": ".rdata",
+        "text": "+Identifier starts with a reserved prefix: '"
+      },
+      {
+        "address": "0x140d99b18",
+        "references": [
+          {
+            "from": "0x1404ed0a0",
+            "function": "sub_1404ecf70"
+          }
+        ],
+        "section": ".rdata",
+        "text": "internal error: entered unreachable code: Handles are populated at start"
+      },
+      {
+        "address": "0x140d9a3a7",
+        "references": [
+          {
+            "from": "0x1404ac29f",
+            "function": "sub_1404ab520"
+          }
+        ],
+        "section": ".rdata",
+        "text": "assertion failed: inner.start <= inner.end"
+      },
+      {
+        "address": "0x140da076c",
+        "references": [
+          {
+            "from": "0x140529cf0",
+            "function": "sub_140529c90"
+          }
+        ],
+        "section": ".rdata",
+        "text": "limits are exceededBadZlibHeaderInsufficientInputInvalidBlockTypeInvalidUncompressedBlockLengthInvalidHlitInvalidHdistInvalidCodeLengthRepeatBadCodeLengthHuffmanTreeBadLiteralLengthHuffmanTreeBadDistanceHuffmanTreeInvalidLiteralLengthCodeInvalidDistanceCodeInputStartsWithRunDistanceTooFarBackWrongChecksumExtraInput"
+      },
+      {
+        "address": "0x140da0ec6",
+        "references": [],
+        "section": ".rdata",
+        "text": "Unexpected restart of "
+      },
+      {
+        "address": "0x140da55bd",
+        "references": [
+          {
+            "from": "0x14053fef7",
+            "function": "sub_14053fe40"
+          }
+        ],
+        "section": ".rdata",
+        "text": "min_start is DEAD, but max_start is not"
+      },
+      {
+        "address": "0x140da55e4",
+        "references": [
+          {
+            "from": "0x1405400a2",
+            "function": "sub_14053fe40"
+          }
+        ],
+        "section": ".rdata",
+        "text": "max_start should not be greater than max"
+      },
+      {
+        "address": "0x140da5682",
+        "references": [
+          {
+            "from": "0x14054000d",
+            "function": "sub_14053fe40"
+          }
+        ],
+        "section": ".rdata",
+        "text": "min_accel should not be greater than min_start"
+      },
+      {
+        "address": "0x140da56b0",
+        "references": [
+          {
+            "from": "0x14054003c",
+            "function": "sub_14053fe40"
+          }
+        ],
+        "section": ".rdata",
+        "text": "min_match should not be greater than min_start"
+      },
+      {
+        "address": "0x140da570c",
+        "references": [
+          {
+            "from": "0x14053ffbd",
+            "function": "sub_14053fe40"
+          }
+        ],
+        "section": ".rdata",
+        "text": "quit_id should not be greater than min_start"
+      },
+      {
+        "address": "0x140da5790",
+        "references": [
+          {
+            "from": "0x14053ff68",
+            "function": "sub_14053fe40"
+          }
+        ],
+        "section": ".rdata",
+        "text": "min_start should not be greater than max_start"
+      },
+      {
+        "address": "0x140da581a",
+        "references": [
+          {
+            "from": "0x14053ff3d",
+            "function": "sub_14053fe40"
+          }
+        ],
+        "section": ".rdata",
+        "text": "max_start is DEAD, but min_start is not"
+      },
+      {
+        "address": "0x140da69a8",
+        "references": [
+          {
+            "from": "0x1405479fb",
+            "function": "sub_140547940"
+          }
+        ],
+        "section": ".rdata",
+        "text": "invalid start state"
+      },
+      {
+        "address": "0x140da6a09",
+        "references": [],
+        "section": ".rdata",
+        "text": "8 is both a start and a match state, which is not allowed"
+      },
+      {
+        "address": "0x140da6ec8",
+        "references": [
+          {
+            "from": "0x14054d8c4",
+            "function": "sub_14054d570"
+          },
+          {
+            "from": "0x14054d8fb",
+            "function": "sub_14054d570"
+          },
+          {
+            "from": "0x14055214d",
+            "function": "sub_140551bc0"
+          },
+          {
+            "from": "0x140552176",
+            "function": "sub_140551bc0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "must call 'start_pattern' first"
+      },
+      {
+        "address": "0x140da7228",
+        "references": [
+          {
+            "from": "0x140547a15",
+            "function": "sub_140547940"
+          }
+        ],
+        "section": ".rdata",
+        "text": "start states for each pattern enabled"
+      },
+      {
+        "address": "0x140da7d92",
+        "references": [
+          {
+            "from": "0x14055d1df",
+            "function": "sub_14055d0f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Acompiling DFA with start states exceeds pattern pattern limit of "
+      },
+      {
+        "address": "0x140da9982",
+        "references": [
+          {
+            "from": "0x140592a38",
+            "function": "sub_140592920"
+          }
+        ],
+        "section": ".rdata",
+        "text": "invalid character class range, the start must be <= the end"
+      },
+      {
+        "address": "0x140da9c2f",
+        "references": [
+          {
+            "from": "0x140592a23",
+            "function": "sub_140592920"
+          }
+        ],
+        "section": ".rdata",
+        "text": "invalid repetition count range, the start must be <= the end"
+      },
+      {
+        "address": "0x140da9d2c",
+        "references": [
+          {
+            "from": "0x140592c14",
+            "function": "sub_140592920"
+          }
+        ],
+        "section": ".rdata",
+        "text": "unrecognized special word boundary assertion, valid choices are: start, end, start-half or end-half"
+      },
+      {
+        "address": "0x140daa002",
+        "references": [
+          {
+            "from": "0x1409dd849",
+            "function": "sub_1409da280"
+          }
+        ],
+        "section": ".rdata",
+        "text": "StartEndStartLFEndLFStartCRLFEndCRLFWordAsciiWordAsciiNegateWordUnicodeWordUnicodeNegateWordStartAsciiWordEndAsciiWordStartUnicodeWordEndUnicodeWordStartHalfAsciiWordEndHalfAsciiWordStartHalfUnicodeWordEndHalfUnicode"
+      },
+      {
+        "address": "0x140db53ba",
+        "references": [
+          {
+            "from": "0x1405441c4",
+            "function": "sub_1405440f0"
+          },
+          {
+            "from": "0x1405ef6b4",
+            "function": "sub_1405ef5e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "TooManyStartStates"
+      },
+      {
+        "address": "0x140dc0350",
+        "references": [
+          {
+            "from": "0x1405a3b90",
+            "function": "sub_1405a1bf0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "did not find expected <stream-start>"
+      },
+      {
+        "address": "0x140dc03eb",
+        "references": [
+          {
+            "from": "0x1406104a2",
+            "function": "sub_1406100f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "did not find expected <document start>"
+      },
+      {
+        "address": "0x140dc08cc",
+        "references": [
+          {
+            "from": "0x14060b213",
+            "function": "sub_14060afd0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "expected SCALAR, SEQUENCE-START, MAPPING-START, or ALIAS"
+      },
+      {
+        "address": "0x140dc0a14",
+        "references": [
+          {
+            "from": "0x1405aa591",
+            "function": "sub_1405a8670"
+          }
+        ],
+        "section": ".rdata",
+        "text": "expected STREAM-START"
+      },
+      {
+        "address": "0x140dc0a2a",
+        "references": [
+          {
+            "from": "0x14060ac4b",
+            "function": "sub_14060ab60"
+          }
+        ],
+        "section": ".rdata",
+        "text": "expected DOCUMENT-START or STREAM-END"
+      },
+      {
+        "address": "0x140dc0b3d",
+        "references": [
+          {
+            "from": "0x14060aca9",
+            "function": "sub_14060ab60"
+          }
+        ],
+        "section": ".rdata",
+        "text": "tag handle must start with '!'"
+      },
+      {
+        "address": "0x140dc0ec4",
+        "references": [
+          {
+            "from": "0x14060fe6d",
+            "function": "sub_14060f360"
+          }
+        ],
+        "section": ".rdata",
+        "text": "found character that cannot start any token"
+      },
+      {
+        "address": "0x140dc1940",
+        "references": [
+          {
+            "from": "0x1406b2dba",
+            "function": "sub_1406b2d40"
+          },
+          {
+            "from": "0x1406b2e95",
+            "function": "sub_1406b2d40"
+          },
+          {
+            "from": "0x1406b2f70",
+            "function": "sub_1406b2d40"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Device::start_capture"
+      },
+      {
+        "address": "0x140dc3f27",
+        "references": [
+          {
+            "from": "0x1406dfd8a",
+            "function": "sub_1406dfb50"
+          },
+          {
+            "from": "0x1406e0d74",
+            "function": "sub_1406e0b70"
+          }
+        ],
+        "section": ".rdata",
+        "text": "assertion failed: start <= end"
+      },
+      {
+        "address": "0x140dc4ad0",
+        "references": [],
+        "section": ".rdata",
+        "text": ": insert start "
+      },
+      {
+        "address": "0x140dc60f9",
+        "references": [],
+        "section": ".rdata",
+        "text": "E has an uninitialized range with a start not aligned to 4 (start was "
+      },
+      {
+        "address": "0x140dc6190",
+        "references": [
+          {
+            "from": "0x1406bddee",
+            "function": "sub_1406b6d70"
+          },
+          {
+            "from": "0x1406caca1",
+            "function": "sub_1406c4170"
+          },
+          {
+            "from": "0x1406d714f",
+            "function": "sub_1406cfc00"
+          }
+        ],
+        "section": ".rdata",
+        "text": "assertion failed: ranges[i - 1].end <= ranges[i].start"
+      },
+      {
+        "address": "0x140dc72d0",
+        "references": [
+          {
+            "from": "0x14013eaa9",
+            "function": "sub_140132030"
+          }
+        ],
+        "section": ".rdata",
+        "text": "assertion failed: self.initial_range.start <= offset && end <= self.initial_range.end"
+      },
+      {
+        "address": "0x140dcd299",
+        "references": [
+          {
+            "from": "0x140769167",
+            "function": "sub_140768ed0"
+          },
+          {
+            "from": "0x14076963d",
+            "function": "sub_140768ed0"
+          },
+          {
+            "from": "0x14076a3de",
+            "function": "sub_140769f90"
+          },
+          {
+            "from": "0x14076a8d7",
+            "function": "sub_140769f90"
+          },
+          {
+            "from": "0x1408eddae",
+            "function": "sub_1408ed960"
+          },
+          {
+            "from": "0x1408ee2a7",
+            "function": "sub_1408ed960"
+          },
+          {
+            "from": "0x1408f0857",
+            "function": "sub_1408f05c0"
+          },
+          {
+            "from": "0x1408f0d2d",
+            "function": "sub_1408f05c0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "start_offset"
+      },
+      {
+        "address": "0x140dd05ed",
+        "references": [],
+        "section": ".rdata",
+        "text": "Clear starts at offset "
+      },
+      {
+        "address": "0x140dd0798",
+        "references": [],
+        "section": ".rdata",
+        "text": ",,  whereas subesource range specified start "
+      },
+      {
+        "address": "0x140dd082e",
+        "references": [],
+        "section": ".rdata",
+        "text": ",,  whereas subesource range specified start "
+      },
+      {
+        "address": "0x140dd2364",
+        "references": [
+          {
+            "from": "0x14056cfc5",
+            "function": "sub_14056cf80"
+          },
+          {
+            "from": "0x14056d745",
+            "function": "sub_14056d600"
+          },
+          {
+            "from": "0x14056d873",
+            "function": "sub_14056d600"
+          },
+          {
+            "from": "0x1406de2d6",
+            "function": "sub_1406de010"
+          },
+          {
+            "from": "0x14090e316",
+            "function": "sub_14090e050"
+          },
+          {
+            "from": "0x14090f436",
+            "function": "sub_14090f3f0"
+          },
+          {
+            "from": "0x1409dd777",
+            "function": "sub_1409da280"
+          }
+        ],
+        "section": ".rdata",
+        "text": "start"
+      },
+      {
+        "address": "0x140dd25b5",
+        "references": [
+          {
+            "from": "0x14090dfd5",
+            "function": "sub_14090dcf0"
+          },
+          {
+            "from": "0x14090dfd6",
+            "function": "sub_14090dcf0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Buffer map range must start aligned to `MAP_ALIGNMENT` and end to `COPY_BUFFER_ALIGNMENT`"
+      },
+      {
+        "address": "0x140dd2725",
+        "references": [],
+        "section": ".rdata",
+        "text": "Buffer map range start "
+      },
+      {
+        "address": "0x140dd490f",
+        "references": [
+          {
+            "from": "0x14078b870",
+            "function": "sub_14078b700"
+          },
+          {
+            "from": "0x1408ebe20",
+            "function": "sub_1408ebcb0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "AlreadyStarted"
+      },
+      {
+        "address": "0x140dd4b90",
+        "references": [],
+        "section": ".rdata",
+        "text": " was started while query "
+      },
+      {
+        "address": "0x140dd4c47",
+        "references": [],
+        "section": ".rdata",
+        "text": "' was started using a query set of type "
+      },
+      {
+        "address": "0x140dd5017",
+        "references": [
+          {
+            "from": "0x14078b550",
+            "function": "sub_14078b4d0"
+          },
+          {
+            "from": "0x1408ec4b0",
+            "function": "sub_1408ec430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "start_query"
+      },
+      {
+        "address": "0x140dd5022",
+        "references": [
+          {
+            "from": "0x14078b572",
+            "function": "sub_14078b4d0"
+          },
+          {
+            "from": "0x1408ec4d2",
+            "function": "sub_1408ec430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "end_querybuffer_start_offsetbuffer_end_offset"
+      },
+      {
+        "address": "0x140dd9942",
+        "references": [
+          {
+            "from": "0x14098f156",
+            "function": "sub_14098eee0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "assertion failed: self.initial_range.start <= range.start && range.end <= self.initial_range.end"
+      },
+      {
+        "address": "0x140dd99c0",
+        "references": [
+          {
+            "from": "0x14098f178",
+            "function": "sub_14098eee0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "assertion failed: range.start < range.end"
+      },
+      {
+        "address": "0x140dd9a38",
+        "references": [
+          {
+            "from": "0x14098f1b6",
+            "function": "sub_14098eee0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "assertion failed: (i == 0 || self.free_ranges[i - 1].end < range.start) &&\n    (i >= self.free_ranges.len() || range.end < self.free_ranges[i].start)"
+      },
+      {
+        "address": "0x140ddc900",
+        "references": [
+          {
+            "from": "0x1406b31ba",
+            "function": "sub_1406b2d40"
+          },
+          {
+            "from": "0x1406b32e6",
+            "function": "sub_1406b2d40"
+          },
+          {
+            "from": "0x1406b3412",
+            "function": "sub_1406b2d40"
+          }
+        ],
+        "section": ".rdata",
+        "text": ")Could not start RenderDoc frame capture: "
+      },
+      {
+        "address": "0x140de1b60",
+        "references": [
+          {
+            "from": "0x14096e3a6",
+            "function": "sub_14096e110"
+          }
+        ],
+        "section": ".rdata",
+        "text": "assertion failed: start < u32::MAX as usize"
+      },
+      {
+        "address": "0x140f667bc",
+        "references": [],
+        "section": ".rdata",
+        "text": "WSAStartup"
+      }
+    ],
+    "total": 111
+  },
+  "summary": "111 strings match \"start\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 111,
+    "total": 111
+  },
+  "locations": [],
+  "links": []
+}

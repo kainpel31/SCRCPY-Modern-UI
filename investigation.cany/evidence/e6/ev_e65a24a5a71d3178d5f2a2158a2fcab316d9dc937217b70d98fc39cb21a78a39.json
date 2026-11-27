@@ -1,0 +1,1329 @@
+{
+  "id": "ev_e65a24a5a71d3178d5f2a2158a2fcab316d9dc937217b70d98fc39cb21a78a39",
+  "subject": {
+    "kind": "pe",
+    "sha256": "ed7869ce32f9c393e4ebd08e6f430e5aea56d684cde1ceb0e34d43b56c7a466f",
+    "name": "aimllama.exe"
+  },
+  "operation": "native_function_study",
+  "params": {
+    "function": "sub_1409d1890"
+  },
+  "result": {
+    "assembly": [
+      {
+        "address": "0x1409d1890",
+        "text": "sub rsp, 0x10"
+      },
+      {
+        "address": "0x1409d1894",
+        "text": "mov [rsp], r10"
+      },
+      {
+        "address": "0x1409d1898",
+        "text": "mov [rsp+8], r11"
+      },
+      {
+        "address": "0x1409d189d",
+        "text": "xor r11, r11"
+      },
+      {
+        "address": "0x1409d18a0",
+        "text": "lea r10, [rsp+0x18]"
+      },
+      {
+        "address": "0x1409d18a5",
+        "text": "sub r10, rax"
+      },
+      {
+        "address": "0x1409d18a8",
+        "text": "cmovb r10, r11"
+      },
+      {
+        "address": "0x1409d18ac",
+        "text": "mov r11, gs:[0x10]"
+      },
+      {
+        "address": "0x1409d18b5",
+        "text": "cmp r10, r11"
+      },
+      {
+        "address": "0x1409d18b8",
+        "text": "jae 0x1409d18d0"
+      },
+      {
+        "address": "0x1409d18ba",
+        "text": "and r10w, 0xf000"
+      },
+      {
+        "address": "0x1409d18c0",
+        "text": "lea r11, [r11-0x1000]"
+      },
+      {
+        "address": "0x1409d18c7",
+        "text": "mov byte ptr [r11], 0"
+      },
+      {
+        "address": "0x1409d18cb",
+        "text": "cmp r10, r11"
+      },
+      {
+        "address": "0x1409d18ce",
+        "text": "jne 0x1409d18c0"
+      },
+      {
+        "address": "0x1409d18d0",
+        "text": "mov r10, [rsp]"
+      },
+      {
+        "address": "0x1409d18d4",
+        "text": "mov r11, [rsp+8]"
+      },
+      {
+        "address": "0x1409d18d9",
+        "text": "add rsp, 0x10"
+      },
+      {
+        "address": "0x1409d18dd",
+        "text": "ret"
+      }
+    ],
+    "basic_blocks": [
+      {
+        "end": "0x1409d18ba",
+        "insns": 10,
+        "start": "0x1409d1890",
+        "succs": [
+          "0x1409d18d0",
+          "0x1409d18ba"
+        ],
+        "term": "cond"
+      },
+      {
+        "end": "0x1409d18c0",
+        "insns": 1,
+        "start": "0x1409d18ba",
+        "succs": [
+          "0x1409d18c0"
+        ],
+        "term": "fall"
+      },
+      {
+        "end": "0x1409d18d0",
+        "insns": 4,
+        "start": "0x1409d18c0",
+        "succs": [
+          "0x1409d18c0",
+          "0x1409d18d0"
+        ],
+        "term": "cond"
+      },
+      {
+        "end": "0x1409d18de",
+        "insns": 4,
+        "start": "0x1409d18d0",
+        "succs": [],
+        "term": "return"
+      }
+    ],
+    "callees": [],
+    "callers": [
+      {
+        "caller": "0x14000a270",
+        "name": "sub_14000a270",
+        "site": "0x14000a281"
+      },
+      {
+        "caller": "0x14003cc10",
+        "name": "sub_14003cc10",
+        "site": "0x14003cc21"
+      },
+      {
+        "caller": "0x140048450",
+        "name": "sub_140048450",
+        "site": "0x140048461"
+      },
+      {
+        "caller": "0x1400b02a0",
+        "name": "sub_1400b02a0",
+        "site": "0x1400b02b1"
+      },
+      {
+        "caller": "0x1400e5dd0",
+        "name": "sub_1400e5dd0",
+        "site": "0x1400e5ddf"
+      },
+      {
+        "caller": "0x1400ee490",
+        "name": "sub_1400ee490",
+        "site": "0x1400ee4a1"
+      },
+      {
+        "caller": "0x1400fca70",
+        "name": "sub_1400fca70",
+        "site": "0x1400fca81"
+      },
+      {
+        "caller": "0x1400fcd20",
+        "name": "sub_1400fcd20",
+        "site": "0x1400fcd31"
+      },
+      {
+        "caller": "0x140100410",
+        "name": "sub_140100410",
+        "site": "0x14010041d"
+      },
+      {
+        "caller": "0x140101f00",
+        "name": "sub_140101f00",
+        "site": "0x140101f0f"
+      },
+      {
+        "caller": "0x140105c80",
+        "name": "sub_140105c80",
+        "site": "0x140105c91"
+      },
+      {
+        "caller": "0x140132030",
+        "name": "sub_140132030",
+        "site": "0x140132041"
+      },
+      {
+        "caller": "0x140171ae0",
+        "name": "sub_140171ae0",
+        "site": "0x140171aef"
+      },
+      {
+        "caller": "0x1401813a0",
+        "name": "sub_1401813a0",
+        "site": "0x1401813b1"
+      },
+      {
+        "caller": "0x14020ea10",
+        "name": "sub_14020ea10",
+        "site": "0x14020ea21"
+      },
+      {
+        "caller": "0x14021af20",
+        "name": "sub_14021af20",
+        "site": "0x14021af31"
+      },
+      {
+        "caller": "0x1402c8c30",
+        "name": "sub_1402c8c30",
+        "site": "0x1402c8c3f"
+      },
+      {
+        "caller": "0x1402cb980",
+        "name": "sub_1402cb980",
+        "site": "0x1402cb98d"
+      },
+      {
+        "caller": "0x140316700",
+        "name": "sub_140316700",
+        "site": "0x140316711"
+      },
+      {
+        "caller": "0x140386d90",
+        "name": "sub_140386d90",
+        "site": "0x140386da1"
+      },
+      {
+        "caller": "0x14038cf00",
+        "name": "sub_14038cf00",
+        "site": "0x14038cf0d"
+      },
+      {
+        "caller": "0x14038ead0",
+        "name": "sub_14038ead0",
+        "site": "0x14038eadd"
+      },
+      {
+        "caller": "0x140391130",
+        "name": "sub_140391130",
+        "site": "0x14039113f"
+      },
+      {
+        "caller": "0x140394990",
+        "name": "sub_140394990",
+        "site": "0x14039499f"
+      },
+      {
+        "caller": "0x140406b20",
+        "name": "sub_140406b20",
+        "site": "0x140406b2b"
+      },
+      {
+        "caller": "0x14041bbb0",
+        "name": "sub_14041bbb0",
+        "site": "0x14041bbc1"
+      },
+      {
+        "caller": "0x14045a9a0",
+        "name": "sub_14045a9a0",
+        "site": "0x14045a9b1"
+      },
+      {
+        "caller": "0x140530570",
+        "name": "sub_140530570",
+        "site": "0x14053057d"
+      },
+      {
+        "caller": "0x14055d340",
+        "name": "sub_14055d340",
+        "site": "0x14055d34d"
+      },
+      {
+        "caller": "0x14055ebc0",
+        "name": "sub_14055ebc0",
+        "site": "0x14055ebcd"
+      },
+      {
+        "caller": "0x140560880",
+        "name": "sub_140560880",
+        "site": "0x14056088d"
+      },
+      {
+        "caller": "0x1405bbd60",
+        "name": "sub_1405bbd60",
+        "site": "0x1405bbd71"
+      },
+      {
+        "caller": "0x1405bf360",
+        "name": "sub_1405bf360",
+        "site": "0x1405bf371"
+      },
+      {
+        "caller": "0x1405c0620",
+        "name": "sub_1405c0620",
+        "site": "0x1405c062d"
+      },
+      {
+        "caller": "0x1405c3830",
+        "name": "sub_1405c3830",
+        "site": "0x1405c3841"
+      },
+      {
+        "caller": "0x140602c70",
+        "name": "sub_140602c70",
+        "site": "0x140602c81"
+      },
+      {
+        "caller": "0x140603500",
+        "name": "sub_140603500",
+        "site": "0x14060350a"
+      },
+      {
+        "caller": "0x140603630",
+        "name": "sub_140603630",
+        "site": "0x14060363a"
+      },
+      {
+        "caller": "0x140604de0",
+        "name": "sub_140604de0",
+        "site": "0x140604df1"
+      },
+      {
+        "caller": "0x14061c730",
+        "name": "sub_14061c730",
+        "site": "0x14061c741"
+      },
+      {
+        "caller": "0x14062d1c0",
+        "name": "sub_14062d1c0",
+        "site": "0x14062d1d1"
+      },
+      {
+        "caller": "0x14063bf50",
+        "name": "sub_14063bf50",
+        "site": "0x14063bf61"
+      },
+      {
+        "caller": "0x14064abf0",
+        "name": "sub_14064abf0",
+        "site": "0x14064abfd"
+      },
+      {
+        "caller": "0x14064c2f0",
+        "name": "sub_14064c2f0",
+        "site": "0x14064c2fd"
+      },
+      {
+        "caller": "0x14064dad0",
+        "name": "sub_14064dad0",
+        "site": "0x14064dadd"
+      },
+      {
+        "caller": "0x1406501f0",
+        "name": "sub_1406501f0",
+        "site": "0x1406501fd"
+      },
+      {
+        "caller": "0x140652490",
+        "name": "sub_140652490",
+        "site": "0x14065249d"
+      },
+      {
+        "caller": "0x140659e60",
+        "name": "sub_140659e60",
+        "site": "0x140659e67"
+      },
+      {
+        "caller": "0x14065af40",
+        "name": "sub_14065af40",
+        "site": "0x14065af49"
+      },
+      {
+        "caller": "0x14065b4f0",
+        "name": "sub_14065b4f0",
+        "site": "0x14065b501"
+      },
+      {
+        "caller": "0x1406b6d70",
+        "name": "sub_1406b6d70",
+        "site": "0x1406b6d81"
+      },
+      {
+        "caller": "0x1406c4170",
+        "name": "sub_1406c4170",
+        "site": "0x1406c4181"
+      },
+      {
+        "caller": "0x1406cfc00",
+        "name": "sub_1406cfc00",
+        "site": "0x1406cfc11"
+      },
+      {
+        "caller": "0x1406efbb0",
+        "name": "sub_1406efbb0",
+        "site": "0x1406efbc1"
+      },
+      {
+        "caller": "0x14071c820",
+        "name": "sub_14071c820",
+        "site": "0x14071c831"
+      },
+      {
+        "caller": "0x14078d1a0",
+        "name": "sub_14078d1a0",
+        "site": "0x14078d1b1"
+      },
+      {
+        "caller": "0x140797730",
+        "name": "sub_140797730",
+        "site": "0x140797741"
+      },
+      {
+        "caller": "0x1407a18f0",
+        "name": "sub_1407a18f0",
+        "site": "0x1407a1901"
+      },
+      {
+        "caller": "0x1407f2730",
+        "name": "sub_1407f2730",
+        "site": "0x1407f2741"
+      },
+      {
+        "caller": "0x14080f8f0",
+        "name": "sub_14080f8f0",
+        "site": "0x14080f901"
+      },
+      {
+        "caller": "0x140823820",
+        "name": "sub_140823820",
+        "site": "0x140823831"
+      },
+      {
+        "caller": "0x140858110",
+        "name": "sub_140858110",
+        "site": "0x140858121"
+      },
+      {
+        "caller": "0x14088bdb0",
+        "name": "sub_14088bdb0",
+        "site": "0x14088bdc1"
+      },
+      {
+        "caller": "0x14089de20",
+        "name": "sub_14089de20",
+        "site": "0x14089de31"
+      },
+      {
+        "caller": "0x1408adaa0",
+        "name": "sub_1408adaa0",
+        "site": "0x1408adab1"
+      },
+      {
+        "caller": "0x1408d2b20",
+        "name": "sub_1408d2b20",
+        "site": "0x1408d2b31"
+      },
+      {
+        "caller": "0x1409284a0",
+        "name": "sub_1409284a0",
+        "site": "0x1409284ad"
+      },
+      {
+        "caller": "0x14092a9d0",
+        "name": "sub_14092a9d0",
+        "site": "0x14092a9dd"
+      },
+      {
+        "caller": "0x14092fca0",
+        "name": "sub_14092fca0",
+        "site": "0x14092fcb1"
+      },
+      {
+        "caller": "0x1409422b0",
+        "name": "sub_1409422b0",
+        "site": "0x1409422c1"
+      },
+      {
+        "caller": "0x140963670",
+        "name": "sub_140963670",
+        "site": "0x140963681"
+      },
+      {
+        "caller": "0x14096fa10",
+        "name": "sub_14096fa10",
+        "site": "0x14096fa21"
+      },
+      {
+        "caller": "0x140986ae0",
+        "name": "sub_140986ae0",
+        "site": "0x140986af1"
+      },
+      {
+        "caller": "0x1409da280",
+        "name": "sub_1409da280",
+        "site": "0x1409da291"
+      },
+      {
+        "caller": "0x140a4ca90",
+        "name": "sub_140a4ca90",
+        "site": "0x140a4caa1"
+      }
+    ],
+    "comments": [],
+    "flow_edges": [
+      {
+        "from": 8,
+        "register": "r10",
+        "to": 9
+      },
+      {
+        "from": 7,
+        "register": "r11",
+        "to": 10
+      },
+      {
+        "from": 10,
+        "register": "r10",
+        "to": 12
+      },
+      {
+        "from": 11,
+        "register": "r11",
+        "to": 12
+      },
+      {
+        "from": 10,
+        "register": "r10",
+        "to": 14
+      },
+      {
+        "from": 11,
+        "register": "r11",
+        "to": 15
+      },
+      {
+        "from": 15,
+        "register": "r11",
+        "to": 15
+      },
+      {
+        "from": 15,
+        "register": "r11",
+        "to": 16
+      },
+      {
+        "from": 14,
+        "register": "r10",
+        "to": 17
+      },
+      {
+        "from": 15,
+        "register": "r11",
+        "to": 17
+      }
+    ],
+    "flow_effects": [
+      {
+        "addr": "0x1409d1894",
+        "inputs": [
+          "r10"
+        ],
+        "kind": "store",
+        "text": "mov [rsp], r10"
+      },
+      {
+        "addr": "0x1409d1898",
+        "inputs": [
+          "r11"
+        ],
+        "kind": "store",
+        "text": "mov [rsp+8], r11"
+      },
+      {
+        "addr": "0x1409d18c7",
+        "inputs": [
+          "r11"
+        ],
+        "kind": "store",
+        "text": "mov byte ptr [r11], 0"
+      }
+    ],
+    "flow_nodes": [
+      {
+        "addr": null,
+        "defines": [
+          "rcx"
+        ],
+        "id": 0,
+        "kind": "parameter",
+        "text": "incoming rcx"
+      },
+      {
+        "addr": null,
+        "defines": [
+          "rdx"
+        ],
+        "id": 1,
+        "kind": "parameter",
+        "text": "incoming rdx"
+      },
+      {
+        "addr": null,
+        "defines": [
+          "r8"
+        ],
+        "id": 2,
+        "kind": "parameter",
+        "text": "incoming r8"
+      },
+      {
+        "addr": null,
+        "defines": [
+          "r9"
+        ],
+        "id": 3,
+        "kind": "parameter",
+        "text": "incoming r9"
+      },
+      {
+        "addr": "0x1409d1890",
+        "defines": [],
+        "id": 4,
+        "kind": "instruction",
+        "text": "sub rsp, 0x10"
+      },
+      {
+        "addr": "0x1409d1894",
+        "defines": [],
+        "id": 5,
+        "kind": "instruction",
+        "text": "mov [rsp], r10"
+      },
+      {
+        "addr": "0x1409d1898",
+        "defines": [],
+        "id": 6,
+        "kind": "instruction",
+        "text": "mov [rsp+8], r11"
+      },
+      {
+        "addr": "0x1409d189d",
+        "defines": [
+          "r11"
+        ],
+        "id": 7,
+        "kind": "instruction",
+        "text": "xor r11, r11"
+      },
+      {
+        "addr": "0x1409d18a0",
+        "defines": [
+          "r10"
+        ],
+        "id": 8,
+        "kind": "instruction",
+        "text": "lea r10, [rsp+0x18]"
+      },
+      {
+        "addr": "0x1409d18a5",
+        "defines": [
+          "r10"
+        ],
+        "id": 9,
+        "kind": "instruction",
+        "text": "sub r10, rax"
+      },
+      {
+        "addr": "0x1409d18a8",
+        "defines": [
+          "r10"
+        ],
+        "id": 10,
+        "kind": "instruction",
+        "text": "cmovb r10, r11"
+      },
+      {
+        "addr": "0x1409d18ac",
+        "defines": [
+          "r11"
+        ],
+        "id": 11,
+        "kind": "instruction",
+        "text": "mov r11, gs:[0x10]"
+      },
+      {
+        "addr": "0x1409d18b5",
+        "defines": [],
+        "id": 12,
+        "kind": "instruction",
+        "text": "cmp r10, r11"
+      },
+      {
+        "addr": "0x1409d18b8",
+        "defines": [],
+        "id": 13,
+        "kind": "instruction",
+        "text": "jae 0x1409d18d0"
+      },
+      {
+        "addr": "0x1409d18ba",
+        "defines": [
+          "r10"
+        ],
+        "id": 14,
+        "kind": "instruction",
+        "text": "and r10w, 0xf000"
+      },
+      {
+        "addr": "0x1409d18c0",
+        "defines": [
+          "r11"
+        ],
+        "id": 15,
+        "kind": "instruction",
+        "text": "lea r11, [r11-0x1000]"
+      },
+      {
+        "addr": "0x1409d18c7",
+        "defines": [],
+        "id": 16,
+        "kind": "instruction",
+        "text": "mov byte ptr [r11], 0"
+      },
+      {
+        "addr": "0x1409d18cb",
+        "defines": [],
+        "id": 17,
+        "kind": "instruction",
+        "text": "cmp r10, r11"
+      },
+      {
+        "addr": "0x1409d18ce",
+        "defines": [],
+        "id": 18,
+        "kind": "instruction",
+        "text": "jne 0x1409d18c0"
+      },
+      {
+        "addr": "0x1409d18d0",
+        "defines": [
+          "r10"
+        ],
+        "id": 19,
+        "kind": "instruction",
+        "text": "mov r10, [rsp]"
+      },
+      {
+        "addr": "0x1409d18d4",
+        "defines": [
+          "r11"
+        ],
+        "id": 20,
+        "kind": "instruction",
+        "text": "mov r11, [rsp+8]"
+      },
+      {
+        "addr": "0x1409d18d9",
+        "defines": [],
+        "id": 21,
+        "kind": "instruction",
+        "text": "add rsp, 0x10"
+      },
+      {
+        "addr": "0x1409d18dd",
+        "defines": [],
+        "id": 22,
+        "kind": "instruction",
+        "text": "ret"
+      }
+    ],
+    "flow_parameter_uses": [],
+    "flow_parameters": [],
+    "flow_summary": {
+      "edges": 10,
+      "effects": 3,
+      "nodes": 23,
+      "parameters": [],
+      "truncated": false
+    },
+    "function": {
+      "basic_blocks": 4,
+      "body_ranges": [
+        [
+          "0x1409d1890",
+          "0x1409d18ba"
+        ],
+        [
+          "0x1409d18ba",
+          "0x1409d18c0"
+        ],
+        [
+          "0x1409d18c0",
+          "0x1409d18d0"
+        ],
+        [
+          "0x1409d18d0",
+          "0x1409d18de"
+        ]
+      ],
+      "callers": 75,
+      "calls_out": 0,
+      "default_name": "sub_1409d1890",
+      "discovered_by": "function_starts",
+      "end": "0x1409d18de",
+      "entry": "0x1409d1890",
+      "instructions": 19,
+      "jump_tables": [],
+      "name": "sub_1409d1890",
+      "name_source": "generated",
+      "returns": true,
+      "size": 78,
+      "tail_calls": 0,
+      "thunk_of": null,
+      "truncated": false,
+      "unresolved_indirect_jumps": 0
+    },
+    "incoming_references": [
+      {
+        "from": "0x14000a281",
+        "function": "sub_14000a270",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14003cc21",
+        "function": "sub_14003cc10",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x140048461",
+        "function": "sub_140048450",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1400b02b1",
+        "function": "sub_1400b02a0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1400e5ddf",
+        "function": "sub_1400e5dd0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1400ee4a1",
+        "function": "sub_1400ee490",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1400fca81",
+        "function": "sub_1400fca70",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1400fcd31",
+        "function": "sub_1400fcd20",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14010041d",
+        "function": "sub_140100410",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x140101f0f",
+        "function": "sub_140101f00",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x140105c91",
+        "function": "sub_140105c80",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x140132041",
+        "function": "sub_140132030",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x140171aef",
+        "function": "sub_140171ae0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1401813b1",
+        "function": "sub_1401813a0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14020ea21",
+        "function": "sub_14020ea10",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14021af31",
+        "function": "sub_14021af20",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1402c8c3f",
+        "function": "sub_1402c8c30",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1402cb98d",
+        "function": "sub_1402cb980",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x140316711",
+        "function": "sub_140316700",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x140386da1",
+        "function": "sub_140386d90",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14038cf0d",
+        "function": "sub_14038cf00",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14038eadd",
+        "function": "sub_14038ead0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14039113f",
+        "function": "sub_140391130",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14039499f",
+        "function": "sub_140394990",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x140406b2b",
+        "function": "sub_140406b20",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14041bbc1",
+        "function": "sub_14041bbb0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14045a9b1",
+        "function": "sub_14045a9a0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14053057d",
+        "function": "sub_140530570",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14055d34d",
+        "function": "sub_14055d340",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14055ebcd",
+        "function": "sub_14055ebc0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14056088d",
+        "function": "sub_140560880",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1405bbd71",
+        "function": "sub_1405bbd60",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1405bf371",
+        "function": "sub_1405bf360",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1405c062d",
+        "function": "sub_1405c0620",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1405c3841",
+        "function": "sub_1405c3830",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x140602c81",
+        "function": "sub_140602c70",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14060350a",
+        "function": "sub_140603500",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14060363a",
+        "function": "sub_140603630",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x140604df1",
+        "function": "sub_140604de0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14061c741",
+        "function": "sub_14061c730",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14062d1d1",
+        "function": "sub_14062d1c0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14063bf61",
+        "function": "sub_14063bf50",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14064abfd",
+        "function": "sub_14064abf0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14064c2fd",
+        "function": "sub_14064c2f0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14064dadd",
+        "function": "sub_14064dad0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1406501fd",
+        "function": "sub_1406501f0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14065249d",
+        "function": "sub_140652490",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x140659e67",
+        "function": "sub_140659e60",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14065af49",
+        "function": "sub_14065af40",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14065b501",
+        "function": "sub_14065b4f0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1406b6d81",
+        "function": "sub_1406b6d70",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1406c4181",
+        "function": "sub_1406c4170",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1406cfc11",
+        "function": "sub_1406cfc00",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1406efbc1",
+        "function": "sub_1406efbb0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14071c831",
+        "function": "sub_14071c820",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14078d1b1",
+        "function": "sub_14078d1a0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x140797741",
+        "function": "sub_140797730",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1407a1901",
+        "function": "sub_1407a18f0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1407f2741",
+        "function": "sub_1407f2730",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14080f901",
+        "function": "sub_14080f8f0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x140823831",
+        "function": "sub_140823820",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x140858121",
+        "function": "sub_140858110",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14088bdc1",
+        "function": "sub_14088bdb0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14089de31",
+        "function": "sub_14089de20",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1408adab1",
+        "function": "sub_1408adaa0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1408d2b31",
+        "function": "sub_1408d2b20",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1409284ad",
+        "function": "sub_1409284a0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14092a9dd",
+        "function": "sub_14092a9d0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14092fcb1",
+        "function": "sub_14092fca0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1409422c1",
+        "function": "sub_1409422b0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x140963681",
+        "function": "sub_140963670",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x14096fa21",
+        "function": "sub_14096fa10",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x140986af1",
+        "function": "sub_140986ae0",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x1409da291",
+        "function": "sub_1409da280",
+        "kind": "call",
+        "to": "0x1409d1890"
+      },
+      {
+        "from": "0x140a4caa1",
+        "function": "sub_140a4ca90",
+        "kind": "call",
+        "to": "0x1409d1890"
+      }
+    ],
+    "native_api": {
+      "api_calls_by_category": {},
+      "entry": "0x1409d1890",
+      "function": "sub_1409d1890",
+      "internal_calls": [],
+      "jump_tables": [],
+      "unresolved_indirect_calls": [],
+      "unresolved_indirect_jumps": 0
+    },
+    "outgoing_references": [],
+    "pseudocode": "void sub_1409d1890()\n{\n    stack_0 = r10;\n    stack_8 = r11;\n    r11 = 0;\n    r10 = &stack_18;\n    r10 -= rax;\n    r10 = r11;\n    r11 = gs:[16];\n    if (r10 < r11 /* unsigned */) {\n        r10w &= 0xf000;\n        while (true) {\n            r11 = r11 - 0x1000;\n            *(uint8_t*)(r11) = 0;\n            if (r10 == r11) break;\n        }\n    }\n    r10 = stack_0;\n    r11 = stack_8;\n    return;\n}\n",
+    "referenced_names": [],
+    "referenced_strings": [],
+    "signature": "void sub_1409d1890()",
+    "unresolved_calls": []
+  },
+  "summary": "sub_1409d1890 at 0x1409d1890: 4 blocks, 19 instructions, calls 0 functions, called from 75 places, uses 0 strings.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "register_level",
+      "message": "variables are machine registers and stack slots; types are not recovered"
+    },
+    {
+      "code": "calling_convention_assumed",
+      "message": "call arguments follow the usual x86_64 convention and may be wrong for unusual functions"
+    },
+    {
+      "code": "conditions_from_flags",
+      "message": "branch conditions are rebuilt from the last compare and may be approximate"
+    },
+    {
+      "code": "pseudo_code_inferred",
+      "message": "the pseudo-C is a reading aid built by the clean-room lifter, not compiler output"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x1409d1890",
+      "label": "sub_1409d1890"
+    }
+  ],
+  "links": []
+}

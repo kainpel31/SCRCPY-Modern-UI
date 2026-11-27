@@ -1,0 +1,11 @@
+D:\Codingan Project\CA-AIMllama\target\debug\build\gif/55e214fe88770436\out\gif-55e214fe88770436.d: C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\lib.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\traits.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\common.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\reader\mod.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\reader\decoder.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\encoder.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\../README.md
+
+D:\Codingan Project\CA-AIMllama\target\debug\build\gif/55e214fe88770436\out\libgif-55e214fe88770436.rmeta: C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\lib.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\traits.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\common.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\reader\mod.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\reader\decoder.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\encoder.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\../README.md
+
+C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\lib.rs:
+C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\traits.rs:
+C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\common.rs:
+C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\reader\mod.rs:
+C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\reader\decoder.rs:
+C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\encoder.rs:
+C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gif-0.11.4\src\../README.md:

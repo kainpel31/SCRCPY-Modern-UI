@@ -1,0 +1,778 @@
+{
+  "id": "ev_4bfea50c816f3ad3168bd04955f1e23bad8bfec20f699ea9a463be7c9734f698",
+  "subject": {
+    "kind": "pe",
+    "sha256": "ed7869ce32f9c393e4ebd08e6f430e5aea56d684cde1ceb0e34d43b56c7a466f",
+    "name": "aimllama.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "hub"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x140a65a48",
+        "references": [
+          {
+            "from": "0x140a65a60",
+            "function": null
+          },
+          {
+            "from": "0x140a65a78",
+            "function": null
+          },
+          {
+            "from": "0x140a66dd0",
+            "function": null
+          },
+          {
+            "from": "0x140a69e78",
+            "function": null
+          },
+          {
+            "from": "0x140a9aa90",
+            "function": null
+          },
+          {
+            "from": "0x140a9ab00",
+            "function": null
+          },
+          {
+            "from": "0x140a9ab18",
+            "function": null
+          },
+          {
+            "from": "0x140a9ab80",
+            "function": null
+          },
+          {
+            "from": "0x140a9ab98",
+            "function": null
+          },
+          {
+            "from": "0x140aa17e0",
+            "function": null
+          },
+          {
+            "from": "0x140aa1830",
+            "function": null
+          },
+          {
+            "from": "0x140aa1848",
+            "function": null
+          },
+          {
+            "from": "0x140aa1860",
+            "function": null
+          },
+          {
+            "from": "0x140aa1878",
+            "function": null
+          },
+          {
+            "from": "0x140aa18a0",
+            "function": null
+          },
+          {
+            "from": "0x140aa18b8",
+            "function": null
+          },
+          {
+            "from": "0x140aa1960",
+            "function": null
+          },
+          {
+            "from": "0x140aa1978",
+            "function": null
+          },
+          {
+            "from": "0x140aaa2b0",
+            "function": null
+          },
+          {
+            "from": "0x140aaa308",
+            "function": null
+          },
+          {
+            "from": "0x140aaa340",
+            "function": null
+          },
+          {
+            "from": "0x140aaa358",
+            "function": null
+          },
+          {
+            "from": "0x140aaa408",
+            "function": null
+          },
+          {
+            "from": "0x140aaa450",
+            "function": null
+          },
+          {
+            "from": "0x140aaa468",
+            "function": null
+          },
+          {
+            "from": "0x140aaa480",
+            "function": null
+          },
+          {
+            "from": "0x140aaa498",
+            "function": null
+          },
+          {
+            "from": "0x140aaa690",
+            "function": null
+          },
+          {
+            "from": "0x140aaa6f8",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "src\\display\\hub.rs"
+      },
+      {
+        "address": "0x140a66e8c",
+        "references": [
+          {
+            "from": "0x1402a3007",
+            "function": "sub_1402a24f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Unexpected GetWindowRect failure; please report this error to https://github.com/rust-windowing/winit"
+      },
+      {
+        "address": "0x140a67640",
+        "references": [
+          {
+            "from": "0x14026127f",
+            "function": "sub_1402611e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "{} is out — see the hub"
+      },
+      {
+        "address": "0x140a68907",
+        "references": [
+          {
+            "from": "0x140030add",
+            "function": "sub_1400307f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "video socket lost — handing back so the hub can reconnectsrc\\lib.rs"
+      },
+      {
+        "address": "0x140a9ee78",
+        "references": [
+          {
+            "from": "0x1400bd24f",
+            "function": "sub_1400bc0b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "the phone is on the Aimllama app — back to the hub until the game returns"
+      },
+      {
+        "address": "0x140a9f0d2",
+        "references": [],
+        "section": ".rdata",
+        "text": "`k) — handing play back to the phone; the desktop returns to the hub and re-attaches when the phone is back"
+      },
+      {
+        "address": "0x140a9f140",
+        "references": [
+          {
+            "from": "0x1400bcb28",
+            "function": "sub_1400bc0b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "TRANSPORT FLAPPING — it drops in and out faster than a session can                          hold, so play goes back to the phone and the hub retries"
+      },
+      {
+        "address": "0x140a9f579",
+        "references": [],
+        "section": ".rdata",
+        "text": " — back to the hub"
+      },
+      {
+        "address": "0x140aa0d38",
+        "references": [
+          {
+            "from": "0x1401566b1",
+            "function": "sub_140156620"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Unexpected ClientToScreen failure: please report this error to https://github.com/rust-windowing/winit"
+      },
+      {
+        "address": "0x140aa16fc",
+        "references": [
+          {
+            "from": "0x1402b3fc6",
+            "function": "sub_1402b3ec0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "control socket lost — handing back so the hub can reconnect"
+      },
+      {
+        "address": "0x140aa2d32",
+        "references": [
+          {
+            "from": "0x140039203",
+            "function": "sub_1400391b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "E:\\Github\\"
+      },
+      {
+        "address": "0x140aa3366",
+        "references": [
+          {
+            "from": "0x1402c2bbe",
+            "function": "sub_1402c29d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "[update] run `aimllama update --install` to install it, or use the hub\n"
+      },
+      {
+        "address": "0x140bb7d47",
+        "references": [],
+        "section": ".rdata",
+        "text": "Hubn"
+      },
+      {
+        "address": "0x140bb853b",
+        "references": [],
+        "section": ".rdata",
+        "text": "Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)Manrope ExtraLightRegular4.505;SHMI;Manrope-ExtraLightVersion 4.505Manrope-ExtraLightMikhail Sharandahttp://gent.mediaThis Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.orghttps://openfontlicense.orgManropeExtraLightWeightMedium"
+      },
+      {
+        "address": "0x140bd022f",
+        "references": [],
+        "section": ".rdata",
+        "text": "Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)Manrope ExtraLightRegular4.505;SHMI;Manrope-ExtraLightVersion 4.505Manrope-ExtraLightMikhail Sharandahttp://gent.mediaThis Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.orghttps://openfontlicense.orgManropeExtraLightWeightBold"
+      },
+      {
+        "address": "0x140bde37e",
+        "references": [],
+        "section": ".rdata",
+        "text": "Copyright 2019 The Sora Project Authors (https://github.com/sora-xor/sora-font)SoraRegular2.000;NONE;Sora-RegularSora RegularVersion 2.000Sora-RegularBarnbrook FontsJonathan Barnbrook, Juli"
+      },
+      {
+        "address": "0x140bf78b4",
+        "references": [],
+        "section": ".rdata",
+        "text": "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)JetBrains MonoRegular2.211;JB;JetBrainsMono-RegularJetBrains Mono RegularVersion 2.211JetBrainsMono-RegularJetBrains Mono is a trademark of JetBrains s.r.o.JetBrainsPhilipp Nurullin, Konstantin Bulenkovhttps://www.jetbrains.comThis Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFLhttps://scripts.sil.org/OFLJetBrainsMonoRomanWeightMediumItalicRoman"
+      },
+      {
+        "address": "0x140c04730",
+        "references": [
+          {
+            "from": "0x140c047c0",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\hub.rs:1825aimllama::display::hub"
+      },
+      {
+        "address": "0x140c04798",
+        "references": [
+          {
+            "from": "0x140c04810",
+            "function": null
+          },
+          {
+            "from": "0x140c052f8",
+            "function": null
+          },
+          {
+            "from": "0x140c05390",
+            "function": null
+          },
+          {
+            "from": "0x140c05ce0",
+            "function": null
+          },
+          {
+            "from": "0x140c05d78",
+            "function": null
+          },
+          {
+            "from": "0x140c08278",
+            "function": null
+          },
+          {
+            "from": "0x140c08340",
+            "function": null
+          },
+          {
+            "from": "0x140c083d8",
+            "function": null
+          },
+          {
+            "from": "0x140c08470",
+            "function": null
+          },
+          {
+            "from": "0x140c08508",
+            "function": null
+          },
+          {
+            "from": "0x140c085a0",
+            "function": null
+          },
+          {
+            "from": "0x140c08638",
+            "function": null
+          },
+          {
+            "from": "0x140c086d0",
+            "function": null
+          },
+          {
+            "from": "0x140c09970",
+            "function": null
+          },
+          {
+            "from": "0x140c09a08",
+            "function": null
+          },
+          {
+            "from": "0x140c09aa0",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "src\\display\\hub.rs"
+      },
+      {
+        "address": "0x140c05278",
+        "references": [
+          {
+            "from": "0x140c052a8",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\hub.rs:329"
+      },
+      {
+        "address": "0x140c05310",
+        "references": [
+          {
+            "from": "0x140c05340",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\hub.rs:330"
+      },
+      {
+        "address": "0x140c05c60",
+        "references": [
+          {
+            "from": "0x140c05c90",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\hub.rs:1652"
+      },
+      {
+        "address": "0x140c05cf8",
+        "references": [
+          {
+            "from": "0x140c05d28",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\hub.rs:909"
+      },
+      {
+        "address": "0x140c081d8",
+        "references": [
+          {
+            "from": "0x140c08228",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\hub.rs:520"
+      },
+      {
+        "address": "0x140c08290",
+        "references": [
+          {
+            "from": "0x140c082f0",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\hub.rs:495"
+      },
+      {
+        "address": "0x140c08358",
+        "references": [
+          {
+            "from": "0x140c08388",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\hub.rs:567"
+      },
+      {
+        "address": "0x140c083f0",
+        "references": [
+          {
+            "from": "0x140c08420",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\hub.rs:568"
+      },
+      {
+        "address": "0x140c08488",
+        "references": [
+          {
+            "from": "0x140c084b8",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\hub.rs:415"
+      },
+      {
+        "address": "0x140c08520",
+        "references": [
+          {
+            "from": "0x140c08550",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\hub.rs:316"
+      },
+      {
+        "address": "0x140c085b8",
+        "references": [
+          {
+            "from": "0x140c085e8",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\hub.rs:366"
+      },
+      {
+        "address": "0x140c08650",
+        "references": [
+          {
+            "from": "0x140c08680",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\hub.rs:348"
+      },
+      {
+        "address": "0x140c098f0",
+        "references": [
+          {
+            "from": "0x140c09920",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\hub.rs:656"
+      },
+      {
+        "address": "0x140c09988",
+        "references": [
+          {
+            "from": "0x140c099b8",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\hub.rs:158"
+      },
+      {
+        "address": "0x140c09a20",
+        "references": [
+          {
+            "from": "0x140c09a50",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\hub.rs:133"
+      },
+      {
+        "address": "0x140c16620",
+        "references": [
+          {
+            "from": "0x140002322",
+            "function": "sub_140001eb0"
+          },
+          {
+            "from": "0x14000289a",
+            "function": "sub_140002490"
+          },
+          {
+            "from": "0x140002db7",
+            "function": "sub_1400029a0"
+          },
+          {
+            "from": "0x1400032d6",
+            "function": "sub_140002ec0"
+          },
+          {
+            "from": "0x14032afee",
+            "function": "sub_14032acf0"
+          },
+          {
+            "from": "0x14032ce05",
+            "function": "sub_14032c740"
+          },
+          {
+            "from": "0x14034beb4",
+            "function": "sub_1403471a0"
+          },
+          {
+            "from": "0x14034bedd",
+            "function": "sub_1403471a0"
+          },
+          {
+            "from": "0x14034bf06",
+            "function": "sub_1403471a0"
+          },
+          {
+            "from": "0x14034bf73",
+            "function": "sub_1403471a0"
+          },
+          {
+            "from": "0x14034bfe6",
+            "function": "sub_1403471a0"
+          },
+          {
+            "from": "0x14034c00f",
+            "function": "sub_1403471a0"
+          },
+          {
+            "from": "0x14034c143",
+            "function": "sub_1403471a0"
+          },
+          {
+            "from": "0x14034c221",
+            "function": "sub_1403471a0"
+          },
+          {
+            "from": "0x14034c26f",
+            "function": "sub_1403471a0"
+          },
+          {
+            "from": "0x14034c298",
+            "function": "sub_1403471a0"
+          },
+          {
+            "from": "0x14034c2c1",
+            "function": "sub_1403471a0"
+          },
+          {
+            "from": "0x14034c2ea",
+            "function": "sub_1403471a0"
+          },
+          {
+            "from": "0x14034c313",
+            "function": "sub_1403471a0"
+          },
+          {
+            "from": "0x14034c34d",
+            "function": "sub_1403471a0"
+          },
+          {
+            "from": "0x14034fb62",
+            "function": "sub_14034f870"
+          },
+          {
+            "from": "0x140351fb2",
+            "function": "sub_14034fc60"
+          },
+          {
+            "from": "0x1403538cf",
+            "function": "sub_140353790"
+          },
+          {
+            "from": "0x14035a3ce",
+            "function": "sub_14035a250"
+          },
+          {
+            "from": "0x14035a3ed",
+            "function": "sub_14035a250"
+          },
+          {
+            "from": "0x14035a40c",
+            "function": "sub_14035a250"
+          },
+          {
+            "from": "0x14036029e",
+            "function": "sub_14035bf20"
+          },
+          {
+            "from": "0x14036047b",
+            "function": "sub_14035bf20"
+          },
+          {
+            "from": "0x140361eb1",
+            "function": "sub_140361950"
+          },
+          {
+            "from": "0x1403657fd",
+            "function": "sub_140365430"
+          },
+          {
+            "from": "0x140365b3d",
+            "function": "sub_140365900"
+          },
+          {
+            "from": "0x1409fb1b1",
+            "function": "sub_1409f7b40"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Fatal internal error. Please consider filing a bug report at https://github.com/clap-rs/clap/issuesC:\\Users\\windows\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\clap_builder-4.6.0\\src\\parser\\matches\\arg_matches.rs"
+      },
+      {
+        "address": "0x140c2cac0",
+        "references": [
+          {
+            "from": "0x14013a80a",
+            "function": "sub_140132030"
+          }
+        ],
+        "section": ".rdata",
+        "text": "// Vertex shader bindings\n\nstruct VertexOutput {\n    @location(0) tex_coord: vec2<f32>,\n    @location(1) color: vec4<f32>, // gamma 0-1\n    @builtin(position) position: vec4<f32>,\n};\n\nstruct Locals {\n    screen_size: vec2<f32>,\n    // Uniform buffers need to be at least 16 bytes in WebGL.\n    // See https://github.com/gfx-rs/wgpu/issues/2072\n    _padding: vec2<u32>,\n};\n@group(0) @binding(0) var<uniform> r_locals: Locals;\n\n// 0-1 linear  from  0-1 sRGB gamma\nfn linear_from_gamma_rgb(srgb: vec3<f32>) -> vec3<f32> {\n    let cutoff = srgb < vec3<f32>(0.04045);\n    let lower = srgb / vec3<f32>(12.92);\n    let higher = pow((srgb + vec3<f32>(0.055)) / vec3<f32>(1.055), vec3<f32>(2.4));\n    return select(higher, lower, cutoff);\n}\n\n// 0-1 sRGB gamma  from  0-1 linear\nfn gamma_from_linear_rgb(rgb: vec3<f32>) -> vec3<f32> {\n    let cutoff = rgb < vec3<f32>(0.0031308);\n    let lower = rgb * vec3<f32>(12.92);\n    let higher = vec3<f32>(1.055) * pow(rgb, vec3<f32>(1.0 / 2.4)) - vec3<f32>(0.055);\n    return select(higher, lower, cutoff);\n}\n\n// 0-1 sRGBA gamma  from  0-1 linear\nfn gamma_from_linear_rgba(linear_rgba: vec4<f32>) -> vec4<f32> {\n    return vec4<f32>(gamma_from_linear_rgb(linear_rgba.rgb), linear_rgba.a);\n}\n\n// [u8; 4] SRGB as u32 -> [r, g, b, a] in 0.-1\nfn unpack_color(color: u32) -> vec4<f32> {\n    return vec4<f32>(\n        f32(color & 255u),\n        f32((color >> 8u) & 255u),\n        f32((color >> 16u) & 255u),\n        f32((color >> 24u) & 255u),\n    ) / 255.0;\n}\n\nfn position_from_screen(screen_pos: vec2<f32>) -> vec4<f32> {\n    return vec4<f32>(\n        2.0 * screen_pos.x / r_locals.screen_size.x - 1.0,\n        1.0 - 2.0 * screen_pos.y / r_locals.screen_size.y,\n        0.0,\n        1.0,\n    );\n}\n\n@vertex\nfn vs_main(\n    @location(0) a_pos: vec2<f32>,\n    @location(1) a_tex_coord: vec2<f32>,\n    @location(2) a_color: u32,\n) -> VertexOutput {\n    var out: VertexOutput;\n    out.tex_coord = a_tex_coord;\n    out.color = unpack_color(a_color);\n    out.position = position_from_screen(a_pos);\n    return out;\n}\n\n// Fragment shader bindings\n\n@group(1) @binding(0) var r_tex_color: texture_2d<f32>;\n@group(1) @binding(1) var r_tex_sampler: sampler;\n\n@fragment\nfn fs_main_linear_framebuffer(in: VertexOutput) -> @location(0) vec4<f32> {\n    // We always have an sRGB aware texture at the moment.\n    let tex_linear = textureSample(r_tex_color, r_tex_sampler, in.tex_coord);\n    let tex_gamma = gamma_from_linear_rgba(tex_linear);\n    let out_color_gamma = in.color * tex_gamma;\n    return vec4<f32>(linear_from_gamma_rgb(out_color_gamma.rgb), out_color_gamma.a);\n}\n\n@fragment\nfn fs_main_gamma_framebuffer(in: VertexOutput) -> @location(0) vec4<f32> {\n    // We always have an sRGB aware texture at the moment.\n    let tex_linear = textureSample(r_tex_color, r_tex_sampler, in.tex_coord);\n    let tex_gamma = gamma_from_linear_rgba(tex_linear);\n    let out_color_gamma = in.color * tex_gamma;\n    return out_color_gamma;\n}\n"
+      },
+      {
+        "address": "0x140c2dbf1",
+        "references": [
+          {
+            "from": "0x14013ea5f",
+            "function": "sub_140132030"
+          },
+          {
+            "from": "0x14013ea8b",
+            "function": "sub_140132030"
+          },
+          {
+            "from": "0x1401566cb",
+            "function": "sub_140156620"
+          },
+          {
+            "from": "0x14016b9ea",
+            "function": "sub_14016b910"
+          },
+          {
+            "from": "0x14016ee0d",
+            "function": "sub_14016ecf0"
+          },
+          {
+            "from": "0x14016f1fa",
+            "function": "sub_14016ee30"
+          },
+          {
+            "from": "0x140404102",
+            "function": "sub_140403780"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Unexpected GetClientRect failure: please report this error to https://github.com/rust-windowing/winit"
+      },
+      {
+        "address": "0x140c74d76",
+        "references": [],
+        "section": ".rdata",
+        "text": "Copyright (c) 2018 Source Foundry Authors / Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.HackRegularSourceFoundry: Hack: 2018Hack RegularVersion 3.003;[3114f1256]-release; ttfautohint (v1.7) -l 6 -r 50 -G 200 -x 10 -H 181 -D latn -f latn -m \"Hack-Regular-TA.txt\" -w G -W -t -X \"\"Hack-RegularSource FoundrySource Foundry Authorshttps://github.com/source-foundryhttps://github.com/source-foundry/HackThe work in the Hack project is Copyright 2018 Source Foundry Authors and licensed under the MIT License\n\nThe work in the DejaVu project was committed to the public domain.\n\nBitstream Vera Sans Mono Copyright 2003 Bitstream Inc. and licensed under the Bitstream Vera License with Reserved Font Names \"Bitstream\" and \"Vera\"\n\nMIT License\n\nCopyright (c) 2018 Source Foundry Authors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\nBITSTREAM VERA LICENSE\n\nCopyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is a trademark of Bitstream, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of the fonts accompanying this license (\"Fonts\") and associated documentation files (the \"Font Software\"), to reproduce and distribute the Font Software, including without limitation the rights to use, copy, merge, publish, distribute, and/or sell copies of the Font Software, and to permit persons to whom the Font Software is furnished to do so, subject to the following conditions:\n\nThe above copyright and trademark notices and this permission notice shall be included in all copies of one or more of the Font Software typefaces.\n\nThe Font Software may be modified, altered, or added to, and in particular the designs of glyphs or characters in the Fonts may be modified and additional glyphs or characters may be added to the Fonts, only if the fonts are renamed to names not containing either the words \"Bitstream\" or the word \"Vera\".\n\nThis License becomes null and void to the extent applicable to Fonts or Font Software that has been modified and is distributed under the \"Bitstream Vera\" names.\n\nThe Font Software may be sold as part of a larger software package but no copy of one or more of the Font Software typefaces may be sold by itself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME FOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.\n\nExcept as contained in this notice, the names of Gnome, the Gnome Foundation, and Bitstream Inc., shall not be used in advertising or otherwise to promote the sale, use or other dealings in this Font Software without prior written authorization from the Gnome Foundation or Bitstream Inc., respectively. For fur"
+      },
+      {
+        "address": "0x140d8ecf8",
+        "references": [
+          {
+            "from": "0x140a1f444",
+            "function": "sub_140a1f440"
+          }
+        ],
+        "section": ".rdata",
+        "text": "wgl function was not loadedE:\\Github\\emulama\\rust-cli\\target\\release\\build\\glutin_wgl_sys/bcf0d23092ce76af\\out/wgl_extra_bindings.rs"
+      },
+      {
+        "address": "0x140dc7410",
+        "references": [
+          {
+            "from": "0x140dc7478",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "C:\\Users\\windows\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\wgpu-core-0.19.4\\src\\hub.rs"
+      },
+      {
+        "address": "0x140dc9afa",
+        "references": [
+          {
+            "from": "0x140840e01",
+            "function": "sub_14083bf70"
+          },
+          {
+            "from": "0x14085c8c9",
+            "function": "sub_140858110"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Please report it to https://github.com/gfx-rs/wgpu"
+      }
+    ],
+    "total": 41
+  },
+  "summary": "41 strings match \"hub\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 41,
+    "total": 41
+  },
+  "locations": [],
+  "links": []
+}

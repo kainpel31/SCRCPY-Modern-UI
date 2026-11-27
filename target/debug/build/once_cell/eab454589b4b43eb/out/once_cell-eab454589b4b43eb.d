@@ -1,0 +1,9 @@
+d:\Codingan Project\CA-AIMllama\target\debug\build\once_cell/eab454589b4b43eb\out\once_cell-eab454589b4b43eb.d: C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\once_cell-1.21.4\src\lib.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\once_cell-1.21.4\src\imp_std.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\once_cell-1.21.4\src\race.rs
+
+d:\Codingan Project\CA-AIMllama\target\debug\build\once_cell/eab454589b4b43eb\out\libonce_cell-eab454589b4b43eb.rlib: C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\once_cell-1.21.4\src\lib.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\once_cell-1.21.4\src\imp_std.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\once_cell-1.21.4\src\race.rs
+
+d:\Codingan Project\CA-AIMllama\target\debug\build\once_cell/eab454589b4b43eb\out\libonce_cell-eab454589b4b43eb.rmeta: C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\once_cell-1.21.4\src\lib.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\once_cell-1.21.4\src\imp_std.rs C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\once_cell-1.21.4\src\race.rs
+
+C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\once_cell-1.21.4\src\lib.rs:
+C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\once_cell-1.21.4\src\imp_std.rs:
+C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\once_cell-1.21.4\src\race.rs:

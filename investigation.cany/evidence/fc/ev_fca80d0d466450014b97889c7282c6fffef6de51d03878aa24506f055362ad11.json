@@ -1,0 +1,1372 @@
+{
+  "id": "ev_fca80d0d466450014b97889c7282c6fffef6de51d03878aa24506f055362ad11",
+  "subject": {
+    "kind": "pe",
+    "sha256": "ed7869ce32f9c393e4ebd08e6f430e5aea56d684cde1ceb0e34d43b56c7a466f",
+    "name": "aimllama.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "phone"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x140a616fa",
+        "references": [
+          {
+            "from": "0x1409dc7c4",
+            "function": "sub_1409da280"
+          }
+        ],
+        "section": ".rdata",
+        "text": "phone app to lin"
+      },
+      {
+        "address": "0x140a61765",
+        "references": [
+          {
+            "from": "0x1409dd473",
+            "function": "sub_1409da280"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Start the phone's AOA (privileged injection) server from this PC using the token from `aimllama link`, and hold it up until Enter/Ctrl-C"
+      },
+      {
+        "address": "0x140a618d8",
+        "references": [
+          {
+            "from": "0x1409e0a8a",
+            "function": "sub_1409da280"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Record N seconds off the phone with NO input injected, and say what happened: packets, keyframes, and the finished file (or why none)"
+      },
+      {
+        "address": "0x140a61d89",
+        "references": [
+          {
+            "from": "0x1409ead5b",
+            "function": "sub_1409da280"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Verify a signed offline entitlement token (spec §5 USB-pairing path). Feed a token minted by the backend `issueEntitlementToken` — or, with the phone/backend stubbed, `firebase-backend/functions/scripts/mint-dev-token.mjs` — to prove the offline-verify path with no network"
+      },
+      {
+        "address": "0x140a61f3d",
+        "references": [
+          {
+            "from": "0x1409ec28d",
+            "function": "sub_1409da280"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Pair with a plugged-in phone over USB: relay this desktop's id to the companion app, receive a backend-signed entitlement token, verify it offline (spec §5 USB-pairing — the QR-free path for an offline PC)"
+      },
+      {
+        "address": "0x140a673e0",
+        "references": [
+          {
+            "from": "0x140271ed9",
+            "function": "sub_140271e40"
+          }
+        ],
+        "section": ".rdata",
+        "text": "{}-day streak · open it on your phone"
+      },
+      {
+        "address": "0x140a6741e",
+        "references": [],
+        "section": ".rdata",
+        "text": "`1) — is the Aimllama app installed on the phone?"
+      },
+      {
+        "address": "0x140a67968",
+        "references": [
+          {
+            "from": "0x14028199e",
+            "function": "sub_1402818a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Waiting for your phone"
+      },
+      {
+        "address": "0x140a679f7",
+        "references": [
+          {
+            "from": "0x140280a7f",
+            "function": "sub_14027ff60"
+          }
+        ],
+        "section": ".rdata",
+        "text": "no phone app needed: mirror the phone and map keys to it over the cable"
+      },
+      {
+        "address": "0x140a67bf4",
+        "references": [
+          {
+            "from": "0x14028f3a1",
+            "function": "sub_14028f050"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Pair another phone"
+      },
+      {
+        "address": "0x140a67cd0",
+        "references": [
+          {
+            "from": "0x14025b4b5",
+            "function": "sub_14025b430"
+          },
+          {
+            "from": "0x140a693a8",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "Phone"
+      },
+      {
+        "address": "0x140a67d78",
+        "references": [
+          {
+            "from": "0x14025b7b9",
+            "function": "sub_14025b430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Pro · Free keeps the sound on the phone"
+      },
+      {
+        "address": "0x140a67db4",
+        "references": [
+          {
+            "from": "0x14025b5b8",
+            "function": "sub_14025b430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "from the next session · off keeps the sound on the phone"
+      },
+      {
+        "address": "0x140a67e78",
+        "references": [
+          {
+            "from": "0x14025b87e",
+            "function": "sub_14025b430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "when the phone is on the network, not the cable"
+      },
+      {
+        "address": "0x140a67fd8",
+        "references": [
+          {
+            "from": "0x14025bbf7",
+            "function": "sub_14025b430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "no phone connected"
+      },
+      {
+        "address": "0x140a68448",
+        "references": [
+          {
+            "from": "0x1402287a1",
+            "function": "sub_140228730"
+          }
+        ],
+        "section": ".rdata",
+        "text": "No phone found. With a cable: turn on USB debugging in Developer options and plug in a data cable. Without one: turn on Wireless debugging and use Pair over Wi-Fi below."
+      },
+      {
+        "address": "0x140a684f1",
+        "references": [
+          {
+            "from": "0x140228793",
+            "function": "sub_140228730"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Your phone is on Wireless debugging, but this PC isn't paired with it yet. Press Pair over Wi-Fi below, then on the phone open Wireless debugging → Pair device with QR code and scan it. That one scan pairs and links."
+      },
+      {
+        "address": "0x140a685cb",
+        "references": [
+          {
+            "from": "0x14022877c",
+            "function": "sub_140228730"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Your phone is linked, but this PC can't reach it yet. On the phone: Aimllama → Settings → PC → Connect, then tap Pair device with QR code and scan the code below. That one scan connects them for good."
+      },
+      {
+        "address": "0x140a686f8",
+        "references": [
+          {
+            "from": "0x14022de16",
+            "function": "sub_14022dcf0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Connect your phone (USB or Wi-Fi) to add friends from here."
+      },
+      {
+        "address": "0x140a68990",
+        "references": [
+          {
+            "from": "0x140047a08",
+            "function": "sub_140047660"
+          }
+        ],
+        "section": ".rdata",
+        "text": "phone linked"
+      },
+      {
+        "address": "0x140a68bff",
+        "references": [
+          {
+            "from": "0x14027f5d6",
+            "function": "sub_14027f560"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Link your phone"
+      },
+      {
+        "address": "0x140a68c0e",
+        "references": [
+          {
+            "from": "0x14027f7af",
+            "function": "sub_14027f560"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Scan the code with your phone's camera. It opens Aimllama, or Google Play if it isn't installed yet."
+      },
+      {
+        "address": "0x140a68c72",
+        "references": [
+          {
+            "from": "0x14027f899",
+            "function": "sub_14027f560"
+          }
+        ],
+        "section": ".rdata",
+        "text": "No cable? Use Pair over Wi-Fi below instead: the phone scans it from Wireless debugging, and that one scan pairs and links."
+      },
+      {
+        "address": "0x140a690fb",
+        "references": [
+          {
+            "from": "0x140287bf8",
+            "function": "sub_140287240"
+          }
+        ],
+        "section": ".rdata",
+        "text": "No phone"
+      },
+      {
+        "address": "0x140a69148",
+        "references": [
+          {
+            "from": "0x1402211dc",
+            "function": "sub_1402211b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Check for my phone"
+      },
+      {
+        "address": "0x140a6915a",
+        "references": [
+          {
+            "from": "0x140221214",
+            "function": "sub_1402211b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "live adb list — Connect appears as soon as the phone is ready"
+      },
+      {
+        "address": "0x140a69285",
+        "references": [
+          {
+            "from": "0x140221aa0",
+            "function": "sub_140221920"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Buying is not live yet. It will be sold through Google Play in the phone app, and unlock here at the same time."
+      },
+      {
+        "address": "0x140a694dc",
+        "references": [
+          {
+            "from": "0x14022379b",
+            "function": "sub_140223520"
+          }
+        ],
+        "section": ".rdata",
+        "text": "No phone app linked yet"
+      },
+      {
+        "address": "0x140a69588",
+        "references": [
+          {
+            "from": "0x140223b33",
+            "function": "sub_140223520"
+          }
+        ],
+        "section": ".rdata",
+        "text": "offline — unlock the phone / reseat the cable, then Rescan"
+      },
+      {
+        "address": "0x140a695c4",
+        "references": [
+          {
+            "from": "0x140223aee",
+            "function": "sub_140223520"
+          }
+        ],
+        "section": ".rdata",
+        "text": "waiting — on the phone, tick Always allow and tap Allow"
+      },
+      {
+        "address": "0x140a69648",
+        "references": [
+          {
+            "from": "0x140229d4f",
+            "function": "sub_140229330"
+          }
+        ],
+        "section": ".rdata",
+        "text": "No answer from your phone yet. Open Aimllama Lab on it."
+      },
+      {
+        "address": "0x140a6967f",
+        "references": [
+          {
+            "from": "0x140229c6d",
+            "function": "sub_140229330"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Sending to your phone…"
+      },
+      {
+        "address": "0x140a69697",
+        "references": [
+          {
+            "from": "0x140229ca8",
+            "function": "sub_140229330"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Your phone didn't answer. Is it connected?"
+      },
+      {
+        "address": "0x140a69734",
+        "references": [
+          {
+            "from": "0x140229481",
+            "function": "sub_140229330"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Pick your gamertag on your phone"
+      },
+      {
+        "address": "0x140a69754",
+        "references": [
+          {
+            "from": "0x1402294b8",
+            "function": "sub_140229330"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Open Aimllama Lab on your phone and sign in: it asks for one straight away. Your friends show up here after that."
+      },
+      {
+        "address": "0x140a697c5",
+        "references": [
+          {
+            "from": "0x140259eb9",
+            "function": "sub_140259ca0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Your profile lives on your phone"
+      },
+      {
+        "address": "0x140a697e5",
+        "references": [
+          {
+            "from": "0x14025a02c",
+            "function": "sub_140259ca0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "It shows here once the phone has Aimllama 1.1 and is linked to this PC."
+      },
+      {
+        "address": "0x140a698b2",
+        "references": [
+          {
+            "from": "0x1400b7e28",
+            "function": "sub_1400b7900"
+          }
+        ],
+        "section": ".rdata",
+        "text": "The phone kept its copy"
+      },
+      {
+        "address": "0x140a698d3",
+        "references": [
+          {
+            "from": "0x1400b7f89",
+            "function": "sub_1400b7900"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Not on the phone yet"
+      },
+      {
+        "address": "0x140a6997c",
+        "references": [
+          {
+            "from": "0x1400bb320",
+            "function": "sub_1400bb2e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Saved here, not on the phone"
+      },
+      {
+        "address": "0x140a69a18",
+        "references": [
+          {
+            "from": "0x1400bb71d",
+            "function": "sub_1400bb4b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "phone overlay started — it takes over if the PC goes"
+      },
+      {
+        "address": "0x140a69a71",
+        "references": [],
+        "section": ".rdata",
+        "text": "phone overlay not started: "
+      },
+      {
+        "address": "0x140a69b40",
+        "references": [],
+        "section": ".rdata",
+        "text": "`1) — is the Aimllama app installed on the phone?"
+      },
+      {
+        "address": "0x140a69df0",
+        "references": [
+          {
+            "from": "0x1401aadf8",
+            "function": "sub_1401a82f0"
+          },
+          {
+            "from": "0x14026b56c",
+            "function": "sub_140269dc0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Phone is on 2.4 GHz Wi-Fi — 5 GHz or the cable will be steadier"
+      },
+      {
+        "address": "0x140a6a010",
+        "references": [
+          {
+            "from": "0x1402c0c72",
+            "function": "sub_1402c09b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "nothing to start without a linked phoneOn the phone: Developer options → Wireless debugging → Pair device with QR code, then scan this.\tНа телефоне: Для разработчиков → Отладка по Wi-Fi → Подключить устройство с помощью QR-кода, затем отсканируйте этот код.\nPaired with {} — connecting…\tСопряжено с {} — подключение…\nConnected over Wi-Fi ({}). Tap LINK on the phone to finish.\tПодключено по Wi-Fi ({}). Нажмите LINK на телефоне, чтобы завершить.\nConnected and linked. Press Done to play.\tПодключено и связано. Нажмите «Готово», чтобы играть.\nConnected over Wi-Fi ({}). The phone appears in the list above.\tПодключено по Wi-Fi ({}). Телефон появится в списке выше.\nNo pairing request seen in three minutes. Check both are on the same Wi-Fi, or use the code below.\tЗа три минуты запроса на сопряжение не было. Проверьте, что оба устройства в одной сети Wi-Fi, или используйте код ниже.\nadb pair refused: {}\tadb pair отклонён: {}\nPaired with {}, but its connect port never showed up on mDNS. Type the IP address & port from the Wireless debugging screen below.\tСопряжено с {}, но его порт подключения так и не появился в mDNS. Введите IP-адрес и порт с экрана «Отладка по Wi-Fi» ниже.\nEnter the IP address & port and the six-digit code the phone shows.\tВведите IP-адрес и порт и шестизначный код, который показывает телефон.\nPairing failed: {}\tСопряжение не удалось: {}\nConnect failed: {}\tПодключение не удалось: {}\ncould not read the log: {}\tне удалось прочитать лог: {}\ncould not stage the log: {}\tне удалось подготовить лог: {}\nthe log is too big to send — try again after a shorter session\tлог слишком большой — попробуйте снова после более короткой сессии\ntoo many reports from this network — wait an hour\tслишком много отчётов из этой сети — подождите час\ncurl is missing — Windows 10 1803 or newer has it\tнет curl — он есть в Windows 10 1803 и новее\naimllama.com answered {}\taimllama.com ответил {}\nversion check failed (curl exit {})\tпроверка версии не удалась (код curl {})\nversion.json is missing version/url\tв version.json нет version/url\nthis copy was not installed by the setup - get the new one from the site\tэта копия установлена не через установщик - скачайте новую с сайта\ndownload failed (curl exit {})\tзагрузка не удалась (код curl {})\ndownloaded file did not match its published hash — not installed\tскачанный файл не совпал с опубликованным хешем — не установлено\ncould not start the installer: {}\tне удалось запустить установщик: {}\nsound and picture are saved separately in {}\tзвук и изображение сохранены отдельно в {}\ncould not finish the file: {}\tне удалось завершить файл: {}\nUndone: {}\tОтменено: {}\nRedone: {}\tПовторено: {}\nTHIS GAME · F1 F2 F3 swap\tЭТА ИГРА · F1 F2 F3 смена\nLayouts\tРаскладки\nneeds Pro\tнужен Pro\nmore layouts for every game\tбольше раскладок для каждой игры\nMore layouts\tБольше раскладок\nthe layout you are editing\tраскладка, которую вы редактируете\nedit layout {} — {}\tредактировать раскладку {} — {}\nsave or revert first — switching reloads from the file\tсначала сохраните или откатите — переключение загружает из файла\nempty\tпусто\nstart one from a template below\tначните с шаблона ниже\nOver the limit\tСверх лимита\nnot offered in play\tне показывается в игре\nNew\tНовая\nfrom a template\tиз шаблона\nstart a NEW numbered layout from this template\tсоздать НОВУЮ нумерованную раскладку из этого шаблона\nmade {}\tсоздана {}\nThis layout\tЭта раскладка\nname this layout\tназовите эту раскладку\nDuplicate\tДублировать\ncopy this layout into the next free slot and edit the copy\tскопировать раскладку в следующий свободный слот и редактировать копию\nsave or revert first\tсначала сохраните или откатите\ncopied to {}\tскопировано в {}\nShare\tПоделиться\nas a code\tкодом\ncopy the whole layout as one pasteable string\tскопировать всю раскладку одной строкой для вставки\ncopied · characters: {}\tскопировано · символов: {}\nreplace this layout with the code in the box\tзаменить эту раскладку кодом из поля\nloaded · keys: {}\tзагружено · клавиш: {}\nloaded · keys: {} — made for {}\tзагружено · клавиш: {} — сделано для {}\npaste a code here\tвставьте код сюда\nDelete\tУдалить\nremove th"
+      },
+      {
+        "address": "0x140a9a47a",
+        "references": [],
+        "section": ".rdata",
+        "text": " from the phone does not parse"
+      },
+      {
+        "address": "0x140a9a910",
+        "references": [
+          {
+            "from": "0x14027338b",
+            "function": "sub_140272110"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Play carries on on the phone. This window rejoins by itself."
+      },
+      {
+        "address": "0x140a9a960",
+        "references": [],
+        "section": ".rdata",
+        "text": "phone sync: "
+      },
+      {
+        "address": "0x140a9a9ab",
+        "references": [],
+        "section": ".rdata",
+        "text": " on the phone: "
+      },
+      {
+        "address": "0x140a9aa65",
+        "references": [
+          {
+            "from": "0x140270952",
+            "function": "sub_14026f7c0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Collect on your phone"
+      },
+      {
+        "address": "0x140a9aae0",
+        "references": [
+          {
+            "from": "0x14027ccb8",
+            "function": "sub_14027cbc0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "No games on the phone yet"
+      },
+      {
+        "address": "0x140a9ab30",
+        "references": [
+          {
+            "from": "0x14026b241",
+            "function": "sub_140269dc0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "no phone ready on adb"
+      },
+      {
+        "address": "0x140a9d60b",
+        "references": [
+          {
+            "from": "0x1402208dd",
+            "function": "sub_1402208b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "No phone connected"
+      },
+      {
+        "address": "0x140a9d61d",
+        "references": [
+          {
+            "from": "0x1402209d9",
+            "function": "sub_1402208b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Aimllama casts your real phone — it needs one on USB or Wi-Fi."
+      },
+      {
+        "address": "0x140a9d65d",
+        "references": [
+          {
+            "from": "0x140220ad7",
+            "function": "sub_1402208b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "On the phone: Settings → About phone → tap \"Build number\" seven times."
+      },
+      {
+        "address": "0x140a9e25b",
+        "references": [
+          {
+            "from": "0x1401617c8",
+            "function": "sub_14015bcc0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "no frame has arrived from the phone"
+      },
+      {
+        "address": "0x140a9ec78",
+        "references": [
+          {
+            "from": "0x140110fb1",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "game handed back to the phone — its overlay is up"
+      },
+      {
+        "address": "0x140a9ecab",
+        "references": [
+          {
+            "from": "0x140110ea6",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "(phone overlay not started on hand-back: "
+      },
+      {
+        "address": "0x140a9ee06",
+        "references": [
+          {
+            "from": "0x1400bd608",
+            "function": "sub_1400bc0b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "the Free Wi-Fi minute is over — play goes back to the phone until the cable is in"
+      },
+      {
+        "address": "0x140a9ee78",
+        "references": [
+          {
+            "from": "0x1400bd24f",
+            "function": "sub_1400bc0b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "the phone is on the Aimllama app — back to the hub until the game returns"
+      },
+      {
+        "address": "0x140a9ef70",
+        "references": [
+          {
+            "from": "0x1400bd166",
+            "function": "sub_1400bc0b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "the phone keeps dropping — waiting before switching"
+      },
+      {
+        "address": "0x140a9f000",
+        "references": [
+          {
+            "from": "0x1400bddeb",
+            "function": "sub_1400bc0b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "transport gone — the same phone is still here, switching"
+      },
+      {
+        "address": "0x140a9f03a",
+        "references": [
+          {
+            "from": "0x1400bd49f",
+            "function": "sub_1400bc0b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "the phone dropped too many sessions — not switching, play goes back to the phone"
+      },
+      {
+        "address": "0x140a9f0d2",
+        "references": [],
+        "section": ".rdata",
+        "text": "`k) — handing play back to the phone; the desktop returns to the hub and re-attaches when the phone is back"
+      },
+      {
+        "address": "0x140a9f140",
+        "references": [
+          {
+            "from": "0x1400bcb28",
+            "function": "sub_1400bc0b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "TRANSPORT FLAPPING — it drops in and out faster than a session can                          hold, so play goes back to the phone and the hub retries"
+      },
+      {
+        "address": "0x140a9f428",
+        "references": [
+          {
+            "from": "0x1400bdb7c",
+            "function": "sub_1400bc0b0"
+          },
+          {
+            "from": "0x1409d4bb1",
+            "function": "sub_1409d2f70"
+          }
+        ],
+        "section": ".rdata",
+        "text": "The connection to the phone keeps dropping, so the PC stopped reconnecting. Check the cable or Wi-Fi, then press Launch."
+      },
+      {
+        "address": "0x140a9f500",
+        "references": [
+          {
+            "from": "0x1409d3e5e",
+            "function": "sub_1409d2f70"
+          }
+        ],
+        "section": ".rdata",
+        "text": "the phone dropped too many sessions — not reconnecting by itself"
+      },
+      {
+        "address": "0x140a9f720",
+        "references": [
+          {
+            "from": "0x1400c2e63",
+            "function": "sub_1400c2bf0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "a session was dropped by the phone"
+      },
+      {
+        "address": "0x140a9fd51",
+        "references": [],
+        "section": ".rdata",
+        "text": " is not the linked phone ("
+      },
+      {
+        "address": "0x140a9fd8e",
+        "references": [
+          {
+            "from": "0x1401228f4",
+            "function": "sub_1401224a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "finding the Aimllama APK on the phone"
+      },
+      {
+        "address": "0x140a9ff04",
+        "references": [
+          {
+            "from": "0x1401227a6",
+            "function": "sub_1401224a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "[aoa] no phone linked — run `aimllama link` to enable PC-hosted AOA\nsrc\\pair.rs"
+      },
+      {
+        "address": "0x140a9ff82",
+        "references": [
+          {
+            "from": "0x140226efb",
+            "function": "sub_140226bc0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Enter the IP address & port and the six-digit code the phone shows."
+      },
+      {
+        "address": "0x140aa0168",
+        "references": [
+          {
+            "from": "0x1402255ec",
+            "function": "sub_1402253d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "On the phone: Developer options → Wireless debugging → Pair device with QR code, then scan this."
+      },
+      {
+        "address": "0x140aa01ec",
+        "references": [
+          {
+            "from": "0x140225d36",
+            "function": "sub_1402253d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Connected over Wi-Fi ({}). The phone appears in the list above."
+      },
+      {
+        "address": "0x140aa0254",
+        "references": [
+          {
+            "from": "0x1402257d7",
+            "function": "sub_1402253d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Connected over Wi-Fi ({}). Tap LINK on the phone to finish."
+      },
+      {
+        "address": "0x140aa0e40",
+        "references": [
+          {
+            "from": "0x1402b4479",
+            "function": "sub_1402b4210"
+          }
+        ],
+        "section": ".rdata",
+        "text": "control queue full of presses/releases — the phone stopped draining; injections are being dropped"
+      },
+      {
+        "address": "0x140aa0ea3",
+        "references": [
+          {
+            "from": "0x1402b46b8",
+            "function": "sub_1402b4210"
+          }
+        ],
+        "section": ".rdata",
+        "text": "control queue full — dropping superseded aim MOVEs; the phone is behind"
+      },
+      {
+        "address": "0x140aa1790",
+        "references": [
+          {
+            "from": "0x1401ab05b",
+            "function": "sub_1401a82f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "attaching to the game already running on the phone"
+      },
+      {
+        "address": "0x140aa17c2",
+        "references": [
+          {
+            "from": "0x1401aa67d",
+            "function": "sub_1401a82f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "phone is back — resuming"
+      },
+      {
+        "address": "0x140aa18d1",
+        "references": [],
+        "section": ".rdata",
+        "text": "saving the phone's serial: "
+      },
+      {
+        "address": "0x140aa18f2",
+        "references": [
+          {
+            "from": "0x1401a98d8",
+            "function": "sub_1401a82f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "the phone says this pairing is over — forgetting it"
+      },
+      {
+        "address": "0x140aa2128",
+        "references": [
+          {
+            "from": "0x14005e0e5",
+            "function": "sub_14005df30"
+          }
+        ],
+        "section": ".rdata",
+        "text": "entitlement dropped: the phone's account is not Pro"
+      },
+      {
+        "address": "0x140aa22f2",
+        "references": [
+          {
+            "from": "0x140056de0",
+            "function": "sub_140056a30"
+          }
+        ],
+        "section": ".rdata",
+        "text": "entitlement received from the phone"
+      },
+      {
+        "address": "0x140aa24e0",
+        "references": [
+          {
+            "from": "0x14005695a",
+            "function": "sub_140056680"
+          }
+        ],
+        "section": ".rdata",
+        "text": "request is not from the linked phone"
+      },
+      {
+        "address": "0x140aa2537",
+        "references": [
+          {
+            "from": "0x1400568c9",
+            "function": "sub_140056680"
+          }
+        ],
+        "section": ".rdata",
+        "text": "unauthenticated request — update the Aimllama app on the phone"
+      },
+      {
+        "address": "0x140aa2740",
+        "references": [
+          {
+            "from": "0x1409d33dc",
+            "function": "sub_1409d2f70"
+          }
+        ],
+        "section": ".rdata",
+        "text": "removed the phone's old adb key copy (this PC uses its own key now)"
+      },
+      {
+        "address": "0x140aa279b",
+        "references": [
+          {
+            "from": "0x1402c1c04",
+            "function": "sub_1402c1930"
+          }
+        ],
+        "section": ".rdata",
+        "text": "  Scan with Aimllama on your phone\n"
+      },
+      {
+        "address": "0x140aa28bf",
+        "references": [
+          {
+            "from": "0x14004a2d1",
+            "function": "sub_140048450"
+          }
+        ],
+        "section": ".rdata",
+        "text": "entitlement for a phone that is not linked"
+      },
+      {
+        "address": "0x140aa28e9",
+        "references": [
+          {
+            "from": "0x14004ae4f",
+            "function": "sub_140048450"
+          },
+          {
+            "from": "0x14004b060",
+            "function": "sub_140048450"
+          }
+        ],
+        "section": ".rdata",
+        "text": "profile from a phone that is not linked"
+      },
+      {
+        "address": "0x140aa299e",
+        "references": [],
+        "section": ".rdata",
+        "text": "|phone|"
+      },
+      {
+        "address": "0x140aa29ff",
+        "references": [
+          {
+            "from": "0x14004d412",
+            "function": "sub_140048450"
+          }
+        ],
+        "section": ".rdata",
+        "text": "this phone app is too old to link — update Aimllama on the phone"
+      },
+      {
+        "address": "0x140aa2a41",
+        "references": [
+          {
+            "from": "0x14004a197",
+            "function": "sub_140048450"
+          }
+        ],
+        "section": ".rdata",
+        "text": "revoke from a phone that is not linked"
+      },
+      {
+        "address": "0x140aa2a79",
+        "references": [
+          {
+            "from": "0x14004a3a8",
+            "function": "sub_140048450"
+          }
+        ],
+        "section": ".rdata",
+        "text": "probe from a phone that is not linked"
+      },
+      {
+        "address": "0x140aa2aa8",
+        "references": [
+          {
+            "from": "0x14004a248",
+            "function": "sub_140048450"
+          }
+        ],
+        "section": ".rdata",
+        "text": "unlink for a phone that is not linked"
+      },
+      {
+        "address": "0x140aa2acd",
+        "references": [
+          {
+            "from": "0x14004a743",
+            "function": "sub_140048450"
+          }
+        ],
+        "section": ".rdata",
+        "text": "phone logged out — pairing forgotten"
+      },
+      {
+        "address": "0x140aa2b48",
+        "references": [
+          {
+            "from": "0x1402c1ba3",
+            "function": "sub_1402c1930"
+          }
+        ],
+        "section": ".rdata",
+        "text": "1(could not encode QR — open this on the phone)\n"
+      },
+      {
+        "address": "0x140aa2c36",
+        "references": [
+          {
+            "from": "0x140107191",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "the phone's layout listing was cut off"
+      },
+      {
+        "address": "0x140aa2c70",
+        "references": [
+          {
+            "from": "0x140109419",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layouts synced with the phone"
+      },
+      {
+        "address": "0x140aa2cb0",
+        "references": [
+          {
+            "from": "0x14010807a",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layout was deleted on the phone — removing the PC copy"
+      },
+      {
+        "address": "0x140aa2ce8",
+        "references": [
+          {
+            "from": "0x1401072c6",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "<layout sync skipped — could not list the phone's layouts: "
+      },
+      {
+        "address": "0x140aa3613",
+        "references": [
+          {
+            "from": "0x1402c3197",
+            "function": "sub_1402c2db0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "adb forward to the phone's pairing socket — is the app open (relay running)?src\\pairing.rs"
+      },
+      {
+        "address": "0x140aa3790",
+        "references": [
+          {
+            "from": "0x1402c398c",
+            "function": "sub_1402c2db0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "+phone relayed a token we could not accept: "
+      },
+      {
+        "address": "0x140aa395f",
+        "references": [
+          {
+            "from": "0x1402c48c7",
+            "function": "sub_1402c4820"
+          }
+        ],
+        "section": ".rdata",
+        "text": "no devices — plug in a phone with USB debugging enabled (`aimllama doctor` to diagnose)\n"
+      },
+      {
+        "address": "0x140aa39b9",
+        "references": [
+          {
+            "from": "0x1400ff3c6",
+            "function": "sub_1400ff360"
+          }
+        ],
+        "section": ".rdata",
+        "text": "unknown phone op"
+      },
+      {
+        "address": "0x140aa3f3b",
+        "references": [],
+        "section": ".rdata",
+        "text": "? unauthorized — accept the USB-debugging prompt on the phone\n"
+      },
+      {
+        "address": "0x140aa496a",
+        "references": [
+          {
+            "from": "0x140125dcf",
+            "function": "sub_1401240a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "asking the phone to start the game"
+      },
+      {
+        "address": "0x140aa498c",
+        "references": [
+          {
+            "from": "0x140125efd",
+            "function": "sub_1401240a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "no picture from the phone within 20 s"
+      },
+      {
+        "address": "0x140aaa3ad",
+        "references": [
+          {
+            "from": "0x1409d48bc",
+            "function": "sub_1409d2f70"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Could not start a session with the phone. Replug it or check Wi-Fi, then Launch again."
+      },
+      {
+        "address": "0x140aaa4b0",
+        "references": [
+          {
+            "from": "0x1409d3e49",
+            "function": "sub_1409d2f70"
+          }
+        ],
+        "section": ".rdata",
+        "text": "the phone keeps dropping — waiting before reconnecting"
+      },
+      {
+        "address": "0x140aaa4e8",
+        "references": [
+          {
+            "from": "0x1402747a2",
+            "function": "sub_140274710"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Plug the phone in with USB debugging on — or, for Wi-Fi, pair it once under Devices."
+      },
+      {
+        "address": "0x140aaa53e",
+        "references": [
+          {
+            "from": "0x140274805",
+            "function": "sub_140274710"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Phone is {} — reconnect it."
+      },
+      {
+        "address": "0x140aaa55b",
+        "references": [
+          {
+            "from": "0x140274a06",
+            "function": "sub_140274710"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Tap “Allow USB debugging” on the phone."
+      },
+      {
+        "address": "0x140aaa586",
+        "references": [
+          {
+            "from": "0x140274752",
+            "function": "sub_140274710"
+          }
+        ],
+        "section": ".rdata",
+        "text": "The phone is on Wi-Fi; wireless is Pro — plug the cable in."
+      },
+      {
+        "address": "0x140aaa5c3",
+        "references": [
+          {
+            "from": "0x14027483e",
+            "function": "sub_140274710"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Phone on adb"
+      },
+      {
+        "address": "0x140aaa62c",
+        "references": [
+          {
+            "from": "0x140274995",
+            "function": "sub_140274710"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Phone linked"
+      },
+      {
+        "address": "0x140aaa638",
+        "references": [
+          {
+            "from": "0x1402749ae",
+            "function": "sub_140274710"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Optional: scan the QR on the phone, or Link by USB — it unlocks the low-latency path."
+      },
+      {
+        "address": "0x140c01d09",
+        "references": [
+          {
+            "from": "0x14021e61a",
+            "function": "sub_14021e520"
+          }
+        ],
+        "section": ".rdata",
+        "text": "click where this key presses next — the phone is already on that screen"
+      },
+      {
+        "address": "0x140c01d9d",
+        "references": [
+          {
+            "from": "0x14021e664",
+            "function": "sub_14021e520"
+          }
+        ],
+        "section": ".rdata",
+        "text": "the menu is open on the phone — click the game's button that closes it"
+      },
+      {
+        "address": "0x140c025eb",
+        "references": [
+          {
+            "from": "0x140229ea7",
+            "function": "sub_140229330"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Your phone couldn't reach the server"
+      },
+      {
+        "address": "0x140c0260f",
+        "references": [
+          {
+            "from": "0x140229dbc",
+            "function": "sub_140229330"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Sign in on your phone first"
+      },
+      {
+        "address": "0x140c026b9",
+        "references": [
+          {
+            "from": "0x140225439",
+            "function": "sub_1402253d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "pair once, then the phone connects by itself"
+      },
+      {
+        "address": "0x140c026e5",
+        "references": [
+          {
+            "from": "0x140225496",
+            "function": "sub_1402253d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "The phone shows up here over Wi-Fi only after it has been paired with this PC — once."
+      },
+      {
+        "address": "0x140c0273c",
+        "references": [
+          {
+            "from": "0x140225975",
+            "function": "sub_1402253d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "No camera handy, or the QR never pairs? On the phone tap “Pair device with pairing code” and copy what it shows:"
+      },
+      {
+        "address": "0x140c2e4a2",
+        "references": [
+          {
+            "from": "0x140208325",
+            "function": "sub_1402063e0"
+          },
+          {
+            "from": "0x1409e7c29",
+            "function": "sub_1409da280"
+          }
+        ],
+        "section": ".rdata",
+        "text": "NewPrintSaveSpellCheckKey11Key12AudioBalanceLeftAudioBalanceRightAudioBassBoostDownAudioBassBoostToggleAudioBassBoostUpAudioFaderFrontAudioFaderRearAudioSurroundModeNextAudioTrebleDownAudioTrebleUpMicrophoneToggleMicrophoneVolumeDownMicrophoneVolumeUpMicrophoneVolumeMuteSpeechCorrectionListSpeechInputToggleLaunchApplication1LaunchApplication2LaunchCalendarLaunchContactsLaunchMediaPlayerLaunchMusicPlayerLaunchPhoneLaunchScreenSaverLaunchSpreadsheetLaunchWebBrowserLaunchWebCamLaunchWordProcessorAppSwitchCallCameraCameraFocusEndCallGoBackGoHomeHeadsetHookLastNumberRedialNotificationMannerModeVoiceDialTVTV3DModeTVAntennaCableTVAudioDescriptionTVAudioDescriptionMixDownTVAudioDescriptionMixUpTVContentsMenuTVDataServiceTVInputTVInputComponent1TVInputComponent2TVInputComposite1TVInputComposite2TVInputHDMI1TVInputHDMI2TVInputHDMI3TVInputHDMI4TVInputVGA1TVMediaContextTVNetworkTVNumberEntryTVPowerTVRadioServiceTVSatelliteTVSatelliteBSTVSatelliteCSTVSatelliteToggleTVTerrestrialAnalogTVTerrestrialDigitalTVTimerAVRInputAVRPowerColorF0RedColorF1GreenColorF2YellowColorF3BlueColorF4GreyColorF5BrownClosedCaptionToggleDimmerDisplaySwapDVRExitFavoriteClear0FavoriteClear1FavoriteClear2FavoriteClear3FavoriteRecall0FavoriteRecall1FavoriteRecall2FavoriteRecall3FavoriteStore0FavoriteStore1FavoriteStore2FavoriteStore3GuideGuideNextDayGuidePreviousDayInstantReplay"
+      }
+    ],
+    "total": 124
+  },
+  "summary": "124 strings match \"phone\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 124,
+    "total": 124
+  },
+  "locations": [],
+  "links": []
+}

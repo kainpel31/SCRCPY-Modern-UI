@@ -1,0 +1,173 @@
+{
+  "id": "ev_6fd19375987ee7717e8744bdc75a1f1b02144193ef60c730fe57e8a3be622823",
+  "subject": {
+    "kind": "pe",
+    "sha256": "ed7869ce32f9c393e4ebd08e6f430e5aea56d684cde1ceb0e34d43b56c7a466f",
+    "name": "aimllama.exe"
+  },
+  "operation": "native_pe_resources_list",
+  "params": {
+    "max_entries": 16384,
+    "path": "D:\\Aimllama\\aimllama.exe"
+  },
+  "result": {
+    "entries": [
+      {
+        "codepage": 0,
+        "file_offset": 16538416,
+        "language": 1033,
+        "name": "1",
+        "rva": "0xfc8930",
+        "sha256": "cc82e41cf71769b7aab15eb87748f0b8c75245035b6ed596e59fac736803d161",
+        "size": 104,
+        "type": "RT_GROUP_ICON"
+      },
+      {
+        "codepage": 0,
+        "file_offset": 16487360,
+        "language": 1033,
+        "name": "1",
+        "rva": "0xfbc1c0",
+        "sha256": "0dbb133c86a9d6bb68ef16ffc1cff9f71dcc27c20a4b965b80f3f42675b1f757",
+        "size": 766,
+        "type": "RT_ICON"
+      },
+      {
+        "codepage": 0,
+        "file_offset": 16488128,
+        "language": 1033,
+        "name": "2",
+        "rva": "0xfbc4c0",
+        "sha256": "a799f0c42aba88ba324dcfddb85a40f6d57b9b1e90e37eb8d08d7b1917f15d2d",
+        "size": 1368,
+        "type": "RT_ICON"
+      },
+      {
+        "codepage": 0,
+        "file_offset": 16489496,
+        "language": 1033,
+        "name": "3",
+        "rva": "0xfbca18",
+        "sha256": "424d230c39bce924eaf3a2d6f35bcbab364c7f68c4bba78c3d0cd13195f77ebc",
+        "size": 1979,
+        "type": "RT_ICON"
+      },
+      {
+        "codepage": 0,
+        "file_offset": 16491480,
+        "language": 1033,
+        "name": "4",
+        "rva": "0xfbd1d8",
+        "sha256": "7f0f55889c46d60a57a3e3d28457fd7659b26293d8b407bedaa27c686dcd3f43",
+        "size": 3465,
+        "type": "RT_ICON"
+      },
+      {
+        "codepage": 0,
+        "file_offset": 16494952,
+        "language": 1033,
+        "name": "5",
+        "rva": "0xfbdf68",
+        "sha256": "7a6a98c253362739da1f5a4a2087b0ff80aabfb14ecadd879ee09887a9ff4c69",
+        "size": 4968,
+        "type": "RT_ICON"
+      },
+      {
+        "codepage": 0,
+        "file_offset": 16499920,
+        "language": 1033,
+        "name": "6",
+        "rva": "0xfbf2d0",
+        "sha256": "a36a16e8238d2603eabc52418f3e58f2a944b1651f7e5ff7f3abac56234a9254",
+        "size": 11924,
+        "type": "RT_ICON"
+      },
+      {
+        "codepage": 0,
+        "file_offset": 16511848,
+        "language": 1033,
+        "name": "7",
+        "rva": "0xfc2168",
+        "sha256": "44954452dc233ce6a6bb2e431a36d05a89b0d86cd332091b647367ff4453d4c5",
+        "size": 26563,
+        "type": "RT_ICON"
+      }
+    ],
+    "icon_groups": [
+      {
+        "icons": [
+          {
+            "bit_count": 32,
+            "bytes": 766,
+            "height": 16,
+            "icon_id": 1,
+            "width": 16
+          },
+          {
+            "bit_count": 32,
+            "bytes": 1368,
+            "height": 24,
+            "icon_id": 2,
+            "width": 24
+          },
+          {
+            "bit_count": 32,
+            "bytes": 1979,
+            "height": 32,
+            "icon_id": 3,
+            "width": 32
+          },
+          {
+            "bit_count": 32,
+            "bytes": 3465,
+            "height": 48,
+            "icon_id": 4,
+            "width": 48
+          },
+          {
+            "bit_count": 32,
+            "bytes": 4968,
+            "height": 64,
+            "icon_id": 5,
+            "width": 64
+          },
+          {
+            "bit_count": 32,
+            "bytes": 11924,
+            "height": 128,
+            "icon_id": 6,
+            "width": 128
+          },
+          {
+            "bit_count": 32,
+            "bytes": 26563,
+            "height": 256,
+            "icon_id": 7,
+            "width": 256
+          }
+        ],
+        "name": "1"
+      }
+    ],
+    "manifest": null,
+    "truncated": false,
+    "version": null
+  },
+  "summary": "8 resources, 1 icon groups.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 8,
+    "total": 8
+  },
+  "locations": [],
+  "links": []
+}

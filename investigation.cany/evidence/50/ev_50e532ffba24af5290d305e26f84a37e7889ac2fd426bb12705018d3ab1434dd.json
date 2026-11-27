@@ -1,0 +1,487 @@
+{
+  "id": "ev_50e532ffba24af5290d305e26f84a37e7889ac2fd426bb12705018d3ab1434dd",
+  "subject": {
+    "kind": "pe",
+    "sha256": "ed7869ce32f9c393e4ebd08e6f430e5aea56d684cde1ceb0e34d43b56c7a466f",
+    "name": "aimllama.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "mirror"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x140a618ab",
+        "references": [
+          {
+            "from": "0x1409df81b",
+            "function": "sub_1409da280"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Start mirroring"
+      },
+      {
+        "address": "0x140a61c82",
+        "references": [
+          {
+            "from": "0x1409e756c",
+            "function": "sub_1409da280"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Capture a button's template from a live frame and add it to a profile. Hover the button in the mirror, read its device coords from the status bar, then pass them as --at X,Y"
+      },
+      {
+        "address": "0x140a65da0",
+        "references": [
+          {
+            "from": "0x14003b819",
+            "function": "sub_14003b670"
+          }
+        ],
+        "section": ".rdata",
+        "text": "mirror: keyframe reached — decode resumed cleanly"
+      },
+      {
+        "address": "0x140a65e12",
+        "references": [
+          {
+            "from": "0x14003c35c",
+            "function": "sub_14003b670"
+          }
+        ],
+        "section": ".rdata",
+        "text": "\rmirror feed: "
+      },
+      {
+        "address": "0x140a65e59",
+        "references": [],
+        "section": ".rdata",
+        "text": "mirror: lost frame sync (len "
+      },
+      {
+        "address": "0x140a66e69",
+        "references": [],
+        "section": ".rdata",
+        "text": "mirror video decode stopped: "
+      },
+      {
+        "address": "0x140a6798f",
+        "references": [
+          {
+            "from": "0x140280059",
+            "function": "sub_14027ff60"
+          }
+        ],
+        "section": ".rdata",
+        "text": "plug in a USB cable (with USB debugging on) and the Link and Mirror buttons appear"
+      },
+      {
+        "address": "0x140a679e1",
+        "references": [
+          {
+            "from": "0x1402805bf",
+            "function": "sub_14027ff60"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Just mirror the screen"
+      },
+      {
+        "address": "0x140a679f7",
+        "references": [
+          {
+            "from": "0x140280a7f",
+            "function": "sub_14027ff60"
+          }
+        ],
+        "section": ".rdata",
+        "text": "no phone app needed: mirror the phone and map keys to it over the cable"
+      },
+      {
+        "address": "0x140a67ae0",
+        "references": [
+          {
+            "from": "0x14027d685",
+            "function": "sub_14027d320"
+          }
+        ],
+        "section": ".rdata",
+        "text": "plays as a mirror until you map it"
+      },
+      {
+        "address": "0x140a67b5f",
+        "references": [
+          {
+            "from": "0x140269862",
+            "function": "sub_140269580"
+          },
+          {
+            "from": "0x14027d9bc",
+            "function": "sub_14027d320"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Mirror"
+      },
+      {
+        "address": "0x140a67bd8",
+        "references": [
+          {
+            "from": "0x1402837ff",
+            "function": "sub_1402825c0"
+          },
+          {
+            "from": "0x14028b9bf",
+            "function": "sub_14028ad30"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Save a picture of the mirror"
+      },
+      {
+        "address": "0x140a680f9",
+        "references": [
+          {
+            "from": "0x14025bffa",
+            "function": "sub_14025b430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "On the mirror"
+      },
+      {
+        "address": "0x140a68128",
+        "references": [
+          {
+            "from": "0x14025c04f",
+            "function": "sub_14025b430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "off leaves the mirror completely clean"
+      },
+      {
+        "address": "0x140a68d98",
+        "references": [
+          {
+            "from": "0x140163197",
+            "function": "sub_14015bcc0"
+          },
+          {
+            "from": "0x140278eb8",
+            "function": "sub_1402785b0"
+          },
+          {
+            "from": "0x1409de7b7",
+            "function": "sub_1409da280"
+          }
+        ],
+        "section": ".rdata",
+        "text": "mirror"
+      },
+      {
+        "address": "0x140a69028",
+        "references": [
+          {
+            "from": "0x1401e61ea",
+            "function": "sub_1401e6000"
+          }
+        ],
+        "section": ".rdata",
+        "text": "then click the mirror where it should be — no dragging"
+      },
+      {
+        "address": "0x140a69199",
+        "references": [
+          {
+            "from": "0x14022132f",
+            "function": "sub_1402211b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "or just wait — the mirror appears by itself"
+      },
+      {
+        "address": "0x140a9c882",
+        "references": [],
+        "section": ".rdata",
+        "text": "mirror: ffmpeg: "
+      },
+      {
+        "address": "0x140a9c895",
+        "references": [],
+        "section": ".rdata",
+        "text": "mirror: first frame decoded ("
+      },
+      {
+        "address": "0x140a9c8bb",
+        "references": [],
+        "section": ".rdata",
+        "text": "mirror: "
+      },
+      {
+        "address": "0x140a9c8d5",
+        "references": [
+          {
+            "from": "0x14003d70e",
+            "function": "sub_14003d4d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "&mirror: ffmpeg event iterator failed: "
+      },
+      {
+        "address": "0x140a9c989",
+        "references": [
+          {
+            "from": "0x1401db4be",
+            "function": "sub_1401db1b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "click the mirror to add a step, in order — pick the step kind below"
+      },
+      {
+        "address": "0x140a9cbc8",
+        "references": [
+          {
+            "from": "0x1401deb7a",
+            "function": "sub_1401de9f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "click the mirror where the tap goes"
+      },
+      {
+        "address": "0x140a9d1a0",
+        "references": [
+          {
+            "from": "0x1401fe371",
+            "function": "sub_1401fe210"
+          }
+        ],
+        "section": ".rdata",
+        "text": "click empty mirror to add one"
+      },
+      {
+        "address": "0x140a9d398",
+        "references": [
+          {
+            "from": "0x1401e33fd",
+            "function": "sub_1401e2920"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Drag the eye on the mirror to move where the touch rests."
+      },
+      {
+        "address": "0x140a9da70",
+        "references": [
+          {
+            "from": "0x140282ebc",
+            "function": "sub_1402825c0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Show key positions on the mirror"
+      },
+      {
+        "address": "0x140a9dd88",
+        "references": [
+          {
+            "from": "0x14015e6c2",
+            "function": "sub_14015bcc0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "mirror key"
+      },
+      {
+        "address": "0x140a9ddd8",
+        "references": [
+          {
+            "from": "0x14015e8c3",
+            "function": "sub_14015bcc0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "mirror click"
+      },
+      {
+        "address": "0x140a9de29",
+        "references": [],
+        "section": ".rdata",
+        "text": "mirror: "
+      },
+      {
+        "address": "0x140a9df85",
+        "references": [],
+        "section": ".rdata",
+        "text": "mirror: picture starved ("
+      },
+      {
+        "address": "0x140a9e181",
+        "references": [],
+        "section": ".rdata",
+        "text": "mirror: no new frame for "
+      },
+      {
+        "address": "0x140a9ebd0",
+        "references": [
+          {
+            "from": "0x14010f749",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "[aimllama] F7 = mouse navigate/aim, F8 = pause/resume mapping, Esc/close the mirror window = quit\n"
+      },
+      {
+        "address": "0x140a9f5e8",
+        "references": [
+          {
+            "from": "0x1400de8d7",
+            "function": "sub_1400dd890"
+          }
+        ],
+        "section": ".rdata",
+        "text": "[aimllama] close the mirror window (or Esc in it) to quit\n"
+      },
+      {
+        "address": "0x140aa2d65",
+        "references": [
+          {
+            "from": "0x14010563e",
+            "function": "sub_140105410"
+          }
+        ],
+        "section": ".rdata",
+        "text": "mirror.yaml"
+      },
+      {
+        "address": "0x140aa2e8e",
+        "references": [
+          {
+            "from": "0x14010a2d2",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "mirror_only"
+      },
+      {
+        "address": "0x140aa3120",
+        "references": [
+          {
+            "from": "0x140132484",
+            "function": "sub_140132030"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Aimllama mirror"
+      },
+      {
+        "address": "0x140aa3fac",
+        "references": [],
+        "section": ".rdata",
+        "text": "() — `start` will open a mirror window\n"
+      },
+      {
+        "address": "0x140c01225",
+        "references": [
+          {
+            "from": "0x1400315c0",
+            "function": "sub_140031000"
+          }
+        ],
+        "section": ".rdata",
+        "text": "mirror: ffplay POC mode — watch the ffplay window"
+      },
+      {
+        "address": "0x140c013f1",
+        "references": [
+          {
+            "from": "0x1401d611c",
+            "function": "sub_1401d5ab0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "press the key that will trigger it (hold Ctrl/Shift/Alt for a chord), then Record and click the taps on the mirror in order"
+      },
+      {
+        "address": "0x140c014cf",
+        "references": [
+          {
+            "from": "0x1401ca493",
+            "function": "sub_1401ca2d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "scroll over the mirror to size them together"
+      },
+      {
+        "address": "0x140c01560",
+        "references": [
+          {
+            "from": "0x1402056fe",
+            "function": "sub_1402056a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "click the mirror, then press it"
+      },
+      {
+        "address": "0x140c0255e",
+        "references": [
+          {
+            "from": "0x14018ebbf",
+            "function": "sub_1401813a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Click the mirror to place it. Esc when done."
+      },
+      {
+        "address": "0x140c033c8",
+        "references": [
+          {
+            "from": "0x14025cc37",
+            "function": "sub_14025b430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Drawn over the mirror, never inside the game, and it never moves your aim. Some games and tournaments don't allow overlays — check the game's rules."
+      }
+    ],
+    "total": 43
+  },
+  "summary": "43 strings match \"mirror\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 43,
+    "total": 43
+  },
+  "locations": [],
+  "links": []
+}

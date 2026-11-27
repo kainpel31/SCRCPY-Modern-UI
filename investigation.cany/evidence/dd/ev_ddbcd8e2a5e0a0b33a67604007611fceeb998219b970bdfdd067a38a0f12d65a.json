@@ -1,0 +1,1146 @@
+{
+  "id": "ev_ddbcd8e2a5e0a0b33a67604007611fceeb998219b970bdfdd067a38a0f12d65a",
+  "subject": {
+    "kind": "pe",
+    "sha256": "ed7869ce32f9c393e4ebd08e6f430e5aea56d684cde1ceb0e34d43b56c7a466f",
+    "name": "aimllama.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "aimllama"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x140a59f70",
+        "references": [
+          {
+            "from": "0x1400bc2e1",
+            "function": "sub_1400bc0b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "com.aimllama.app"
+      },
+      {
+        "address": "0x140a606f8",
+        "references": [
+          {
+            "from": "0x14000a512",
+            "function": "sub_14000a270"
+          }
+        ],
+        "section": ".rdata",
+        "text": "\taimllama="
+      },
+      {
+        "address": "0x140a60d59",
+        "references": [],
+        "section": ".rdata",
+        "text": "aimllama 1.1.9 — "
+      },
+      {
+        "address": "0x140a60eb8",
+        "references": [],
+        "section": ".rdata",
+        "text": "[aimllama] "
+      },
+      {
+        "address": "0x140a6162e",
+        "references": [
+          {
+            "from": "0x1409db3a5",
+            "function": "sub_1409da280"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Check aimllama.c"
+      },
+      {
+        "address": "0x140a61765",
+        "references": [
+          {
+            "from": "0x1409dd473",
+            "function": "sub_1409da280"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Start the phone's AOA (privileged injection) server from this PC using the token from `aimllama link`, and hold it up until Enter/Ctrl-C"
+      },
+      {
+        "address": "0x140a672ab",
+        "references": [
+          {
+            "from": "0x14028ff21",
+            "function": "sub_14028fe50"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Aimllama turns your keyboard, mouse and controller into touches. Some games don't allow that, and a publisher's decision about your account is final."
+      },
+      {
+        "address": "0x140a6741e",
+        "references": [],
+        "section": ".rdata",
+        "text": "`1) — is the Aimllama app installed on the phone?"
+      },
+      {
+        "address": "0x140a67460",
+        "references": [
+          {
+            "from": "0x1402758f5",
+            "function": "sub_1402754e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "get it from aimllama.com"
+      },
+      {
+        "address": "0x140a6747e",
+        "references": [
+          {
+            "from": "0x1402756a0",
+            "function": "sub_1402754e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "downloads the new setup, checks it, and runs it — Aimllama restarts on the new version"
+      },
+      {
+        "address": "0x140a67690",
+        "references": [
+          {
+            "from": "0x14026145a",
+            "function": "sub_1402611e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "\tAimllama "
+      },
+      {
+        "address": "0x140a67a3e",
+        "references": [
+          {
+            "from": "0x1402752b0",
+            "function": "sub_1402751e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Aimllama {} is out"
+      },
+      {
+        "address": "0x140a6826d",
+        "references": [
+          {
+            "from": "0x14025d03b",
+            "function": "sub_14025b430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "takes effect the next time Aimllama starts"
+      },
+      {
+        "address": "0x140a685cb",
+        "references": [
+          {
+            "from": "0x14022877c",
+            "function": "sub_140228730"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Your phone is linked, but this PC can't reach it yet. On the phone: Aimllama → Settings → PC → Connect, then tap Pair device with QR code and scan the code below. That one scan connects them for good."
+      },
+      {
+        "address": "0x140a68a41",
+        "references": [],
+        "section": ".rdata",
+        "text": "\") — is another Aimllama linking?"
+      },
+      {
+        "address": "0x140a68c0e",
+        "references": [
+          {
+            "from": "0x14027f7af",
+            "function": "sub_14027f560"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Scan the code with your phone's camera. It opens Aimllama, or Google Play if it isn't installed yet."
+      },
+      {
+        "address": "0x140a69648",
+        "references": [
+          {
+            "from": "0x140229d4f",
+            "function": "sub_140229330"
+          }
+        ],
+        "section": ".rdata",
+        "text": "No answer from your phone yet. Open Aimllama Lab on it."
+      },
+      {
+        "address": "0x140a69754",
+        "references": [
+          {
+            "from": "0x1402294b8",
+            "function": "sub_140229330"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Open Aimllama Lab on your phone and sign in: it asks for one straight away. Your friends show up here after that."
+      },
+      {
+        "address": "0x140a697e5",
+        "references": [
+          {
+            "from": "0x14025a02c",
+            "function": "sub_140259ca0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "It shows here once the phone has Aimllama 1.1 and is linked to this PC."
+      },
+      {
+        "address": "0x140a69ad7",
+        "references": [
+          {
+            "from": "0x14012266b",
+            "function": "sub_1401224a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "com.aimllama.app"
+      },
+      {
+        "address": "0x140a69b40",
+        "references": [],
+        "section": ".rdata",
+        "text": "`1) — is the Aimllama app installed on the phone?"
+      },
+      {
+        "address": "0x140a6a010",
+        "references": [
+          {
+            "from": "0x1402c0c72",
+            "function": "sub_1402c09b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "nothing to start without a linked phoneOn the phone: Developer options → Wireless debugging → Pair device with QR code, then scan this.\tНа телефоне: Для разработчиков → Отладка по Wi-Fi → Подключить устройство с помощью QR-кода, затем отсканируйте этот код.\nPaired with {} — connecting…\tСопряжено с {} — подключение…\nConnected over Wi-Fi ({}). Tap LINK on the phone to finish.\tПодключено по Wi-Fi ({}). Нажмите LINK на телефоне, чтобы завершить.\nConnected and linked. Press Done to play.\tПодключено и связано. Нажмите «Готово», чтобы играть.\nConnected over Wi-Fi ({}). The phone appears in the list above.\tПодключено по Wi-Fi ({}). Телефон появится в списке выше.\nNo pairing request seen in three minutes. Check both are on the same Wi-Fi, or use the code below.\tЗа три минуты запроса на сопряжение не было. Проверьте, что оба устройства в одной сети Wi-Fi, или используйте код ниже.\nadb pair refused: {}\tadb pair отклонён: {}\nPaired with {}, but its connect port never showed up on mDNS. Type the IP address & port from the Wireless debugging screen below.\tСопряжено с {}, но его порт подключения так и не появился в mDNS. Введите IP-адрес и порт с экрана «Отладка по Wi-Fi» ниже.\nEnter the IP address & port and the six-digit code the phone shows.\tВведите IP-адрес и порт и шестизначный код, который показывает телефон.\nPairing failed: {}\tСопряжение не удалось: {}\nConnect failed: {}\tПодключение не удалось: {}\ncould not read the log: {}\tне удалось прочитать лог: {}\ncould not stage the log: {}\tне удалось подготовить лог: {}\nthe log is too big to send — try again after a shorter session\tлог слишком большой — попробуйте снова после более короткой сессии\ntoo many reports from this network — wait an hour\tслишком много отчётов из этой сети — подождите час\ncurl is missing — Windows 10 1803 or newer has it\tнет curl — он есть в Windows 10 1803 и новее\naimllama.com answered {}\taimllama.com ответил {}\nversion check failed (curl exit {})\tпроверка версии не удалась (код curl {})\nversion.json is missing version/url\tв version.json нет version/url\nthis copy was not installed by the setup - get the new one from the site\tэта копия установлена не через установщик - скачайте новую с сайта\ndownload failed (curl exit {})\tзагрузка не удалась (код curl {})\ndownloaded file did not match its published hash — not installed\tскачанный файл не совпал с опубликованным хешем — не установлено\ncould not start the installer: {}\tне удалось запустить установщик: {}\nsound and picture are saved separately in {}\tзвук и изображение сохранены отдельно в {}\ncould not finish the file: {}\tне удалось завершить файл: {}\nUndone: {}\tОтменено: {}\nRedone: {}\tПовторено: {}\nTHIS GAME · F1 F2 F3 swap\tЭТА ИГРА · F1 F2 F3 смена\nLayouts\tРаскладки\nneeds Pro\tнужен Pro\nmore layouts for every game\tбольше раскладок для каждой игры\nMore layouts\tБольше раскладок\nthe layout you are editing\tраскладка, которую вы редактируете\nedit layout {} — {}\tредактировать раскладку {} — {}\nsave or revert first — switching reloads from the file\tсначала сохраните или откатите — переключение загружает из файла\nempty\tпусто\nstart one from a template below\tначните с шаблона ниже\nOver the limit\tСверх лимита\nnot offered in play\tне показывается в игре\nNew\tНовая\nfrom a template\tиз шаблона\nstart a NEW numbered layout from this template\tсоздать НОВУЮ нумерованную раскладку из этого шаблона\nmade {}\tсоздана {}\nThis layout\tЭта раскладка\nname this layout\tназовите эту раскладку\nDuplicate\tДублировать\ncopy this layout into the next free slot and edit the copy\tскопировать раскладку в следующий свободный слот и редактировать копию\nsave or revert first\tсначала сохраните или откатите\ncopied to {}\tскопировано в {}\nShare\tПоделиться\nas a code\tкодом\ncopy the whole layout as one pasteable string\tскопировать всю раскладку одной строкой для вставки\ncopied · characters: {}\tскопировано · символов: {}\nreplace this layout with the code in the box\tзаменить эту раскладку кодом из поля\nloaded · keys: {}\tзагружено · клавиш: {}\nloaded · keys: {} — made for {}\tзагружено · клавиш: {} — сделано для {}\npaste a code here\tвставьте код сюда\nDelete\tУдалить\nremove th"
+      },
+      {
+        "address": "0x140a9a423",
+        "references": [
+          {
+            "from": "0x140046de2",
+            "function": "sub_140046d90"
+          }
+        ],
+        "section": ".rdata",
+        "text": "HOSTNAMElink.aimllama.com"
+      },
+      {
+        "address": "0x140a9a45b",
+        "references": [
+          {
+            "from": "0x140a9a468",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "AIMLLAMA_END"
+      },
+      {
+        "address": "0x140a9a53c",
+        "references": [
+          {
+            "from": "0x1400f6fd5",
+            "function": "sub_1400f6e80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "https://aimllama"
+      },
+      {
+        "address": "0x140a9d61d",
+        "references": [
+          {
+            "from": "0x1402209d9",
+            "function": "sub_1402208b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Aimllama casts your real phone — it needs one on USB or Wi-Fi."
+      },
+      {
+        "address": "0x140a9e646",
+        "references": [],
+        "section": ".rdata",
+        "text": "[aimllama] mapping "
+      },
+      {
+        "address": "0x140a9e66e",
+        "references": [],
+        "section": ".rdata",
+        "text": "[aimllama] mouse: "
+      },
+      {
+        "address": "0x140a9e99e",
+        "references": [
+          {
+            "from": "0x14010cb45",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "[aimllama] mapping active — binds are GLOBAL (they fire from any window)\n"
+      },
+      {
+        "address": "0x140a9ebd0",
+        "references": [
+          {
+            "from": "0x14010f749",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "[aimllama] F7 = mouse navigate/aim, F8 = pause/resume mapping, Esc/close the mirror window = quit\n"
+      },
+      {
+        "address": "0x140a9ed10",
+        "references": [
+          {
+            "from": "0x1401114dc",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "[aimllama] session ended\n"
+      },
+      {
+        "address": "0x140a9ee78",
+        "references": [
+          {
+            "from": "0x1400bd24f",
+            "function": "sub_1400bc0b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "the phone is on the Aimllama app — back to the hub until the game returns"
+      },
+      {
+        "address": "0x140a9f543",
+        "references": [],
+        "section": ".rdata",
+        "text": "[aimllama] switching to "
+      },
+      {
+        "address": "0x140a9f5e8",
+        "references": [
+          {
+            "from": "0x1400de8d7",
+            "function": "sub_1400dd890"
+          }
+        ],
+        "section": ".rdata",
+        "text": "[aimllama] close the mirror window (or Esc in it) to quit\n"
+      },
+      {
+        "address": "0x140a9fd8e",
+        "references": [
+          {
+            "from": "0x1401228f4",
+            "function": "sub_1401224a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "finding the Aimllama APK on the phone"
+      },
+      {
+        "address": "0x140a9fdb3",
+        "references": [
+          {
+            "from": "0x140122a09",
+            "function": "sub_1401224a0"
+          },
+          {
+            "from": "0x140123d21",
+            "function": "sub_140123c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "com.aimllama.app.privileged.Server"
+      },
+      {
+        "address": "0x140a9ff04",
+        "references": [
+          {
+            "from": "0x1401227a6",
+            "function": "sub_1401224a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "[aoa] no phone linked — run `aimllama link` to enable PC-hosted AOA\nsrc\\pair.rs"
+      },
+      {
+        "address": "0x140a9ffe0",
+        "references": [
+          {
+            "from": "0x1401acb99",
+            "function": "sub_1401acab0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "\taimllama-"
+      },
+      {
+        "address": "0x140aa24b3",
+        "references": [
+          {
+            "from": "0x140aa24c8",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "aimllama-link-v2"
+      },
+      {
+        "address": "0x140aa2537",
+        "references": [
+          {
+            "from": "0x1400568c9",
+            "function": "sub_140056680"
+          }
+        ],
+        "section": ".rdata",
+        "text": "unauthenticated request — update the Aimllama app on the phone"
+      },
+      {
+        "address": "0x140aa279b",
+        "references": [
+          {
+            "from": "0x1402c1c04",
+            "function": "sub_1402c1930"
+          }
+        ],
+        "section": ".rdata",
+        "text": "  Scan with Aimllama on your phone\n"
+      },
+      {
+        "address": "0x140aa285e",
+        "references": [
+          {
+            "from": "0x1402c2420",
+            "function": "sub_1402c1930"
+          }
+        ],
+        "section": ".rdata",
+        "text": "pairing timed out — run `aimllama link` again"
+      },
+      {
+        "address": "0x140aa29ff",
+        "references": [
+          {
+            "from": "0x14004d412",
+            "function": "sub_140048450"
+          }
+        ],
+        "section": ".rdata",
+        "text": "this phone app is too old to link — update Aimllama on the phone"
+      },
+      {
+        "address": "0x140aa2b7c",
+        "references": [
+          {
+            "from": "0x1400f5d37",
+            "function": "sub_1400f5d20"
+          },
+          {
+            "from": "0x1400f603a",
+            "function": "sub_1400f6020"
+          }
+        ],
+        "section": ".rdata",
+        "text": "AIMLLAMA_LINK_BASE"
+      },
+      {
+        "address": "0x140aa2b8e",
+        "references": [
+          {
+            "from": "0x1400f5d7e",
+            "function": "sub_1400f5d20"
+          }
+        ],
+        "section": ".rdata",
+        "text": "https://aimllama.commdnsservices"
+      },
+      {
+        "address": "0x140aa2d7f",
+        "references": [
+          {
+            "from": "0x1400c0a39",
+            "function": "sub_1400c0a10"
+          },
+          {
+            "from": "0x1400c68f2",
+            "function": "sub_1400c68d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "AIMLLAMA_USAGE_URLsrc\\usage.rs"
+      },
+      {
+        "address": "0x140aa2eaa",
+        "references": [
+          {
+            "from": "0x1400f481c",
+            "function": "sub_1400f4800"
+          }
+        ],
+        "section": ".rdata",
+        "text": "AIMLLAMA_FEEDBACK_URL"
+      },
+      {
+        "address": "0x140aa2f18",
+        "references": [
+          {
+            "from": "0x1400f0b1a",
+            "function": "sub_1400f0940"
+          }
+        ],
+        "section": ".rdata",
+        "text": "aimllama-feedback.json"
+      },
+      {
+        "address": "0x140aa2f2e",
+        "references": [
+          {
+            "from": "0x1400f0baf",
+            "function": "sub_1400f0940"
+          }
+        ],
+        "section": ".rdata",
+        "text": "aimllama-feedback-answer.json"
+      },
+      {
+        "address": "0x140aa2fe0",
+        "references": [
+          {
+            "from": "0x1400f1280",
+            "function": "sub_1400f0940"
+          }
+        ],
+        "section": ".rdata",
+        "text": "aimllama-report.log"
+      },
+      {
+        "address": "0x140aa302d",
+        "references": [
+          {
+            "from": "0x1400f246d",
+            "function": "sub_1400f0940"
+          }
+        ],
+        "section": ".rdata",
+        "text": "aimllama.com answered {}"
+      },
+      {
+        "address": "0x140aa30d4",
+        "references": [
+          {
+            "from": "0x14000e2bd",
+            "function": "sub_14000a270"
+          },
+          {
+            "from": "0x1400f4a36",
+            "function": "sub_1400f4930"
+          }
+        ],
+        "section": ".rdata",
+        "text": "aimllama.1.log"
+      },
+      {
+        "address": "0x140aa30f9",
+        "references": [
+          {
+            "from": "0x14000df77",
+            "function": "sub_14000a270"
+          },
+          {
+            "from": "0x1400f4b54",
+            "function": "sub_1400f4930"
+          }
+        ],
+        "section": ".rdata",
+        "text": "aimllama.log"
+      },
+      {
+        "address": "0x140aa3120",
+        "references": [
+          {
+            "from": "0x140132484",
+            "function": "sub_140132030"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Aimllama mirror"
+      },
+      {
+        "address": "0x140aa312f",
+        "references": [
+          {
+            "from": "0x1400f6f4c",
+            "function": "sub_1400f6e80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "AIMLLAMA_UPDATE_URL"
+      },
+      {
+        "address": "0x140aa3191",
+        "references": [
+          {
+            "from": "0x1400f9284",
+            "function": "sub_1400f91f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "aimllama-update"
+      },
+      {
+        "address": "0x140aa31a1",
+        "references": [],
+        "section": ".rdata",
+        "text": "AimllamaSetup-"
+      },
+      {
+        "address": "0x140aa3366",
+        "references": [
+          {
+            "from": "0x1402c2bbe",
+            "function": "sub_1402c29d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "[update] run `aimllama update --install` to install it, or use the hub\n"
+      },
+      {
+        "address": "0x140aa33f5",
+        "references": [
+          {
+            "from": "0x1402c2c13",
+            "function": "sub_1402c29d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "6[update] installer started - Aimllama will restart on "
+      },
+      {
+        "address": "0x140aa3479",
+        "references": [
+          {
+            "from": "0x1409d3b54",
+            "function": "sub_1409d2f70"
+          }
+        ],
+        "section": ".rdata",
+        "text": "AIMLLAMA_CATALOG_URL"
+      },
+      {
+        "address": "0x140aa35f8",
+        "references": [
+          {
+            "from": "0x1402c3017",
+            "function": "sub_1402c2db0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "localabstract:aimllama_pair"
+      },
+      {
+        "address": "0x140aa395f",
+        "references": [
+          {
+            "from": "0x1402c48c7",
+            "function": "sub_1402c4820"
+          }
+        ],
+        "section": ".rdata",
+        "text": "no devices — plug in a phone with USB debugging enabled (`aimllama doctor` to diagnose)\n"
+      },
+      {
+        "address": "0x140aa39ca",
+        "references": [],
+        "section": ".rdata",
+        "text": "\"/com.aimllama.app.data.SocialRelay"
+      },
+      {
+        "address": "0x140aa3a16",
+        "references": [],
+        "section": ".rdata",
+        "text": "#/com.aimllama.app.data.LinkReceiver"
+      },
+      {
+        "address": "0x140aa3a4d",
+        "references": [],
+        "section": ".rdata",
+        "text": "-/com.aimllama.app.input.CaptureOverlayService"
+      },
+      {
+        "address": "0x140aa3ab2",
+        "references": [
+          {
+            "from": "0x1400d6852",
+            "function": "sub_1400d6310"
+          }
+        ],
+        "section": ".rdata",
+        "text": "no ready device found — run `aimllama doctor`"
+      },
+      {
+        "address": "0x140aa3b25",
+        "references": [],
+        "section": ".rdata",
+        "text": "5' not connected/authorized — see `aimllama devices`"
+      },
+      {
+        "address": "0x140aa3fd6",
+        "references": [
+          {
+            "from": "0x1402c4dce",
+            "function": "sub_1402c4930"
+          }
+        ],
+        "section": ".rdata",
+        "text": "[--] scrcpy-server not found — install scrcpy or set $AIMLLAMA_SCRCPY_SERVER; `start` runs headless until then\n"
+      },
+      {
+        "address": "0x140aa41f0",
+        "references": [
+          {
+            "from": "0x1401285a1",
+            "function": "sub_140128570"
+          }
+        ],
+        "section": ".rdata",
+        "text": "AIMLLAMA_SCRCPY_SERVER"
+      },
+      {
+        "address": "0x140aa4462",
+        "references": [
+          {
+            "from": "0x140124177",
+            "function": "sub_1401240a0"
+          },
+          {
+            "from": "0x14012821b",
+            "function": "sub_140128190"
+          }
+        ],
+        "section": ".rdata",
+        "text": "for p in $(pgrep -f com.genymobile.scrcpy); do grep -q aimllama-scrcpy-server /proc/$p/maps 2>/dev/null && kill -9 $p; done"
+      },
+      {
+        "address": "0x140aa44dd",
+        "references": [
+          {
+            "from": "0x140124263",
+            "function": "sub_1401240a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "/data/local/tmp/aimllama-scrcpy-server.jar"
+      },
+      {
+        "address": "0x140aa489a",
+        "references": [],
+        "section": ".rdata",
+        "text": "o not found — install scrcpy (it ships the server beside the binary) or set $AIMLLAMA_SCRCPY_SERVER to the jar"
+      },
+      {
+        "address": "0x140aaa5dc",
+        "references": [
+          {
+            "from": "0x14027488e",
+            "function": "sub_140274710"
+          },
+          {
+            "from": "0x14027491b",
+            "function": "sub_140274710"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Part of Aimllama, but missing from this copy. Reinstall Aimllama to put it back."
+      },
+      {
+        "address": "0x140c01110",
+        "references": [
+          {
+            "from": "0x14003105a",
+            "function": "sub_140031000"
+          }
+        ],
+        "section": ".rdata",
+        "text": "AIMLLAMA_FFPLAY"
+      },
+      {
+        "address": "0x140c011d8",
+        "references": [
+          {
+            "from": "0x14003126c",
+            "function": "sub_140031000"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Aimllama ffplay POC"
+      },
+      {
+        "address": "0x140c0291c",
+        "references": [
+          {
+            "from": "0x140194287",
+            "function": "sub_1401813a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "mutedROOKIERookieOpen Aimllama 2 days in a rowREGULARRegular7 days in a rowDEDICATED14 days in a rowMONTH_ONEMonth One30 days in a rowTWO_MOONSTwo Moons60 days in a rowHUNDREDHundred100 days in a rowHALF_YEARHalf Year182 days in a rowFULL_CIRCLEFull CircleEvery day for a yearUNBROKENUnbrokenEvery day for two yearsFOUNDERFounderTest Aimllama before 16 NovemberFIRST_MAPFirst MapMap your first gamePC_PILOTPC PilotPlay a session on the PCSHARERSharerA friend pastes your layout codeSQUADSquadAdd 4 friendsSOCIALITESocialiteAdd 7 friendsFULL_HOUSEFull HouseFill all 3 layouts of a gameCARTOGRAPHERCartographerMap 5 gamesMARATHONMarathonPlay 3 hours in one sessionCENTURIONCenturionPlay 100 hoursCOLLECTORCollectorOwn 10 cosmetics"
+      },
+      {
+        "address": "0x140c030ad",
+        "references": [
+          {
+            "from": "0x140185a6b",
+            "function": "sub_1401813a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Install Aimllama before {}"
+      },
+      {
+        "address": "0x140c04730",
+        "references": [
+          {
+            "from": "0x140c047c0",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\hub.rs:1825aimllama::display::hub"
+      },
+      {
+        "address": "0x140c0483d",
+        "references": [
+          {
+            "from": "0x1409f6bbd",
+            "function": "sub_1409f6a30"
+          }
+        ],
+        "section": ".rdata",
+        "text": "aimllamasrc\\lib.rs"
+      },
+      {
+        "address": "0x140c04958",
+        "references": [
+          {
+            "from": "0x140c04998",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\link.rs:609aimllama::linksrc\\link.rs"
+      },
+      {
+        "address": "0x140c04b70",
+        "references": [
+          {
+            "from": "0x140c04bb8",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\catalog.rs:57aimllama::catalogsrc\\catalog.rs"
+      },
+      {
+        "address": "0x140c04cb0",
+        "references": [
+          {
+            "from": "0x140c04d10",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\window.rs:3078aimllama::display::windowsrc\\display\\window.rs"
+      },
+      {
+        "address": "0x140c05108",
+        "references": [
+          {
+            "from": "0x140c05148",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\pair.rs:164aimllama::pairsrc\\pair.rs"
+      },
+      {
+        "address": "0x140c051b0",
+        "references": [
+          {
+            "from": "0x140c05210",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\stream\\scrcpy.rs:366aimllama::stream::scrcpysrc\\stream\\scrcpy.rs"
+      },
+      {
+        "address": "0x140c053a8",
+        "references": [
+          {
+            "from": "0x140c05408",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\capture.rs:175aimllama::display::capturesrc\\display\\capture.rs"
+      },
+      {
+        "address": "0x140c05758",
+        "references": [
+          {
+            "from": "0x140c057a8",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\input\\pad.rs:121aimllama::input::padsrc\\input\\pad.rs"
+      },
+      {
+        "address": "0x140c058a8",
+        "references": [
+          {
+            "from": "0x140c05900",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\stream\\audio.rs:70aimllama::stream::audiosrc\\stream\\audio.rs"
+      },
+      {
+        "address": "0x140c05a00",
+        "references": [
+          {
+            "from": "0x140c05a80",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\vision\\worker.rs:63aimllama::vision::worker"
+      },
+      {
+        "address": "0x140c05d90",
+        "references": [
+          {
+            "from": "0x140c05df0",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\video.rs:236aimllama::display::videosrc\\display\\video.rs"
+      },
+      {
+        "address": "0x140c086e8",
+        "references": [
+          {
+            "from": "0x140c08748",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\display\\editor.rs:1377aimllama::display::editorsrc\\display\\editor.rs"
+      },
+      {
+        "address": "0x140c08ad0",
+        "references": [
+          {
+            "from": "0x140c08b28",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\entitlement.rs:197aimllama::entitlementsrc\\entitlement.rs"
+      },
+      {
+        "address": "0x140c08e88",
+        "references": [
+          {
+            "from": "0x140c08ec8",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\sync.rs:83aimllama::syncsrc\\sync.rs"
+      },
+      {
+        "address": "0x140c09090",
+        "references": [
+          {
+            "from": "0x140c090d8",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\paths.rs:121aimllama::pathssrc\\paths.rs"
+      },
+      {
+        "address": "0x140c091d0",
+        "references": [
+          {
+            "from": "0x140c09220",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\stream\\adb.rs:31aimllama::stream::adbsrc\\stream\\adb.rs"
+      },
+      {
+        "address": "0x140c0ae4e",
+        "references": [
+          {
+            "from": "0x1402c41f0",
+            "function": "sub_1402c41c0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "no entitlement signing key in this build — rebuild with AIMLLAMA_ENTITLEMENT_PUBKEY set"
+      },
+      {
+        "address": "0x140c0dab9",
+        "references": [],
+        "section": ".rdata",
+        "text": "[aimllama] profile new: "
+      },
+      {
+        "address": "0x140c0db49",
+        "references": [],
+        "section": ".rdata",
+        "text": "[aimllama] profile edit: "
+      },
+      {
+        "address": "0x140c0db7c",
+        "references": [
+          {
+            "from": "0x140317ec1",
+            "function": "sub_140317d60"
+          }
+        ],
+        "section": ".rdata",
+        "text": " [aimllama] no profiles dir yet ("
+      },
+      {
+        "address": "0x140c0dba2",
+        "references": [
+          {
+            "from": "0x1402d6610",
+            "function": "sub_1402d65f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "AIMLLAMA_DATA"
+      },
+      {
+        "address": "0x140c0dbb6",
+        "references": [
+          {
+            "from": "0x14013247d",
+            "function": "sub_140132030"
+          },
+          {
+            "from": "0x140196111",
+            "function": "sub_1401813a0"
+          },
+          {
+            "from": "0x14028763c",
+            "function": "sub_140287240"
+          },
+          {
+            "from": "0x1402d67b4",
+            "function": "sub_1402d65f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Aimllama"
+      },
+      {
+        "address": "0x140c0dbc2",
+        "references": [
+          {
+            "from": "0x1402d67e2",
+            "function": "sub_1402d65f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": ".aimllama"
+      },
+      {
+        "address": "0x140c0dc07",
+        "references": [
+          {
+            "from": "0x14021006b",
+            "function": "sub_14020ea10"
+          },
+          {
+            "from": "0x14023aacf",
+            "function": "sub_14023a910"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Sportsevent core\\src\\mapping.rs:126aimllama_core::mappinganchor"
+      },
+      {
+        "address": "0x140c0dd38",
+        "references": [
+          {
+            "from": "0x140c0ddb8",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event core\\src\\gesture.rs:121aimllama_core::gesture"
+      },
+      {
+        "address": "0x140e1ca0c",
+        "references": [],
+        "section": ".rdata",
+        "text": "aimllama.pdb"
+      }
+    ],
+    "total": 104
+  },
+  "summary": "104 strings match \"aimllama\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 104,
+    "total": 104
+  },
+  "locations": [],
+  "links": []
+}

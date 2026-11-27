@@ -1,0 +1,56 @@
+{
+  "id": "ev_53cd89a5533a1245492d4bb738c1640e95cf1ebc023b436a00f99270b2c0aae5",
+  "subject": {
+    "kind": "pe",
+    "sha256": "ed7869ce32f9c393e4ebd08e6f430e5aea56d684cde1ceb0e34d43b56c7a466f",
+    "name": "aimllama.exe"
+  },
+  "operation": "core_evidence_browse",
+  "params": {
+    "show": {
+      "kind": "function-part",
+      "name": "pseudocode"
+    },
+    "source": {
+      "evidence_id": "ev_ebdb652ac5b24a06936f27f2a980977359a8ce9ac4ef58a5687cf0f2b63a1b34",
+      "kind": "saved"
+    }
+  },
+  "result": {
+    "coverage": {
+      "at_end": false,
+      "examined": 4096,
+      "next_offset": 4096,
+      "status": "page",
+      "total": 1301445
+    },
+    "from_evidence": "ev_ebdb652ac5b24a06936f27f2a980977359a8ce9ac4ef58a5687cf0f2b63a1b34",
+    "from_tool": "native_function_study",
+    "shown": {
+      "list": "pseudocode",
+      "offset": 0,
+      "text": "int64_t sub_140132030()\n{\n    eax = 0x6138;\n    rax = sub_1409d1890();\n    rbp = &stack_80;\n    __asm(\"movaps [rbp+0x60a0], xmm10\");\n    __asm(\"movaps [rbp+0x6090], xmm9\");\n    __asm(\"movapd [rbp+0x6080], xmm8\");\n    __asm(\"movapd [rbp+0x6070], xmm7\");\n    __asm(\"movaps [rbp+0x6060], xmm6\");\n    rsp &= -0x80;\n    rbx = rsp;\n    *(uint64_t*)(rbx + 0x60d0) = rbp;\n    arg_6058 = -2;\n    *(uint64_t*)(rbx + 0x268) = r9;\n    *(uint64_t*)(rbx + 0x4f8) = r8;\n    *(uint64_t*)(rbx + 0x230) = rdx;\n    r12 = rcx;\n    rax = *(uint64_t*)(rcx + 0x2b8);\n    *(uint64_t*)(rbx + 0x130) = rax;\n    eax = *(uint32_t*)0x140f6a12c;\n    rcx = gs:[0x58];\n    rcx = *(uint64_t*)(rcx + rax * 8);\n    rax = rcx + 8;\n    *(uint64_t*)(rbx + 0x1b0) = r12;\n    if (*(uint8_t*)(rcx + 0x48) != 1) {\n        *(uint8_t*)(rbx + 0xba) = 1;\n        rax = sub_140a00b30(rax);\n        r12 = *(uint64_t*)(rbx + 0x1b0);\n        if (rax != 0) {\nlabel_1401320e6:\n            if (*(uint64_t*)(rax) != 0) {\n                *(uint8_t*)(rbx + 0xba) = 1;\n                sub_140a0d870(&data_140a9db98);\n                __halt(); /* stops here */\n            } else {\n                *(uint64_t*)(rax) = -1;\n                r9 = *(uint64_t*)(rax + 8);\n                *(uint64_t*)(rax + 8) = -1;\n                if (r9 == -1) {\n                    *(uint64_t*)(rbx + 0x98) = rax;\n                    al = 1;\n                    __asm(\"xchg [0x140f6a120], al\");\n                    if (al == 0) {\n                        rax = GetCurrentThreadId();\n                        if (eax != *(uint32_t*)0x140f6a124) {\n                            sub_140a0d610(\"Initializing the event loop outside of the main thread is a significant cross-platform compatibility hazard. If you abso...\", 0x1e9, &data_140aa12c8);\n                            __halt(); /* stops here */\n                        } else {\n                            esi = eax;\n                            eax = *(uint32_t*)0x140f69e10;\n                            if (eax != 0) {\n                                *(uint8_t*)(rbx + 0x4530) = 1;\n                                rax = rbx + 0x4530;\n                                *(uint64_t*)(rbx + 0x1a80) = rax;\n                                rax = &data_140df38d8;\n                                stack_20 = rax;\n                                sub_140a38840(&data_140f69e10, 0, rbx + 0x1a80, &data_140df16f8);\n                            }\n                            rax = *(uint64_t*)0x140f69b58;\n                            if (rax != 2) {\n                                sub_140a00b80();\n                            }\n                            rax = *(uint64_t*)0x140f69b68;\n                            rcx = 0x300000050;\n                            *(uint64_t*)(rbx + 0x1a80) = rcx;\n                            rcx = &sub_14014a310;\n                            *(uint64_t*)(rbx + 0x1a88) = rcx;\n                            *(uint64_t*)(rbx + 0x1a90) = 0;\n                            rdi = &data_140000000;\n                            *(uint64_t*)(rbx + 0x1a98) = rdi;\n                            __asm(\"xorps xmm6, xmm6\");\n                            __asm(\"movups [rbx+0x1aa0], xmm6\");\n                            __asm(\"movups [rbx+0x1ab0], xmm6\");\n                            *(uint64_t*)(rbx + 0x1ac0) = rax;\n                            *(uint64_t*)(rbx + 0x1ac8) = 0;\n                            RegisterClassExW(rbx + 0x1a80);\n                            rax = *(uint64_t*)0x140f69b58;\n                            if (rax != 2) {\n                                sub_140a00b80();\n                            }\n                            stack_50 = rdi;\n                            __asm(\"movups [rsp+0x40], xmm6\");\n                            stack_58 = 0;\n                            rax = CreateWindowExW(0x80800a0, *(uint64_t*)0x140f69b68, 0, 0, 0, 0, 0, 0);\n                            rdi = rax;\n                            SetWindowLongPtrW(rax, 0xfffffff0, 0x90000000);\n                            sub_1405c3df0();\n                            __asm(\"pxor xmm0, xmm0\");\n                            __asm(\"movdqu [rb",
+      "total_utf16_units": 1301445
+    }
+  },
+  "summary": "Part of native_function_study evidence (page).",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "partial",
+    "examined": 4096,
+    "total": 1301445,
+    "next_offset": 4096
+  },
+  "locations": [],
+  "links": [
+    "ev_ebdb652ac5b24a06936f27f2a980977359a8ce9ac4ef58a5687cf0f2b63a1b34"
+  ]
+}

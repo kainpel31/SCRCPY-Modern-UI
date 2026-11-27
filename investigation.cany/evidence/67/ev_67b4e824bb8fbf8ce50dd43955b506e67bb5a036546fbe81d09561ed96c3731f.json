@@ -1,0 +1,2092 @@
+{
+  "id": "ev_67b4e824bb8fbf8ce50dd43955b506e67bb5a036546fbe81d09561ed96c3731f",
+  "subject": {
+    "kind": "pe",
+    "sha256": "ed7869ce32f9c393e4ebd08e6f430e5aea56d684cde1ceb0e34d43b56c7a466f",
+    "name": "aimllama.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "layout"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x140a621ce",
+        "references": [
+          {
+            "from": "0x1409e9f03",
+            "function": "sub_1409da280"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Rewrite every profile in ./profiles as fractions.\n\nLayouts used to store absolute pixels against a `device_resolution:`, which the session stretched to fit the live panel — lossily, and again on every save. Old files still load (they convert in memory), so this is only here to do it on disk in one go, where the diff can be read."
+      },
+      {
+        "address": "0x140a66302",
+        "references": [
+          {
+            "from": "0x1400a9de7",
+            "function": "sub_1400a9150"
+          },
+          {
+            "from": "0x1400aa08e",
+            "function": "sub_1400a9150"
+          },
+          {
+            "from": "0x1400ab3e9",
+            "function": "sub_1400ab070"
+          },
+          {
+            "from": "0x1400ad299",
+            "function": "sub_1400acca0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layouts"
+      },
+      {
+        "address": "0x140a66628",
+        "references": [
+          {
+            "from": "0x140a66648",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "struct Layout with 3 elements"
+      },
+      {
+        "address": "0x140a66658",
+        "references": [
+          {
+            "from": "0x140a66680",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "struct LayoutFile with 2 elements"
+      },
+      {
+        "address": "0x140a66d31",
+        "references": [],
+        "section": ".rdata",
+        "text": "layout update "
+      },
+      {
+        "address": "0x140a66d52",
+        "references": [],
+        "section": ".rdata",
+        "text": "layout update "
+      },
+      {
+        "address": "0x140a67ad3",
+        "references": [
+          {
+            "from": "0x14027d66e",
+            "function": "sub_14027d320"
+          }
+        ],
+        "section": ".rdata",
+        "text": "No layout yet"
+      },
+      {
+        "address": "0x140a67b02",
+        "references": [
+          {
+            "from": "0x14027d61f",
+            "function": "sub_14027d320"
+          }
+        ],
+        "section": ".rdata",
+        "text": "starting layout ready"
+      },
+      {
+        "address": "0x140a67b17",
+        "references": [
+          {
+            "from": "0x14027d5d9",
+            "function": "sub_14027d320"
+          }
+        ],
+        "section": ".rdata",
+        "text": "mapped · layouts: {}"
+      },
+      {
+        "address": "0x140a67b3b",
+        "references": [
+          {
+            "from": "0x14027d38c",
+            "function": "sub_14027d320"
+          }
+        ],
+        "section": ".rdata",
+        "text": "no layout · navigate and type"
+      },
+      {
+        "address": "0x140a67e17",
+        "references": [
+          {
+            "from": "0x14025b73a",
+            "function": "sub_14025b430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "times each layout's own sensitivity · lower is slower"
+      },
+      {
+        "address": "0x140a6819d",
+        "references": [
+          {
+            "from": "0x14025c10d",
+            "function": "sub_14025b430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Layout in use"
+      },
+      {
+        "address": "0x140a681e3",
+        "references": [
+          {
+            "from": "0x14025cd7a",
+            "function": "sub_14025b430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layout 1 — on foot"
+      },
+      {
+        "address": "0x140a681f7",
+        "references": [
+          {
+            "from": "0x14025cd91",
+            "function": "sub_14025b430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layout 2 — driving"
+      },
+      {
+        "address": "0x140a6820b",
+        "references": [
+          {
+            "from": "0x14025cda8",
+            "function": "sub_14025b430"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layout 3 — flying"
+      },
+      {
+        "address": "0x140a68b43",
+        "references": [],
+        "section": ".rdata",
+        "text": "layout updates: "
+      },
+      {
+        "address": "0x140a68b67",
+        "references": [],
+        "section": ".rdata",
+        "text": "layout updates skipped: "
+      },
+      {
+        "address": "0x140a6920f",
+        "references": [
+          {
+            "from": "0x14022198a",
+            "function": "sub_140221920"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Pro also unlocks a third layout for every game, macros, chords, wheel jobs, wireless, a sharper picture and recording."
+      },
+      {
+        "address": "0x140a69960",
+        "references": [
+          {
+            "from": "0x14018978c",
+            "function": "sub_1401813a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Could not restore the layout"
+      },
+      {
+        "address": "0x140a6a010",
+        "references": [
+          {
+            "from": "0x1402c0c72",
+            "function": "sub_1402c09b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "nothing to start without a linked phoneOn the phone: Developer options → Wireless debugging → Pair device with QR code, then scan this.\tНа телефоне: Для разработчиков → Отладка по Wi-Fi → Подключить устройство с помощью QR-кода, затем отсканируйте этот код.\nPaired with {} — connecting…\tСопряжено с {} — подключение…\nConnected over Wi-Fi ({}). Tap LINK on the phone to finish.\tПодключено по Wi-Fi ({}). Нажмите LINK на телефоне, чтобы завершить.\nConnected and linked. Press Done to play.\tПодключено и связано. Нажмите «Готово», чтобы играть.\nConnected over Wi-Fi ({}). The phone appears in the list above.\tПодключено по Wi-Fi ({}). Телефон появится в списке выше.\nNo pairing request seen in three minutes. Check both are on the same Wi-Fi, or use the code below.\tЗа три минуты запроса на сопряжение не было. Проверьте, что оба устройства в одной сети Wi-Fi, или используйте код ниже.\nadb pair refused: {}\tadb pair отклонён: {}\nPaired with {}, but its connect port never showed up on mDNS. Type the IP address & port from the Wireless debugging screen below.\tСопряжено с {}, но его порт подключения так и не появился в mDNS. Введите IP-адрес и порт с экрана «Отладка по Wi-Fi» ниже.\nEnter the IP address & port and the six-digit code the phone shows.\tВведите IP-адрес и порт и шестизначный код, который показывает телефон.\nPairing failed: {}\tСопряжение не удалось: {}\nConnect failed: {}\tПодключение не удалось: {}\ncould not read the log: {}\tне удалось прочитать лог: {}\ncould not stage the log: {}\tне удалось подготовить лог: {}\nthe log is too big to send — try again after a shorter session\tлог слишком большой — попробуйте снова после более короткой сессии\ntoo many reports from this network — wait an hour\tслишком много отчётов из этой сети — подождите час\ncurl is missing — Windows 10 1803 or newer has it\tнет curl — он есть в Windows 10 1803 и новее\naimllama.com answered {}\taimllama.com ответил {}\nversion check failed (curl exit {})\tпроверка версии не удалась (код curl {})\nversion.json is missing version/url\tв version.json нет version/url\nthis copy was not installed by the setup - get the new one from the site\tэта копия установлена не через установщик - скачайте новую с сайта\ndownload failed (curl exit {})\tзагрузка не удалась (код curl {})\ndownloaded file did not match its published hash — not installed\tскачанный файл не совпал с опубликованным хешем — не установлено\ncould not start the installer: {}\tне удалось запустить установщик: {}\nsound and picture are saved separately in {}\tзвук и изображение сохранены отдельно в {}\ncould not finish the file: {}\tне удалось завершить файл: {}\nUndone: {}\tОтменено: {}\nRedone: {}\tПовторено: {}\nTHIS GAME · F1 F2 F3 swap\tЭТА ИГРА · F1 F2 F3 смена\nLayouts\tРаскладки\nneeds Pro\tнужен Pro\nmore layouts for every game\tбольше раскладок для каждой игры\nMore layouts\tБольше раскладок\nthe layout you are editing\tраскладка, которую вы редактируете\nedit layout {} — {}\tредактировать раскладку {} — {}\nsave or revert first — switching reloads from the file\tсначала сохраните или откатите — переключение загружает из файла\nempty\tпусто\nstart one from a template below\tначните с шаблона ниже\nOver the limit\tСверх лимита\nnot offered in play\tне показывается в игре\nNew\tНовая\nfrom a template\tиз шаблона\nstart a NEW numbered layout from this template\tсоздать НОВУЮ нумерованную раскладку из этого шаблона\nmade {}\tсоздана {}\nThis layout\tЭта раскладка\nname this layout\tназовите эту раскладку\nDuplicate\tДублировать\ncopy this layout into the next free slot and edit the copy\tскопировать раскладку в следующий свободный слот и редактировать копию\nsave or revert first\tсначала сохраните или откатите\ncopied to {}\tскопировано в {}\nShare\tПоделиться\nas a code\tкодом\ncopy the whole layout as one pasteable string\tскопировать всю раскладку одной строкой для вставки\ncopied · characters: {}\tскопировано · символов: {}\nreplace this layout with the code in the box\tзаменить эту раскладку кодом из поля\nloaded · keys: {}\tзагружено · клавиш: {}\nloaded · keys: {} — made for {}\tзагружено · клавиш: {} — сделано для {}\npaste a code here\tвставьте код сюда\nDelete\tУдалить\nremove th"
+      },
+      {
+        "address": "0x140a9abd4",
+        "references": [
+          {
+            "from": "0x14027e98c",
+            "function": "sub_14027e0a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "A third layout per game is Pro · the first two are freesrc\\display\\lab.rs"
+      },
+      {
+        "address": "0x140a9cc45",
+        "references": [
+          {
+            "from": "0x1401dec04",
+            "function": "sub_1401de9f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "press one of this layout's keys"
+      },
+      {
+        "address": "0x140a9cdbb",
+        "references": [
+          {
+            "from": "0x14021b99d",
+            "function": "sub_14021b8f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "start a NEW numbered layout from this template"
+      },
+      {
+        "address": "0x140a9cde9",
+        "references": [
+          {
+            "from": "0x140168d31",
+            "function": "sub_140168cc0"
+          },
+          {
+            "from": "0x1402076d6",
+            "function": "sub_1402063e0"
+          },
+          {
+            "from": "0x1402173b5",
+            "function": "sub_140217140"
+          },
+          {
+            "from": "0x14021bb66",
+            "function": "sub_14021b8f0"
+          },
+          {
+            "from": "0x1402690cd",
+            "function": "sub_1402688f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "More layouts"
+      },
+      {
+        "address": "0x140a9ce10",
+        "references": [
+          {
+            "from": "0x1402171b0",
+            "function": "sub_140217140"
+          }
+        ],
+        "section": ".rdata",
+        "text": "copy this layout into the next free slot and edit the copy"
+      },
+      {
+        "address": "0x140a9ce56",
+        "references": [
+          {
+            "from": "0x140213594",
+            "function": "sub_140213530"
+          }
+        ],
+        "section": ".rdata",
+        "text": "copy the whole layout as one pasteable string"
+      },
+      {
+        "address": "0x140a9cea5",
+        "references": [
+          {
+            "from": "0x1402158eb",
+            "function": "sub_140213530"
+          }
+        ],
+        "section": ".rdata",
+        "text": "replace this layout with the code in the box"
+      },
+      {
+        "address": "0x140a9dad9",
+        "references": [
+          {
+            "from": "0x140282c6c",
+            "function": "sub_1402825c0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "no layout here yet — make one under Layout"
+      },
+      {
+        "address": "0x140a9db28",
+        "references": [
+          {
+            "from": "0x140282aa0",
+            "function": "sub_1402825c0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layout {} · F{} — {}"
+      },
+      {
+        "address": "0x140a9db3f",
+        "references": [
+          {
+            "from": "0x140282b21",
+            "function": "sub_1402825c0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layout {} · F{} — needs Pro"
+      },
+      {
+        "address": "0x140a9e091",
+        "references": [],
+        "section": ".rdata",
+        "text": "layout "
+      },
+      {
+        "address": "0x140a9e3d0",
+        "references": [
+          {
+            "from": "0x1401628a1",
+            "function": "sub_14015bcc0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Layout saved"
+      },
+      {
+        "address": "0x140a9e7d8",
+        "references": [
+          {
+            "from": "0x140109a16",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "this layout was built in the other orientation - its controls will be in the wrong places; re-place them in the editor and save"
+      },
+      {
+        "address": "0x140aa2c36",
+        "references": [
+          {
+            "from": "0x140107191",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "the phone's layout listing was cut off"
+      },
+      {
+        "address": "0x140aa2c70",
+        "references": [
+          {
+            "from": "0x140109419",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layouts synced with the phone"
+      },
+      {
+        "address": "0x140aa2cb0",
+        "references": [
+          {
+            "from": "0x14010807a",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layout was deleted on the phone — removing the PC copy"
+      },
+      {
+        "address": "0x140aa2ce8",
+        "references": [
+          {
+            "from": "0x1401072c6",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "<layout sync skipped — could not list the phone's layouts: "
+      },
+      {
+        "address": "0x140aa2e31",
+        "references": [
+          {
+            "from": "0x140168d10",
+            "function": "sub_140168cc0"
+          },
+          {
+            "from": "0x14020767c",
+            "function": "sub_1402063e0"
+          },
+          {
+            "from": "0x140217393",
+            "function": "sub_140217140"
+          },
+          {
+            "from": "0x14021bb40",
+            "function": "sub_14021b8f0"
+          },
+          {
+            "from": "0x1402690ab",
+            "function": "sub_1402688f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "wall_layouts"
+      },
+      {
+        "address": "0x140aa3e43",
+        "references": [],
+        "section": ".rdata",
+        "text": " layouts, smooth picture\n"
+      },
+      {
+        "address": "0x140c015bb",
+        "references": [
+          {
+            "from": "0x14020dd30",
+            "function": "sub_14020dc80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "remove this layout — undo from the toast"
+      },
+      {
+        "address": "0x140c01622",
+        "references": [
+          {
+            "from": "0x1402064a7",
+            "function": "sub_1402063e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Layouts"
+      },
+      {
+        "address": "0x140c016f2",
+        "references": [
+          {
+            "from": "0x140209653",
+            "function": "sub_1402063e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "This layout"
+      },
+      {
+        "address": "0x140c016fd",
+        "references": [
+          {
+            "from": "0x140209698",
+            "function": "sub_1402063e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "name this layout"
+      },
+      {
+        "address": "0x140c017f3",
+        "references": [
+          {
+            "from": "0x140207cdd",
+            "function": "sub_1402063e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "edit layout {} — {}"
+      },
+      {
+        "address": "0x140c01808",
+        "references": [
+          {
+            "from": "0x140207bbb",
+            "function": "sub_1402063e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "the layout you are editing"
+      },
+      {
+        "address": "0x140c0184a",
+        "references": [
+          {
+            "from": "0x140207612",
+            "function": "sub_1402063e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "more layouts for every game"
+      },
+      {
+        "address": "0x140c01e58",
+        "references": [
+          {
+            "from": "0x1401925a9",
+            "function": "sub_1401813a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Changed the layout"
+      },
+      {
+        "address": "0x140c01e6a",
+        "references": [
+          {
+            "from": "0x1401919ea",
+            "function": "sub_1401813a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Renamed the layout"
+      },
+      {
+        "address": "0x140c0291c",
+        "references": [
+          {
+            "from": "0x140194287",
+            "function": "sub_1401813a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "mutedROOKIERookieOpen Aimllama 2 days in a rowREGULARRegular7 days in a rowDEDICATED14 days in a rowMONTH_ONEMonth One30 days in a rowTWO_MOONSTwo Moons60 days in a rowHUNDREDHundred100 days in a rowHALF_YEARHalf Year182 days in a rowFULL_CIRCLEFull CircleEvery day for a yearUNBROKENUnbrokenEvery day for two yearsFOUNDERFounderTest Aimllama before 16 NovemberFIRST_MAPFirst MapMap your first gamePC_PILOTPC PilotPlay a session on the PCSHARERSharerA friend pastes your layout codeSQUADSquadAdd 4 friendsSOCIALITESocialiteAdd 7 friendsFULL_HOUSEFull HouseFill all 3 layouts of a gameCARTOGRAPHERCartographerMap 5 gamesMARATHONMarathonPlay 3 hours in one sessionCENTURIONCenturionPlay 100 hoursCOLLECTORCollectorOwn 10 cosmetics"
+      },
+      {
+        "address": "0x140c03090",
+        "references": [
+          {
+            "from": "0x1401855ac",
+            "function": "sub_1401813a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Fill every layout of {} games"
+      },
+      {
+        "address": "0x140c030d9",
+        "references": [
+          {
+            "from": "0x140185550",
+            "function": "sub_1401813a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Share {} layout codes"
+      },
+      {
+        "address": "0x140c0a558",
+        "references": [],
+        "section": ".rdata",
+        "text": "struct RawPayloadstruct LinkRequeststruct Whostruct WhoRequeststruct WhoCrosshairstruct WhoQueststruct WhoBadgestruct WhoFriendstruct WhoBodystruct WhoGamestruct GameInfostruct Linkstruct Statestruct Bookstruct Pointerstruct Layoutstruct LayoutFilestruct Bundlestruct Hud"
+      },
+      {
+        "address": "0x140c0d008",
+        "references": [
+          {
+            "from": "0x14010a442",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "macro_layout"
+      },
+      {
+        "address": "0x140c0d014",
+        "references": [
+          {
+            "from": "0x14010a5a6",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "chord_layout"
+      },
+      {
+        "address": "0x140c0d020",
+        "references": [
+          {
+            "from": "0x14010a600",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "wheel_layout"
+      },
+      {
+        "address": "0x140c0d02c",
+        "references": [
+          {
+            "from": "0x14010a66c",
+            "function": "sub_140105c80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "pad_layout"
+      },
+      {
+        "address": "0x140c0d818",
+        "references": [],
+        "section": ".rdata",
+        "text": "Shared layoutPUBG MobileArena BreakoutDelta ForceCall of Duty Mobile"
+      },
+      {
+        "address": "0x140c0f712",
+        "references": [
+          {
+            "from": "0x140a4e231",
+            "function": "sub_140a4ca90"
+          }
+        ],
+        "section": ".rdata",
+        "text": "vkGetImageSubresourceLayout"
+      },
+      {
+        "address": "0x140c0f81d",
+        "references": [
+          {
+            "from": "0x140a4e3bd",
+            "function": "sub_140a4ca90"
+          }
+        ],
+        "section": ".rdata",
+        "text": "vkCreatePipelineLayout"
+      },
+      {
+        "address": "0x140c0f834",
+        "references": [
+          {
+            "from": "0x140a4e3de",
+            "function": "sub_140a4ca90"
+          }
+        ],
+        "section": ".rdata",
+        "text": "vkDestroyPipelineLayout"
+      },
+      {
+        "address": "0x140c0f86d",
+        "references": [
+          {
+            "from": "0x140a4e441",
+            "function": "sub_140a4ca90"
+          }
+        ],
+        "section": ".rdata",
+        "text": "vkCreateDescriptorSetLayout"
+      },
+      {
+        "address": "0x140c0f889",
+        "references": [
+          {
+            "from": "0x140a4e462",
+            "function": "sub_140a4ca90"
+          }
+        ],
+        "section": ".rdata",
+        "text": "vkDestroyDescriptorSetLayout"
+      },
+      {
+        "address": "0x140c10904",
+        "references": [
+          {
+            "from": "0x140a4ee91",
+            "function": "sub_140a4ca90"
+          }
+        ],
+        "section": ".rdata",
+        "text": "vkGetDescriptorSetLayoutSupport"
+      },
+      {
+        "address": "0x140c12b70",
+        "references": [
+          {
+            "from": "0x140a08a32",
+            "function": "sub_140a08a20"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Unable to load create_pipeline_layout"
+      },
+      {
+        "address": "0x140c12d30",
+        "references": [
+          {
+            "from": "0x140a08a82",
+            "function": "sub_140a08a70"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Unable to load destroy_pipeline_layout"
+      },
+      {
+        "address": "0x140c13158",
+        "references": [
+          {
+            "from": "0x140a08b72",
+            "function": "sub_140a08b60"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Unable to load create_descriptor_set_layout"
+      },
+      {
+        "address": "0x140c131e8",
+        "references": [
+          {
+            "from": "0x140a08672",
+            "function": "sub_140a08660"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Unable to load get_image_subresource_layout"
+      },
+      {
+        "address": "0x140c13278",
+        "references": [
+          {
+            "from": "0x140a08bc2",
+            "function": "sub_140a08bb0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Unable to load destroy_descriptor_set_layout"
+      },
+      {
+        "address": "0x140c14e90",
+        "references": [
+          {
+            "from": "0x140a0a472",
+            "function": "sub_140a0a460"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Unable to load get_descriptor_set_layout_support"
+      },
+      {
+        "address": "0x140c159db",
+        "references": [
+          {
+            "from": "0x1403212f0",
+            "function": "sub_140321040"
+          }
+        ],
+        "section": ".rdata",
+        "text": "PIPELINE_LAYOUT"
+      },
+      {
+        "address": "0x140c159f2",
+        "references": [
+          {
+            "from": "0x1403212fc",
+            "function": "sub_140321040"
+          }
+        ],
+        "section": ".rdata",
+        "text": "DESCRIPTOR_SET_LAYOUT"
+      },
+      {
+        "address": "0x140c15b6c",
+        "references": [
+          {
+            "from": "0x1403214f1",
+            "function": "sub_140321040"
+          }
+        ],
+        "section": ".rdata",
+        "text": "INDIRECT_COMMANDS_LAYOUT_NV"
+      },
+      {
+        "address": "0x140c15e3a",
+        "references": [
+          {
+            "from": "0x140320ce0",
+            "function": "sub_140320990"
+          }
+        ],
+        "section": ".rdata",
+        "text": "ERROR_VIDEO_PICTURE_LAYOUT_NOT_SUPPORTED_KHR"
+      },
+      {
+        "address": "0x140c15f15",
+        "references": [
+          {
+            "from": "0x140320cc5",
+            "function": "sub_140320990"
+          }
+        ],
+        "section": ".rdata",
+        "text": "ERROR_INVALID_DRM_FORMAT_MODIFIER_PLANE_LAYOUT_EXT"
+      },
+      {
+        "address": "0x140c2d655",
+        "references": [
+          {
+            "from": "0x14013ad87",
+            "function": "sub_140132030"
+          }
+        ],
+        "section": ".rdata",
+        "text": "egui_uniform_bind_group_layout"
+      },
+      {
+        "address": "0x140c2d6e0",
+        "references": [
+          {
+            "from": "0x140c2d710",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "egui_texture_bind_group_layout"
+      },
+      {
+        "address": "0x140c2d720",
+        "references": [
+          {
+            "from": "0x14013afd5",
+            "function": "sub_140132030"
+          }
+        ],
+        "section": ".rdata",
+        "text": "egui_pipeline_layout"
+      },
+      {
+        "address": "0x140c2f020",
+        "references": [
+          {
+            "from": "0x140c2f090",
+            "function": null
+          },
+          {
+            "from": "0x140c2f0a8",
+            "function": null
+          },
+          {
+            "from": "0x140c2f0c0",
+            "function": null
+          },
+          {
+            "from": "0x140c301c0",
+            "function": null
+          },
+          {
+            "from": "0x140c301d8",
+            "function": null
+          },
+          {
+            "from": "0x140c301f0",
+            "function": null
+          },
+          {
+            "from": "0x140c30208",
+            "function": null
+          },
+          {
+            "from": "0x140c30220",
+            "function": null
+          },
+          {
+            "from": "0x140c30238",
+            "function": null
+          },
+          {
+            "from": "0x140c30250",
+            "function": null
+          },
+          {
+            "from": "0x140c30268",
+            "function": null
+          },
+          {
+            "from": "0x140c30280",
+            "function": null
+          },
+          {
+            "from": "0x140c30298",
+            "function": null
+          },
+          {
+            "from": "0x140c302e0",
+            "function": null
+          },
+          {
+            "from": "0x140c302f8",
+            "function": null
+          },
+          {
+            "from": "0x140c30310",
+            "function": null
+          },
+          {
+            "from": "0x140c30328",
+            "function": null
+          },
+          {
+            "from": "0x140c30340",
+            "function": null
+          },
+          {
+            "from": "0x140c30358",
+            "function": null
+          },
+          {
+            "from": "0x140c303c8",
+            "function": null
+          },
+          {
+            "from": "0x140c303e0",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "C:\\Users\\windows\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\epaint-0.27.2\\src\\text\\text_layout.rs"
+      },
+      {
+        "address": "0x140c2f960",
+        "references": [
+          {
+            "from": "0x14040f609",
+            "function": "sub_14040ed70"
+          }
+        ],
+        "section": ".rdata",
+        "text": "epaint: WARNING: pixels_per_point (dpi scale) have changed between text layout and tessellation. You must recreate your text shapes if pixels_per_point changes.\n"
+      },
+      {
+        "address": "0x140c2ffc8",
+        "references": [
+          {
+            "from": "0x140c30040",
+            "function": null
+          },
+          {
+            "from": "0x140c30058",
+            "function": null
+          },
+          {
+            "from": "0x140c30070",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "C:\\Users\\windows\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\epaint-0.27.2\\src\\text\\text_layout_types.rs"
+      },
+      {
+        "address": "0x140d8fb11",
+        "references": [
+          {
+            "from": "0x140451219",
+            "function": "sub_1404510f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Initial `BARRIER_LAYOUT` needs `Device10`C:\\Users\\windows\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\hashbrown-0.17.1\\src\\raw.rs"
+      },
+      {
+        "address": "0x140d92760",
+        "references": [
+          {
+            "from": "0x140d927c8",
+            "function": null
+          },
+          {
+            "from": "0x140d97300",
+            "function": null
+          },
+          {
+            "from": "0x140d97318",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "C:\\Users\\windows\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\naga-0.19.2\\src\\proc\\layouter.rs"
+      },
+      {
+        "address": "0x140d9bfdd",
+        "references": [
+          {
+            "from": "0x14051787e",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x1405178d3",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x1405178f3",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x14051792f",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517943",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x14051796b",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x14051797f",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517993",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x1405179bb",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x1405179cf",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x1405179e3",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x1405179f7",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517a0b",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517a1f",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517a33",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517a47",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517a5b",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517a6f",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517a83",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517a97",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517aab",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517ad3",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517ae7",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517b0f",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517b23",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517b4b",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517b73",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517b87",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517b9b",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517bc3",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517bd7",
+            "function": "sub_140517850"
+          },
+          {
+            "from": "0x140517c13",
+            "function": "sub_140517850"
+          }
+        ],
+        "section": ".rdata",
+        "text": "ShaderGeometryTessellationAddressesLinkageKernelVector16Float16BufferFloat16Float64Int64Int64AtomicsImageBasicImageReadWriteImageMipmapPipesGroupsDeviceEnqueueLiteralSamplerAtomicStorageInt16TessellationPointSizeGeometryPointSizeImageGatherExtendedStorageImageMultisampleUniformBufferArrayDynamicIndexingSampledImageArrayDynamicIndexingStorageBufferArrayDynamicIndexingStorageImageArrayDynamicIndexingImageCubeArraySampleRateShadingImageRectSampledRectGenericPointerInt8InputAttachmentSparseResidencyMinLodSampled1DImage1DSampledCubeArraySampledBufferImageBufferImageMSArrayStorageImageExtendedFormatsInterpolationFunctionTransformFeedbackGeometryStreamsStorageImageReadWithoutFormatStorageImageWriteWithoutFormatMultiViewportSubgroupDispatchNamedBarrierPipeStorageGroupNonUniformGroupNonUniformVoteGroupNonUniformArithmeticGroupNonUniformBallotGroupNonUniformShuffleGroupNonUniformShuffleRelativeGroupNonUniformClusteredGroupNonUniformQuadShaderLayerShaderViewportIndexUniformDecorationCoreBuiltinsARMTileImageColorReadAccessEXTTileImageDepthReadAccessEXTTileImageStencilReadAccessEXTFragmentShadingRateKHRSubgroupBallotKHRDrawParametersWorkgroupMemoryExplicitLayoutKHRWorkgroupMemoryExplicitLayout8BitAccessKHRWorkgroupMemoryExplicitLayout16BitAccessKHRSubgroupVoteKHRStorageBuffer16BitAccessUniformAndStorageBuffer16BitAccessStoragePushConstant16StorageInputOutput16DeviceGroupMultiViewVariablePointersStorageBufferVariablePointersAtomicStorageOpsSampleMaskPostDepthCoverageStorageBuffer8BitAccessUniformAndStorageBuffer8BitAccessStoragePushConstant8DenormPreserveDenormFlushToZeroSignedZeroInfNanPreserveRoundingModeRTERoundingModeRTZRayQueryProvisionalKHRRayQueryKHRRayTraversalPrimitiveCullingKHRRayTracingKHRTextureSampleWeightedQCOMTextureBoxFilterQCOMTextureBlockMatchQCOMFloat16ImageAMDImageGatherBiasLodAMDFragmentMaskAMDStencilExportEXTImageReadWriteLodAMDInt64ImageEXTShaderClockKHRShaderEnqueueAMDXSampleMaskOverrideCoverageNVGeometryShaderPassthroughNVShaderViewportIndexLayerEXTShaderViewportMaskNVShaderStereoViewNVPerViewAttributesNVFragmentFullyCoveredEXTMeshShadingNVImageFootprintNVMeshShadingEXTFragmentBarycentricKHRComputeDerivativeGroupQuadsNVFragmentDensityEXTGroupNonUniformPartitionedNVShaderNonUniformRuntimeDescriptorArrayInputAttachmentArrayDynamicIndexingUniformTexelBufferArrayDynamicIndexingStorageTexelBufferArrayDynamicIndexingUniformBufferArrayNonUniformIndexingSampledImageArrayNonUniformIndexingStorageBufferArrayNonUniformIndexingStorageImageArrayNonUniformIndexingInputAttachmentArrayNonUniformIndexingUniformTexelBufferArrayNonUniformIndexingStorageTexelBufferArrayNonUniformIndexingRayTracingPositionFetchKHRRayTracingNVRayTracingMotionBlurNVVulkanMemoryModelVulkanMemoryModelDeviceScopePhysicalStorageBufferAddressesComputeDerivativeGroupLinearNVRayTracingProvisionalKHRCooperativeMatrixNVFragmentShaderSampleInterlockEXTFragmentShaderShadingRateInterlockEXTShaderSMBuiltinsNVFragmentShaderPixelInterlockEXTDemoteToHelperInvocationDisplacementMicromapNVRayTracingOpacityMicromapEXTShaderInvocationReorderNVBindlessTextureNVRayQueryPositionFetchKHRRayTracingDisplacementMicromapNVSubgroupShuffleINTELSubgroupBufferBlockIOINTELSubgroupImageBlockIOINTELSubgroupImageMediaBlockIOINTELRoundToInfinityINTELFloatingPointModeINTELIntegerFunctions2INTELFunctionPointersINTELIndirectReferencesINTELAsmINTELAtomicFloat32MinMaxEXTAtomicFloat64MinMaxEXTAtomicFloat16MinMaxEXTVectorComputeINTELVectorAnyINTELExpectAssumeKHRSubgroupAvcMotionEstimationINTELSubgroupAvcMotionEstimationIntraINTELSubgroupAvcMotionEstimationChromaINTELVariableLengthArrayINTELFunctionFloatControlINTELFPGAMemoryAttributesINTELFPFastMathModeINTELArbitraryPrecisionIntegersINTELArbitraryPrecisionFloatingPointINTELUnstructuredLoopControlsINTELFPGALoopControlsINTELKernelAttributesINTELFPGAKernelAttributesINTELFPGAMemoryAccessesINTELFPGAClusterAttributesINTELLoopFuseINTELFPGADSPControlINTELMemoryAccessAliasingINTELFPGAInvocationPipeliningAttributesINTELFPGABufferLocationINTELArbitraryPrecisionFixedPointINTELUSMStorageClassesINTELRuntimeAlignedAttributeINTELIOPipesINTELBlockingPipesINTE"
+      },
+      {
+        "address": "0x140dc1956",
+        "references": [],
+        "section": ".rdata",
+        "text": "PipelineLayout::drop "
+      },
+      {
+        "address": "0x140dc1a19",
+        "references": [],
+        "section": ".rdata",
+        "text": "BindGroupLayout::drop "
+      },
+      {
+        "address": "0x140dc1bcd",
+        "references": [
+          {
+            "from": "0x1406707c9",
+            "function": "sub_14066ff90"
+          },
+          {
+            "from": "0x140670ca2",
+            "function": "sub_14066ff90"
+          },
+          {
+            "from": "0x140671340",
+            "function": "sub_14066ff90"
+          }
+        ],
+        "section": ".rdata",
+        "text": "\"Device::create_pipeline_layout -> "
+      },
+      {
+        "address": "0x140dc1c17",
+        "references": [
+          {
+            "from": "0x14083c625",
+            "function": "sub_14083bf70"
+          },
+          {
+            "from": "0x14083c674",
+            "function": "sub_14083bf70"
+          },
+          {
+            "from": "0x14083d50f",
+            "function": "sub_14083bf70"
+          },
+          {
+            "from": "0x14083d54e",
+            "function": "sub_14083bf70"
+          },
+          {
+            "from": "0x14083deb2",
+            "function": "sub_14083bf70"
+          },
+          {
+            "from": "0x14083df01",
+            "function": "sub_14083bf70"
+          },
+          {
+            "from": "0x14083e3ef",
+            "function": "sub_14083bf70"
+          },
+          {
+            "from": "0x14083e43e",
+            "function": "sub_14083bf70"
+          },
+          {
+            "from": "0x14083f677",
+            "function": "sub_14083bf70"
+          },
+          {
+            "from": "0x14083f6c0",
+            "function": "sub_14083bf70"
+          },
+          {
+            "from": "0x140840ab9",
+            "function": "sub_14083bf70"
+          },
+          {
+            "from": "0x140840b01",
+            "function": "sub_14083bf70"
+          },
+          {
+            "from": "0x140858dd4",
+            "function": "sub_140858110"
+          },
+          {
+            "from": "0x140858e09",
+            "function": "sub_140858110"
+          },
+          {
+            "from": "0x140859c90",
+            "function": "sub_140858110"
+          },
+          {
+            "from": "0x140859cd9",
+            "function": "sub_140858110"
+          },
+          {
+            "from": "0x14085a1fb",
+            "function": "sub_140858110"
+          },
+          {
+            "from": "0x14085a230",
+            "function": "sub_140858110"
+          },
+          {
+            "from": "0x14085b08b",
+            "function": "sub_140858110"
+          },
+          {
+            "from": "0x14085b0d4",
+            "function": "sub_140858110"
+          },
+          {
+            "from": "0x14085b57d",
+            "function": "sub_140858110"
+          },
+          {
+            "from": "0x14085b5b2",
+            "function": "sub_140858110"
+          },
+          {
+            "from": "0x14085c434",
+            "function": "sub_140858110"
+          },
+          {
+            "from": "0x14085c47d",
+            "function": "sub_140858110"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Implicit BindGroupLayout in the Error State"
+      },
+      {
+        "address": "0x140dc1cb0",
+        "references": [
+          {
+            "from": "0x14066db56",
+            "function": "sub_14066c670"
+          },
+          {
+            "from": "0x14066de75",
+            "function": "sub_14066c670"
+          },
+          {
+            "from": "0x14066e627",
+            "function": "sub_14066c670"
+          }
+        ],
+        "section": ".rdata",
+        "text": "$Device::create_bind_group_layout -> "
+      },
+      {
+        "address": "0x140dc3b7c",
+        "references": [
+          {
+            "from": "0x1401338e4",
+            "function": "sub_140132030"
+          },
+          {
+            "from": "0x1401344d7",
+            "function": "sub_140132030"
+          },
+          {
+            "from": "0x1401350a0",
+            "function": "sub_140132030"
+          }
+        ],
+        "section": ".rdata",
+        "text": "PipelineLayout"
+      },
+      {
+        "address": "0x140dc3b96",
+        "references": [
+          {
+            "from": "0x1401339e2",
+            "function": "sub_140132030"
+          },
+          {
+            "from": "0x1401345d5",
+            "function": "sub_140132030"
+          },
+          {
+            "from": "0x14013519e",
+            "function": "sub_140132030"
+          }
+        ],
+        "section": ".rdata",
+        "text": "BindGroupLayout"
+      },
+      {
+        "address": "0x140dc5360",
+        "references": [],
+        "section": ".rdata",
+        "text": "( not found in expected bind group layout"
+      },
+      {
+        "address": "0x140dc59e6",
+        "references": [],
+        "section": ".rdata",
+        "text": " bind group layout "
+      },
+      {
+        "address": "0x140dc5a0b",
+        "references": [
+          {
+            "from": "0x1407ba32e",
+            "function": "sub_1407b9f30"
+          },
+          {
+            "from": "0x1407c7544",
+            "function": "sub_1407c7140"
+          },
+          {
+            "from": "0x1407d358e",
+            "function": "sub_1407d3190"
+          }
+        ],
+        "section": ".rdata",
+        "text": "oup layout not f"
+      },
+      {
+        "address": "0x140dc5a3c",
+        "references": [],
+        "section": ".rdata",
+        "text": " bind group layout "
+      },
+      {
+        "address": "0x140dc5a5d",
+        "references": [],
+        "section": ".rdata",
+        "text": " bind group layout, got "
+      },
+      {
+        "address": "0x140dc5b11",
+        "references": [],
+        "section": ".rdata",
+        "text": "( not found in assigned bind group layout"
+      },
+      {
+        "address": "0x140dc697d",
+        "references": [],
+        "section": ".rdata",
+        "text": "%) specified for the implicit layout ("
+      },
+      {
+        "address": "0x140dc6a20",
+        "references": [
+          {
+            "from": "0x140850954",
+            "function": "sub_1408505d0"
+          },
+          {
+            "from": "0x140852dac",
+            "function": "sub_140852880"
+          },
+          {
+            "from": "0x1408560fd",
+            "function": "sub_140855140"
+          }
+        ],
+        "section": ".rdata",
+        "text": "<BindGroupLayout>"
+      },
+      {
+        "address": "0x140dc8951",
+        "references": [],
+        "section": ".rdata",
+        "text": "Destroy raw BindGroupLayout "
+      },
+      {
+        "address": "0x140dc9a98",
+        "references": [
+          {
+            "from": "0x140671678",
+            "function": "sub_14066ff90"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Device::create_pipeline_layout"
+      },
+      {
+        "address": "0x140dc9cb8",
+        "references": [
+          {
+            "from": "0x14066e1c6",
+            "function": "sub_14066c670"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Device::create_bind_group_layout"
+      },
+      {
+        "address": "0x140dca201",
+        "references": [],
+        "section": ".rdata",
+        "text": "Destroy raw PipelineLayout "
+      },
+      {
+        "address": "0x140dcb187",
+        "references": [
+          {
+            "from": "0x140901ecd",
+            "function": "sub_140901b00"
+          }
+        ],
+        "section": ".rdata",
+        "text": "max_dynamic_uniform_buffers_per_pipeline_layout"
+      },
+      {
+        "address": "0x140dcb1b6",
+        "references": [
+          {
+            "from": "0x140901f1d",
+            "function": "sub_140901b00"
+          }
+        ],
+        "section": ".rdata",
+        "text": "max_dynamic_storage_buffers_per_pipeline_layout"
+      },
+      {
+        "address": "0x140dcbb98",
+        "references": [
+          {
+            "from": "0x1408e85fb",
+            "function": "sub_1408e7d50"
+          }
+        ],
+        "section": ".rdata",
+        "text": "bind group layout"
+      },
+      {
+        "address": "0x140dcc2e0",
+        "references": [
+          {
+            "from": "0x1408e2502",
+            "function": "sub_1408e0c20"
+          }
+        ],
+        "section": ".rdata",
+        "text": "assertion failed: texture_layout.visibility.contains(stage_bit)"
+      },
+      {
+        "address": "0x140dcc338",
+        "references": [
+          {
+            "from": "0x1408e2520",
+            "function": "sub_1408e0c20"
+          }
+        ],
+        "section": ".rdata",
+        "text": "assertion failed: sampler_layout.visibility.contains(stage_bit)"
+      },
+      {
+        "address": "0x140dcd7f4",
+        "references": [
+          {
+            "from": "0x14090984f",
+            "function": "sub_140909600"
+          },
+          {
+            "from": "0x14090dc15",
+            "function": "sub_14090db40"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Pipeline layout is invalid"
+      },
+      {
+        "address": "0x140dcd80e",
+        "references": [
+          {
+            "from": "0x1409098a8",
+            "function": "sub_140909600"
+          },
+          {
+            "from": "0x14090dbdd",
+            "function": "sub_14090db40"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Unable to derive an implicit layout"
+      },
+      {
+        "address": "0x140dd2db9",
+        "references": [],
+        "section": ".rdata",
+        "text": "( is not available in the pipeline layout"
+      },
+      {
+        "address": "0x140dd31ac",
+        "references": [
+          {
+            "from": "0x14084f3ea",
+            "function": "sub_14084f160"
+          },
+          {
+            "from": "0x1408fdd7c",
+            "function": "sub_1408fdaf0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "InvalidBindGroupLayout"
+      },
+      {
+        "address": "0x140dd32c3",
+        "references": [],
+        "section": ".rdata",
+        "text": "Bind group layout "
+      },
+      {
+        "address": "0x140dd3427",
+        "references": [],
+        "section": ".rdata",
+        "text": "Bind group layout count "
+      },
+      {
+        "address": "0x140dd384b",
+        "references": [],
+        "section": ".rdata",
+        "text": "J, however the pipeline layout has no push constant range for the stage(s) "
+      },
+      {
+        "address": "0x140dd4d76",
+        "references": [
+          {
+            "from": "0x14084be6c",
+            "function": "sub_14084bc90"
+          },
+          {
+            "from": "0x14086ad23",
+            "function": "sub_14086aa60"
+          },
+          {
+            "from": "0x14087e9d5",
+            "function": "sub_14087e270"
+          },
+          {
+            "from": "0x1408fef38",
+            "function": "sub_1408fe7d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "InvalidLayout"
+      },
+      {
+        "address": "0x140dd4ea4",
+        "references": [
+          {
+            "from": "0x14087ec4f",
+            "function": "sub_14087e270"
+          },
+          {
+            "from": "0x14087f8fe",
+            "function": "sub_14087e270"
+          },
+          {
+            "from": "0x1408ff1b5",
+            "function": "sub_1408fe7d0"
+          },
+          {
+            "from": "0x1408ffeb0",
+            "function": "sub_1408fe7d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layout_multisampled"
+      },
+      {
+        "address": "0x140dd4edb",
+        "references": [
+          {
+            "from": "0x14087efc2",
+            "function": "sub_14087e270"
+          },
+          {
+            "from": "0x1408ff528",
+            "function": "sub_1408fe7d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layout_sample_type"
+      },
+      {
+        "address": "0x140dd4f0f",
+        "references": [
+          {
+            "from": "0x14087f267",
+            "function": "sub_14087e270"
+          },
+          {
+            "from": "0x14087fa38",
+            "function": "sub_14087e270"
+          },
+          {
+            "from": "0x1408ff7cd",
+            "function": "sub_1408fe7d0"
+          },
+          {
+            "from": "0x1408fffea",
+            "function": "sub_1408fe7d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layout_dimension"
+      },
+      {
+        "address": "0x140dd4f3a",
+        "references": [
+          {
+            "from": "0x14087e764",
+            "function": "sub_14087e270"
+          },
+          {
+            "from": "0x1408fecc4",
+            "function": "sub_1408fe7d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layout_format"
+      },
+      {
+        "address": "0x140dd4f8e",
+        "references": [
+          {
+            "from": "0x14087f3f4",
+            "function": "sub_14087e270"
+          },
+          {
+            "from": "0x14087fc13",
+            "function": "sub_14087e270"
+          },
+          {
+            "from": "0x1408ff95a",
+            "function": "sub_1408fe7d0"
+          },
+          {
+            "from": "0x1409001c5",
+            "function": "sub_1408fe7d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layout_cmp"
+      },
+      {
+        "address": "0x140dd4fb8",
+        "references": [
+          {
+            "from": "0x14087e3bf",
+            "function": "sub_14087e270"
+          },
+          {
+            "from": "0x14087f4a1",
+            "function": "sub_14087e270"
+          },
+          {
+            "from": "0x1408fe91f",
+            "function": "sub_1408fe7d0"
+          },
+          {
+            "from": "0x1408ffa07",
+            "function": "sub_1408fe7d0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layout_flt"
+      },
+      {
+        "address": "0x140dd50e4",
+        "references": [
+          {
+            "from": "0x1409007a4",
+            "function": "sub_140900340"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Bind group layout is invalid"
+      },
+      {
+        "address": "0x140dd52b3",
+        "references": [],
+        "section": ".rdata",
+        "text": "J) does not match the number of bindings defined in the bind group layout ("
+      },
+      {
+        "address": "0x140dd5473",
+        "references": [],
+        "section": ".rdata",
+        "text": ") than the one in the layout ("
+      },
+      {
+        "address": "0x140dd629c",
+        "references": [
+          {
+            "from": "0x1408845f2",
+            "function": "sub_140884370"
+          },
+          {
+            "from": "0x14090f762",
+            "function": "sub_14090f4e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Layouter"
+      },
+      {
+        "address": "0x140dd62e2",
+        "references": [
+          {
+            "from": "0x140905ccb",
+            "function": "sub_140905ca0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Binding is missing from the pipeline layout"
+      },
+      {
+        "address": "0x140dd64c7",
+        "references": [
+          {
+            "from": "0x140905f13",
+            "function": "sub_140905ca0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Derived bind group layout type is not consistent between stages"
+      },
+      {
+        "address": "0x140dd8f29",
+        "references": [],
+        "section": ".rdata",
+        "text": "layout("
+      },
+      {
+        "address": "0x140dd9605",
+        "references": [
+          {
+            "from": "0x14093eb23",
+            "function": "sub_14093e320"
+          },
+          {
+            "from": "0x14098e66b",
+            "function": "sub_14098dba0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "internal error: no layout entry found with binding slot"
+      },
+      {
+        "address": "0x140dddddb",
+        "references": [],
+        "section": ".rdata",
+        "text": "layout("
+      },
+      {
+        "address": "0x140dddeb1",
+        "references": [],
+        "section": ".rdata",
+        "text": "layout(location = "
+      },
+      {
+        "address": "0x140dddec9",
+        "references": [],
+        "section": ".rdata",
+        "text": "layout(location = "
+      },
+      {
+        "address": "0x140dde6d9",
+        "references": [
+          {
+            "from": "0x140022ca8",
+            "function": "sub_140022c60"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layoutpatch"
+      },
+      {
+        "address": "0x140de1072",
+        "references": [],
+        "section": ".rdata",
+        "text": "layout(local_size_x = "
+      },
+      {
+        "address": "0x140de1138",
+        "references": [
+          {
+            "from": "0x140947ff9",
+            "function": "sub_140946090"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layout(early_fra"
+      },
+      {
+        "address": "0x140de116e",
+        "references": [],
+        "section": ".rdata",
+        "text": "layout (depth_"
+      },
+      {
+        "address": "0x140de119a",
+        "references": [],
+        "section": ".rdata",
+        "text": "layout(num_views = "
+      },
+      {
+        "address": "0x140de1230",
+        "references": [
+          {
+            "from": "0x140948f68",
+            "function": "sub_140946090"
+          },
+          {
+            "from": "0x140949011",
+            "function": "sub_140946090"
+          }
+        ],
+        "section": ".rdata",
+        "text": "layout("
+      },
+      {
+        "address": "0x140de4050",
+        "references": [
+          {
+            "from": "0x14001f618",
+            "function": "sub_14001f170"
+          },
+          {
+            "from": "0x14003198e",
+            "function": "sub_140031000"
+          },
+          {
+            "from": "0x140133d5b",
+            "function": "sub_140132030"
+          },
+          {
+            "from": "0x14015adc5",
+            "function": "sub_14015ad80"
+          },
+          {
+            "from": "0x1402225e4",
+            "function": "sub_1402225a0"
+          },
+          {
+            "from": "0x1403869bf",
+            "function": "sub_140386950"
+          },
+          {
+            "from": "0x14045d6cc",
+            "function": "sub_14045d5c0"
+          },
+          {
+            "from": "0x140462fef",
+            "function": "sub_1404611c0"
+          },
+          {
+            "from": "0x140463d52",
+            "function": "sub_1404611c0"
+          },
+          {
+            "from": "0x1404c00b7",
+            "function": "sub_1404c00a0"
+          },
+          {
+            "from": "0x1404c00c8",
+            "function": "sub_1404c00a0"
+          },
+          {
+            "from": "0x1404c00d9",
+            "function": "sub_1404c00a0"
+          },
+          {
+            "from": "0x1405292ff",
+            "function": "sub_140529090"
+          },
+          {
+            "from": "0x14052938c",
+            "function": "sub_140529090"
+          },
+          {
+            "from": "0x14059da83",
+            "function": "sub_14059da30"
+          },
+          {
+            "from": "0x1405af37e",
+            "function": "sub_1405af2f0"
+          },
+          {
+            "from": "0x1405b03c9",
+            "function": "sub_1405b0350"
+          },
+          {
+            "from": "0x1406e09ad",
+            "function": "sub_1406e08c0"
+          },
+          {
+            "from": "0x140703f1c",
+            "function": "sub_140703ea0"
+          },
+          {
+            "from": "0x14070d397",
+            "function": "sub_14070d370"
+          },
+          {
+            "from": "0x140736a51",
+            "function": "sub_140736a30"
+          },
+          {
+            "from": "0x140768b6b",
+            "function": "sub_140768ab0"
+          },
+          {
+            "from": "0x140781fcc",
+            "function": "sub_140781ee0"
+          },
+          {
+            "from": "0x1407ac635",
+            "function": "sub_1407ac3c0"
+          },
+          {
+            "from": "0x1407acef1",
+            "function": "sub_1407ac3c0"
+          },
+          {
+            "from": "0x1407ad457",
+            "function": "sub_1407ac3c0"
+          },
+          {
+            "from": "0x1407ba092",
+            "function": "sub_1407b9f30"
+          },
+          {
+            "from": "0x1407bb2f2",
+            "function": "sub_1407bb2b0"
+          },
+          {
+            "from": "0x1407c72a8",
+            "function": "sub_1407c7140"
+          },
+          {
+            "from": "0x1407d32f2",
+            "function": "sub_1407d3190"
+          },
+          {
+            "from": "0x14086afb4",
+            "function": "sub_14086aa60"
+          },
+          {
+            "from": "0x14086c9cc",
+            "function": "sub_14086c9b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "AppendStructuredBufferasm_fragmentBlendStateBufferByteAddressBuffercolumn_majorcompilecompile_fragmentCompileShaderComputeShaderConsumeStructuredBufferDepthStencilStateDepthStencilViewDomainShaderdwordexportfxgroupGeometryShadergroupsharedHullshaderInputPatchlinelineadjlinearLineStreammatrixmin16floatmin10floatmin16intmin12intmin16uintNULLOutputPatchpackoffsetpasspixelfragmentPixelShaderpointPointStreamRasterizerStateRenderTargetViewregisterrow_majorRWBufferRWByteAddressBufferRWStructuredBufferRWTexture1DRWTexture1DArrayRWTexture2DRWTexture2DArrayRWTexture3Dsnormstateblockstateblock_statestringStructuredBuffertbuffertechniquetechnique10technique11Texture1DTexture1DArrayTexture2DTexture2DArrayTexture2DMSTexture2DMSArrayTexture3DTextureCubeTextureCubeArraytriangletriangleadjTriangleStreamunormvectorvertexfragmentVertexShaderautocatchcharconst_castdeletedynamic_castexplicitfriendmutablenewoperatorprivateprotectedreinterpret_castsignedstatic_castthrowtrytypenamevirtualabortAllMemoryBarrierAllMemoryBarrierWithGroupSyncasdoubleasfloatasintasuintCheckAccessFullyMappedclipD3DCOLORtoUBYTE4DeviceMemoryBarrierDeviceMemoryBarrierWithGroupSyncdsterrorfEvaluateAttributeCentroidEvaluateAttributeAtSampleEvaluateAttributeSnappedf16tof32f32tof16fmodGetRenderTargetSampleCountGetRenderTargetSamplePositionGroupMemoryBarrierGroupMemoryBarrierWithGroupSyncInterlockedAddInterlockedAndInterlockedCompareExchangeInterlockedCompareStoreInterlockedExchangeInterlockedMaxInterlockedMinInterlockedOrInterlockedXorisfinitelitlog10msad4mulnoiseprintfProcess2DQuadTessFactorsAvgProcess2DQuadTessFactorsMaxProcess2DQuadTessFactorsMinProcessIsolineTessFactorsProcessQuadTessFactorsAvgProcessQuadTessFactorsMaxProcessQuadTessFactorsMinProcessTriTessFactorsAvgProcessTriTessFactorsMaxProcessTriTessFactorsMinrcpsincostex1Dtex1Dbiastex1Dgradtex1Dlodtex1Dprojtex2Dtex2Dbiastex2Dgradtex2Dlodtex2Dprojtex3Dtex3Dbiastex3Dgradtex3Dlodtex3DprojtexCUBEtexCUBEbiastexCUBEgradtexCUBElodtexCUBEproj_Alignas_Alignof_Atomic_Complex_Generic_Imaginary_Noreturn_Static_assert_Thread_local__func____objc_yes__objc_notypeidwchar_t_Decimal32_Decimal64_Decimal128__null__alignof__attribute__builtin_choose_expr__builtin_offsetof__builtin_va_arg__extension____imag__int128__label____real__thread__FUNCTION____PRETTY_FUNCTION____is_nothrow_assignable__is_constructible__is_nothrow_constructible__has_nothrow_assign__has_nothrow_move_assign__has_nothrow_copy__has_nothrow_constructor__has_trivial_assign__has_trivial_move_assign__has_trivial_copy__has_trivial_constructor__has_trivial_move_constructor__has_trivial_destructor__has_virtual_destructor__is_abstract__is_base_of__is_class__is_convertible_to__is_empty__is_enum__is_final__is_literal__is_literal_type__is_pod__is_polymorphic__is_trivial__is_union__is_trivially_constructible__is_trivially_copyable__is_trivially_assignable__underlying_type__is_lvalue_expr__is_rvalue_expr__is_arithmetic__is_floating_point__is_integral__is_complete_type__is_void__is_array__is_function__is_reference__is_lvalue_reference__is_rvalue_reference__is_fundamental__is_object__is_scalar__is_compound__is_pointer__is_member_object_pointer__is_member_function_pointer__is_member_pointer__is_const__is_volatile__is_standard_layout__is_signed__is_unsigned__is_same__is_convertible__array_rank__array_extent__private_extern____module_private____declspec__cdecl__stdcall__fastcall__thiscall__vectorcallcentergloballycoherentsampler_stateindicesverticesprimitivespayloadTechnique__builtin_omp_required_simd_align__pascal__fp16__alignof____asm__asm____attribute____complex__complex____const__const____decltype__imag____inline__inline____nullptr__real____restrict__restrict____signed__signed____typeof__typeof____volatile__volatile___Nonnull_Nullable_Null_unspecified__builtin_convertvector__char16_t__char32_tasfloat16asint16asuint16GetAttributeAtVertexInterlockedCompareStoreFloatBitwiseInterlockedCompareExchangeFloatBitwisesource_markAddUint64NonUniformResourceIndexWaveIsFirstLaneWaveGetLaneIndexWaveGetLaneCountWaveActiveAnyTrueWaveActiveAllTrueWaveActiveAllEqualWaveActiveBallotWaveReadLaneAtWaveRe"
+      },
+      {
+        "address": "0x140deeaf0",
+        "references": [
+          {
+            "from": "0x14021be50",
+            "function": "sub_14021be10"
+          },
+          {
+            "from": "0x14028321d",
+            "function": "sub_1402825c0"
+          },
+          {
+            "from": "0x1405ea12d",
+            "function": "sub_1405ea110"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Layout"
+      },
+      {
+        "address": "0x140def217",
+        "references": [
+          {
+            "from": "0x1404a91c1",
+            "function": "sub_1404a91a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "LayoutError"
+      },
+      {
+        "address": "0x140df2758",
+        "references": [
+          {
+            "from": "0x140df27e0",
+            "function": null
+          },
+          {
+            "from": "0x140df27f8",
+            "function": null
+          },
+          {
+            "from": "0x140df2810",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "C:\\Users\\windows\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\winit-0.29.15\\src\\platform_impl\\windows\\keyboard_layout.rs"
+      },
+      {
+        "address": "0x140f66db2",
+        "references": [],
+        "section": ".rdata",
+        "text": "GetKeyboardLayout"
+      }
+    ],
+    "total": 143
+  },
+  "summary": "143 strings match \"layout\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 143,
+    "total": 143
+  },
+  "locations": [],
+  "links": []
+}

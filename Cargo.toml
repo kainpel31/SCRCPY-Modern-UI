@@ -1,0 +1,38 @@
+[package]
+name = "scrccpy-modern-ui"
+version = "1.1.9"
+edition = "2021"
+description = "Turn your keyboard, mouse and controller into touches on your phone"
+license = "MIT"
+
+[dependencies]
+eframe = { version = "0.27", features = ["default", "accesskit", "persistence", "wgpu"] }
+egui = "0.27"
+egui_extras = "0.27"
+egui-phosphor = "2.0.21"
+image = { version = "0.24", features = ["png"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.0", features = ["full"] }
+reqwest = { version = "0.11", features = ["json", "rustls-tls"] }
+uuid = { version = "1.0", features = ["v4", "serde"] }
+anyhow = "1.0"
+thiserror = "1.0"
+directories = "5.0"
+rqrr = "0.4"
+walkdir = "2.0"
+chrono = { version = "0.4", features = ["serde"] }
+
+[profile.release]
+lto = true
+opt-level = 3
+codegen-units = 1
+strip = true
+
+[profile.dev]
+opt-level = 0
+debug = true
+
+[[bin]]
+name = "scrcpy-modern-ui"
+path = "src/main.rs"

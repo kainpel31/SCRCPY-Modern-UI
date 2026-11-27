@@ -1,0 +1,56 @@
+{
+  "id": "ev_10328d5adac8ed039cba6d39e55c64375d39433c80ecf85e7375414bbe0c8a0e",
+  "subject": {
+    "kind": "pe",
+    "sha256": "ed7869ce32f9c393e4ebd08e6f430e5aea56d684cde1ceb0e34d43b56c7a466f",
+    "name": "aimllama.exe"
+  },
+  "operation": "core_evidence_browse",
+  "params": {
+    "show": {
+      "kind": "function-part",
+      "name": "pseudocode"
+    },
+    "source": {
+      "evidence_id": "ev_587be35e41a32f50d79c3174edab31851240282702ed3412a393c77025cafe15",
+      "kind": "saved"
+    }
+  },
+  "result": {
+    "coverage": {
+      "at_end": false,
+      "examined": 4096,
+      "next_offset": 4096,
+      "status": "page",
+      "total": 873550
+    },
+    "from_evidence": "ev_587be35e41a32f50d79c3174edab31851240282702ed3412a393c77025cafe15",
+    "from_tool": "native_function_study",
+    "shown": {
+      "list": "pseudocode",
+      "offset": 0,
+      "text": "int64_t sub_1409da280()\n{\n    eax = 0x6088;\n    rax = sub_1409d1890();\n    rbp = &stack_80;\n    __asm(\"movaps [rbp+0x5ff0], xmm10\");\n    __asm(\"movaps [rbp+0x5fe0], xmm9\");\n    __asm(\"movaps [rbp+0x5fd0], xmm8\");\n    __asm(\"movaps [rbp+0x5fc0], xmm7\");\n    __asm(\"movaps [rbp+0x5fb0], xmm6\");\n    arg_5fa8 = -2;\n    arg_5f98 = rdx;\n    r14 = rcx;\n    rax = \"devices-l\";\n    arg_5bd0 = rax;\n    arg_5bd8 = 7;\n    arg_5be0 = 0;\n    arg_5c58 = 0xffffffff;\n    arg_5ab0 = -1;\n    arg_5ac8 = -1;\n    arg_5bf0 = 0;\n    arg_5c00 = 0;\n    arg_5c10 = 0;\n    arg_5ae0 = -1;\n    arg_5af8 = -1;\n    arg_5b10 = -1;\n    arg_5b28 = -1;\n    arg_5b40 = -1;\n    arg_5b58 = -1;\n    arg_59d8 = 0;\n    arg_59e0 = 8;\n    __asm(\"xorps xmm0, xmm0\");\n    __asm(\"movups [rbp+0x59e8], xmm0\");\n    arg_59f8 = 4;\n    __asm(\"movups [rbp+0x5a00], xmm0\");\n    arg_5a10 = 8;\n    arg_5a18 = 0;\n    arg_5b70 = -1;\n    arg_5b88 = -1;\n    arg_5ba0 = -1;\n    arg_59a0 = 0;\n    arg_5bb8 = -1;\n    arg_5c5c = 0;\n    arg_5a20 = 0;\n    arg_5a28 = 8;\n    __asm(\"movups [rbp+0x5a30], xmm0\");\n    arg_5a40 = 8;\n    __asm(\"movups [rbp+0x5a48], xmm0\");\n    arg_5a58 = 8;\n    __asm(\"movups [rbp+0x5a60], xmm0\");\n    arg_5a70 = 8;\n    arg_5a78 = 0;\n    arg_5c20 = 0;\n    arg_59b0 = 1;\n    arg_59b8 = 0;\n    arg_5c30 = 0;\n    arg_5c40 = 0;\n    arg_59c0 = -1;\n    arg_5c64 = 0;\n    arg_5c50 = 0;\n    arg_5a80 = 0;\n    arg_5a88 = 8;\n    __asm(\"movups [rbp+0x5a90], xmm0\");\n    arg_5aa0 = 8;\n    arg_5aa8 = 0;\n    arg_5c70 = 0;\n    arg_5c78 = 1;\n    arg_5c80 = 0;\n    stack_20 = 1;\n    sub_1409d2ee0(&arg_5c70, 0, 0x1a, 1);\n    rdx = &arg_5c78;\n    rax = arg_5c78;\n    rcx = arg_5c80;\n    __asm(\"movups xmm0, [0x140a615e7]\");\n    __asm(\"movups [rax+rcx+0xa], xmm0\");\n    __asm(\"movups xmm0, [0x140a615dd]\");\n    __asm(\"movups [rax+rcx], xmm0\");\n    rcx += 0x1a;\n    arg_5c80 = rcx;\n    rax = arg_5c70;\n    __asm(\"movups xmm0, [rdx]\");\n    __asm(\"movaps [rbp+0x5390], xmm0\");\n    if (rax != -1) {\n        __asm(\"movaps xmm0, [rbp+0x5390]\");\n        __asm(\"movaps [rbp+0x5c70], xmm0\");\n    }\n    arg_5ae0 = rax;\n    __asm(\"movaps xmm0, [rbp+0x5c70]\");\n    __asm(\"movups [rbp+0x5ae8], xmm0\");\n    rdi = &arg_5b10;\n    memcpy@thunk(&arg_5c70, &arg_59a0, 0x158);\n    arg_5dc8 = -1;\n    memcpy@thunk(&arg_5de0, rdi, 0x158);\n    memcpy@thunk(&arg_59a0, arg_5f98, 0x2c8);\n    if (arg_59b0 == 1) {\n        rax = arg_59b8;\n        if (arg_5c70 == 0) {\n            arg_5c70 = 1;\n            arg_5c78 = rax;\n        }\n        rax++;\n        arg_59b8 = rax;\n    }\n    rsi = arg_5a60;\n    if (rsi == arg_5a50) {\n        sub_140a0d2d0(&arg_5a50);\n    }\n    rcx = rsi * 0x2c8;\n    rcx += arg_5a58;\n    memcpy@thunk(rcx, &arg_5c70, 0x2c8);\n    rsi++;\n    arg_5a60 = rsi;\n    memcpy@thunk(&arg_5390, &arg_59a0, 0x2c8);\n    rax = \"doctor\";\n    arg_5bd0 = rax;\n    arg_5bd8 = 6;\n    arg_5be0 = 0;\n    arg_5c58 = 0xffffffff;\n    arg_5ab0 = -1;\n    arg_5ac8 = -1;\n    arg_5bf0 = 0;\n    arg_5c00 = 0;\n    arg_5c10 = 0;\n    arg_5ae0 = -1;\n    arg_5af8 = -1;\n    arg_5b10 = -1;\n    arg_5b28 = -1;\n    arg_5b40 = -1;\n    arg_5b58 = -1;\n    arg_59d8 = 0;\n    arg_59e0 = 8;\n    __asm(\"xorps xmm0, xmm0\");\n    __asm(\"movups [rbp+0x59e8], xmm0\");\n    arg_59f8 = 4;\n    __asm(\"movups [rbp+0x5a00], xmm0\");\n    arg_5a10 = 8;\n    arg_5a18 = 0;\n    arg_5b70 = -1;\n    arg_5b88 = -1;\n    arg_5ba0 = -1;\n    arg_59a0 = 0;\n    arg_5bb8 = -1;\n    arg_5c5c = 0;\n    arg_5a20 = 0;\n    arg_5a28 = 8;\n    __asm(\"movups [rbp+0x5a30], xmm0\");\n    arg_5a40 = 8;\n    __asm(\"movups [rbp+0x5a48], xmm0\");\n    arg_5a58 = 8;\n    __asm(\"movups [rbp+0x5a60], xmm0\");\n    arg_5a70 = 8;\n    arg_5a78 = 0;\n    arg_5c20 = 0;\n    arg_59b0 = 1;\n    arg_59b8 = 0;\n    arg_5c30 = 0;\n    arg_5c40 = 0;\n    arg_59c0 = -1;\n    arg_5c64 = 0;\n    arg_5c50 = 0;\n    arg_5a80 = 0;\n    arg_5a88 = 8;\n    __asm(\"movups [rbp+0x5a90], xmm0\");\n    arg_5aa0 = 8;\n    arg_5aa8 = 0;\n    arg_5c70 = 0;\n    arg_5c78 = 1;\n    arg_5c80 = 0;\n    stack_20 = 1;\n    sub_1409d2ee0(&arg_5c70, 0, 0x30, 1);\n    rax = arg_5c78;\n    rcx = arg_5c80;\n    __asm(\"movups xmm0, [0x140a61617]\");\n    __asm(\"movups [rax+rcx+0x20], xmm0\");\n    ",
+      "total_utf16_units": 873550
+    }
+  },
+  "summary": "Part of native_function_study evidence (page).",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "partial",
+    "examined": 4096,
+    "total": 873550,
+    "next_offset": 4096
+  },
+  "locations": [],
+  "links": [
+    "ev_587be35e41a32f50d79c3174edab31851240282702ed3412a393c77025cafe15"
+  ]
+}

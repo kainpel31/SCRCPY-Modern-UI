@@ -1,0 +1,58 @@
+{
+  "id": "ev_99dd03c4e72f253a5c146d0c8e9ce801f87cc0f53049a81d0d4f67bc496239b0",
+  "subject": {
+    "kind": "pe",
+    "sha256": "ed7869ce32f9c393e4ebd08e6f430e5aea56d684cde1ceb0e34d43b56c7a466f",
+    "name": "aimllama.exe"
+  },
+  "operation": "native_function_show",
+  "params": {
+    "function": "0x1409d1864"
+  },
+  "result": {
+    "basic_blocks": 1,
+    "body_ranges": [
+      [
+        "0x1409d1864",
+        "0x1409d1876"
+      ]
+    ],
+    "callers": 0,
+    "calls_out": 2,
+    "default_name": "entry",
+    "discovered_by": "entry_point",
+    "end": "0x1409d1876",
+    "entry": "0x1409d1864",
+    "instructions": 4,
+    "jump_tables": [],
+    "name": "entry",
+    "name_source": "entry_point",
+    "returns": false,
+    "signature": "int64_t entry()",
+    "size": 18,
+    "tail_calls": 1,
+    "thunk_of": null,
+    "truncated": false,
+    "unresolved_indirect_jumps": 0
+  },
+  "summary": "entry at 0x1409d1864: 18 bytes in 1 blocks.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x1409d1864"
+    }
+  ],
+  "links": []
+}

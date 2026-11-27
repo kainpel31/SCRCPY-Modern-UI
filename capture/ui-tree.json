@@ -1,0 +1,29 @@
+{
+  "nodes": [
+    {
+      "class": "Window Class",
+      "depth": 0,
+      "frame": {
+        "h": 760,
+        "w": 1280,
+        "x": 156,
+        "y": 156
+      },
+      "role": "Window",
+      "title": "Aimllama"
+    },
+    {
+      "class": "Winit Thread Event Target",
+      "depth": 0,
+      "frame": {
+        "h": 16,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "role": "Pane"
+    }
+  ],
+  "truncated": false,
+  "windows": 2
+}
