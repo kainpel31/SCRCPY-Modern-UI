@@ -1,7 +1,0 @@
-D:\Codingan Project\CA-AIMllama\app\target\debug\build\pkg-config/c0f03c8106c943d8\out\pkg_config-c0f03c8106c943d8.d: C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pkg-config-0.3.34\src\lib.rs
-
-D:\Codingan Project\CA-AIMllama\app\target\debug\build\pkg-config/c0f03c8106c943d8\out\libpkg_config-c0f03c8106c943d8.rlib: C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pkg-config-0.3.34\src\lib.rs
-
-D:\Codingan Project\CA-AIMllama\app\target\debug\build\pkg-config/c0f03c8106c943d8\out\libpkg_config-c0f03c8106c943d8.rmeta: C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pkg-config-0.3.34\src\lib.rs
-
-C:\Users\RianAnggara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pkg-config-0.3.34\src\lib.rs:

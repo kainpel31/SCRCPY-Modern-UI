@@ -1,1 +1,0 @@
-Initial commit: Aimllama Scrcpy Frontend with GitHub Actions build workflow

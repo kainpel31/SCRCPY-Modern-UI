@@ -98,3 +98,8 @@ Evidence ev_dcf039428e5469d32f058d0bfc43c4b41f1916beacd140da895f22aedad529f2.
 ## Ghidra
 
 Ghidra couldn't analyse D:\Aimllama\aimllama.exe (could not start Ghidra: Ghidra's analysis failed; see C:\Users\RianAnggara\AppData\Roaming\craft-anything\engines\ghidra-cache\ed7869ce32f9c393-f2dfab6faedc84f0.log), so decompiling uses the built-in decompiler.
+
+## How it looks running
+
+capture/window.png is a picture of its window 15 seconds after it started: match its layout, colours and proportions.
+capture/ui-tree.json lists the controls in its windows at that moment, in order (role, title, identifier, value, position and size in pixels): use it for the names, order and placement of its menus, buttons and fields.
