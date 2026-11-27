@@ -1,0 +1,87 @@
+{
+  "id": "ev_6991304a96059ccd8ab19aebd5c9d3237b1afa2c5133bf7fee55c67c5c7d8d3d",
+  "subject": {
+    "kind": "pe",
+    "sha256": "ed7869ce32f9c393e4ebd08e6f430e5aea56d684cde1ceb0e34d43b56c7a466f",
+    "name": "aimllama.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "sub_1401b1690"
+  },
+  "result": {
+    "calls": [
+      "GetProcessHeap",
+      "HeapFree",
+      "memcpy@thunk",
+      "sub_140221df0",
+      "sub_1402d65f0",
+      "sub_1405c12b0",
+      "sub_1405c6b10",
+      "sub_1405c8400",
+      "sub_1405ddeb0",
+      "sub_1409fe900",
+      "sub_1409ff810",
+      "sub_140a0727e"
+    ],
+    "engine": "clean-room lifter",
+    "entry": "0x1401b1690",
+    "function": "sub_1401b1690",
+    "gotos": 1,
+    "inline_asm": 12,
+    "pseudo_code": "int64_t sub_1401b1690(int64_t rcx)\n{\n    rbp = &stack_80;\n    arg_48 = -2;\n    sub_140221df0(&var_60, rcx);\n    rax = var_60;\n    rsi = var_58;\n    var_10 = rax;\n    if (rax == -1) {\n        var_48 = rsi;\n        arg_46 = 1;\n        sub_1405c8400(&var_8);\n        __asm(\"movups xmm0, [rbp-8]\");\n        __asm(\"movups xmm1, [rbp+8]\");\n        __asm(\"movups xmm2, [rbp+0x18]\");\n        __asm(\"movaps [rbp-0x20], xmm2\");\n        __asm(\"movaps [rbp-0x30], xmm1\");\n        __asm(\"movaps [rbp-0x40], xmm0\");\n        rax = \"serializing settings\";\n        var_8 = rax;\n        arg_0 = 0x14;\n        arg_8 = rsi;\n        arg_46 = 0;\n        sub_1409ff810(&var_8, &var_40);\n        return rax;\n    } else {\n        arg_28 = rsi;\n        rsi = var_50;\n        arg_47 = 0;\n        sub_1402d65f0(&var_40);\n        r14 = var_38;\n        rdi = var_30;\n        arg_30 = r14;\n        if (rdi == 0) {\n            ebx = 1;\nlabel_1401b1775:\n            var_8 = rdi;\n            arg_0 = rbx;\n            arg_8 = rdi;\n            arg_10 = 0;\n            sub_1405c6b10(&var_8, \"settings.yaml\", 13);\n            rax = var_8;\n            arg_38 = rax;\n            rbx = arg_0;\n            rdi = arg_8;\n            if (var_40 != 0) {\n                rax = GetProcessHeap();\n                HeapFree(rax, 0, arg_30);\n            }\n            arg_30 = rbx;\n            rax = sub_1405ddeb0(rbx, rdi, arg_28, rsi);\n            rdi = rax;\n            rsi = arg_28;\n            if (var_10 != 0) {\n                rax = GetProcessHeap();\n                HeapFree(rax, 0, rsi);\n            }\n            rsi = arg_30;\n            if (arg_38 != 0) {\n                rax = GetProcessHeap();\n                HeapFree(rax, 0, rsi);\n            }\n            if (rdi == 0) {\n                eax = 0;\n            } else {\n                arg_38 = rdi;\n                arg_45 = 1;\n                sub_1405c8400(&var_8);\n                __asm(\"movups xmm0, [rbp-8]\");\n                __asm(\"movups xmm1, [rbp+8]\");\n                __asm(\"movups xmm2, [rbp+0x18]\");\n                __asm(\"movaps [rbp-0x20], xmm2\");\n                __asm(\"movaps [rbp-0x30], xmm1\");\n                __asm(\"movaps [rbp-0x40], xmm0\");\n                rax = \"writing settings.yaml\";\n                var_8 = rax;\n                arg_0 = 0x15;\n                rax = arg_38;\n                arg_8 = rax;\n                arg_45 = 0;\n                sub_1409fe900(&var_8, &var_40);\n            }\n            return rax;\n        } else {\n            rax = sub_1405c12b0(0, rdi);\n            if (rax == 0) {\n                sub_140a0727e(1, rdi);\n                __halt(); /* stops here */\n            } else {\n                rbx = rax;\n                memcpy@thunk(rax, r14, rdi);\n                goto label_1401b1775;\n            }\n        }\n    }\n}\n",
+    "signature": "int64_t sub_1401b1690(int64_t rcx)",
+    "strings": [
+      "serializing settings",
+      "settings.yaml",
+      "writing settings.yaml"
+    ],
+    "structured": false
+  },
+  "summary": "Pseudo-C for sub_1401b1690 (96 lines, partly unstructured).",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "register_level",
+      "message": "variables are machine registers and stack slots; types are not recovered"
+    },
+    {
+      "code": "calling_convention_assumed",
+      "message": "call arguments follow the usual x86_64 convention and may be wrong for unusual functions"
+    },
+    {
+      "code": "conditions_from_flags",
+      "message": "branch conditions are rebuilt from the last compare and may be approximate"
+    },
+    {
+      "code": "unstructured_flow",
+      "message": "1 gotos remain where the control flow isn't a simple if/loop"
+    },
+    {
+      "code": "inline_asm",
+      "message": "12 instructions have no C rule and are shown as __asm(...)"
+    },
+    {
+      "code": "deep_engine_unavailable",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: Ghidra's analysis failed; see C:\\Users\\RianAnggara\\AppData\\Roaming\\craft-anything\\engines\\ghidra-cache\\ed7869ce32f9c393-f2dfab6faedc84f0.log). So this came from the built-in decompiler, which is less exact."
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x1401b1690"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

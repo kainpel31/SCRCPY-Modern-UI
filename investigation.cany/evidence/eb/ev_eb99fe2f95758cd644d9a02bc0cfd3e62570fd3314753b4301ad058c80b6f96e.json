@@ -1,0 +1,498 @@
+{
+  "id": "ev_eb99fe2f95758cd644d9a02bc0cfd3e62570fd3314753b4301ad058c80b6f96e",
+  "subject": {
+    "kind": "pe",
+    "sha256": "ed7869ce32f9c393e4ebd08e6f430e5aea56d684cde1ceb0e34d43b56c7a466f",
+    "name": "aimllama.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "scrcpy"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x140a61a02",
+        "references": [
+          {
+            "from": "0x1409e2620",
+            "function": "sub_1409da280"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Smoke-test the scrcpy control socket: inject a scripted touch sequence (tap, held swipe, two-finger pinch) — no keyboard/mouse hook"
+      },
+      {
+        "address": "0x140a69b74",
+        "references": [
+          {
+            "from": "0x140a69c70",
+            "function": null
+          },
+          {
+            "from": "0x140a69ca0",
+            "function": null
+          },
+          {
+            "from": "0x140a69cf8",
+            "function": null
+          },
+          {
+            "from": "0x140a9a6a0",
+            "function": null
+          },
+          {
+            "from": "0x140a9a6b8",
+            "function": null
+          },
+          {
+            "from": "0x140a9a6d0",
+            "function": null
+          },
+          {
+            "from": "0x140a9a6e8",
+            "function": null
+          },
+          {
+            "from": "0x140aa0e28",
+            "function": null
+          },
+          {
+            "from": "0x140aa0f10",
+            "function": null
+          },
+          {
+            "from": "0x140aa42d8",
+            "function": null
+          },
+          {
+            "from": "0x140aa4388",
+            "function": null
+          },
+          {
+            "from": "0x140aa43e8",
+            "function": null
+          },
+          {
+            "from": "0x140aa4618",
+            "function": null
+          },
+          {
+            "from": "0x140aa4a20",
+            "function": null
+          },
+          {
+            "from": "0x140aa4a38",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "src\\stream\\scrcpy.rs"
+      },
+      {
+        "address": "0x140a9a68b",
+        "references": [
+          {
+            "from": "0x1401288ee",
+            "function": "sub_140128570"
+          }
+        ],
+        "section": ".rdata",
+        "text": "scrcpy.exe"
+      },
+      {
+        "address": "0x140a9a695",
+        "references": [
+          {
+            "from": "0x1401289b1",
+            "function": "sub_140128570"
+          }
+        ],
+        "section": ".rdata",
+        "text": "scrcpy"
+      },
+      {
+        "address": "0x140aa0996",
+        "references": [
+          {
+            "from": "0x1400e1bac",
+            "function": "sub_1400e1780"
+          },
+          {
+            "from": "0x1400e1da6",
+            "function": "sub_1400e1780"
+          },
+          {
+            "from": "0x1400e2429",
+            "function": "sub_1400e2310"
+          },
+          {
+            "from": "0x1400e255c",
+            "function": "sub_1400e24c0"
+          },
+          {
+            "from": "0x1400e2742",
+            "function": "sub_1400e25f0"
+          },
+          {
+            "from": "0x1402bf67c",
+            "function": "sub_1402bede0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "scrcpy control socket write failed — server gone?"
+      },
+      {
+        "address": "0x140aa3f91",
+        "references": [],
+        "section": ".rdata",
+        "text": "[ok] scrcpy-server found ("
+      },
+      {
+        "address": "0x140aa3fd6",
+        "references": [
+          {
+            "from": "0x1402c4dce",
+            "function": "sub_1402c4930"
+          }
+        ],
+        "section": ".rdata",
+        "text": "[--] scrcpy-server not found — install scrcpy or set $AIMLLAMA_SCRCPY_SERVER; `start` runs headless until then\n"
+      },
+      {
+        "address": "0x140aa41f0",
+        "references": [
+          {
+            "from": "0x1401285a1",
+            "function": "sub_140128570"
+          }
+        ],
+        "section": ".rdata",
+        "text": "AIMLLAMA_SCRCPY_SERVER"
+      },
+      {
+        "address": "0x140aa4206",
+        "references": [
+          {
+            "from": "0x1401286f9",
+            "function": "sub_140128570"
+          },
+          {
+            "from": "0x140128796",
+            "function": "sub_140128570"
+          },
+          {
+            "from": "0x140128b43",
+            "function": "sub_140128570"
+          },
+          {
+            "from": "0x140128dd8",
+            "function": "sub_140128570"
+          }
+        ],
+        "section": ".rdata",
+        "text": "scrcpy-server"
+      },
+      {
+        "address": "0x140aa4213",
+        "references": [
+          {
+            "from": "0x140128c0e",
+            "function": "sub_140128570"
+          },
+          {
+            "from": "0x140128ea6",
+            "function": "sub_140128570"
+          },
+          {
+            "from": "0x140128f84",
+            "function": "sub_140128570"
+          }
+        ],
+        "section": ".rdata",
+        "text": "scrcpy-server.jar"
+      },
+      {
+        "address": "0x140aa422f",
+        "references": [
+          {
+            "from": "0x140128d67",
+            "function": "sub_140128570"
+          }
+        ],
+        "section": ".rdata",
+        "text": "scoop/apps/scrcpy/current"
+      },
+      {
+        "address": "0x140aa43da",
+        "references": [],
+        "section": ".rdata",
+        "text": "scrcpy_"
+      },
+      {
+        "address": "0x140aa440f",
+        "references": [],
+        "section": ".rdata",
+        "text": "scrcpy-server socket '@"
+      },
+      {
+        "address": "0x140aa4462",
+        "references": [
+          {
+            "from": "0x140124177",
+            "function": "sub_1401240a0"
+          },
+          {
+            "from": "0x14012821b",
+            "function": "sub_140128190"
+          }
+        ],
+        "section": ".rdata",
+        "text": "for p in $(pgrep -f com.genymobile.scrcpy); do grep -q aimllama-scrcpy-server /proc/$p/maps 2>/dev/null && kill -9 $p; done"
+      },
+      {
+        "address": "0x140aa44dd",
+        "references": [
+          {
+            "from": "0x140124263",
+            "function": "sub_1401240a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "/data/local/tmp/aimllama-scrcpy-server.jar"
+      },
+      {
+        "address": "0x140aa4531",
+        "references": [
+          {
+            "from": "0x140124a2a",
+            "function": "sub_1401240a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "le.scrcpy.Server4.0"
+      },
+      {
+        "address": "0x140aa4630",
+        "references": [
+          {
+            "from": "0x1402bb86d",
+            "function": "sub_1402bb770"
+          }
+        ],
+        "section": ".rdata",
+        "text": "connecting to the scrcpy control tunnel"
+      },
+      {
+        "address": "0x140aa4668",
+        "references": [
+          {
+            "from": "0x1402c4fa1",
+            "function": "sub_1402c4f30"
+          }
+        ],
+        "section": ".rdata",
+        "text": "5[probe] bootstrapping control socket (scrcpy-server v"
+      },
+      {
+        "address": "0x140aa488a",
+        "references": [],
+        "section": ".rdata",
+        "text": "scrcpy-server v"
+      },
+      {
+        "address": "0x140aa489a",
+        "references": [],
+        "section": ".rdata",
+        "text": "o not found — install scrcpy (it ships the server beside the binary) or set $AIMLLAMA_SCRCPY_SERVER to the jar"
+      },
+      {
+        "address": "0x140aa490b",
+        "references": [
+          {
+            "from": "0x14012445f",
+            "function": "sub_1401240a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "pushing scrcpy-server"
+      },
+      {
+        "address": "0x140aa4923",
+        "references": [],
+        "section": ".rdata",
+        "text": "localabstract:scrcpy_"
+      },
+      {
+        "address": "0x140aa4954",
+        "references": [
+          {
+            "from": "0x1401253ff",
+            "function": "sub_1401240a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "starting scrcpy-server"
+      },
+      {
+        "address": "0x140aaa5cf",
+        "references": [
+          {
+            "from": "0x140274875",
+            "function": "sub_140274710"
+          }
+        ],
+        "section": ".rdata",
+        "text": "scrcpy server"
+      },
+      {
+        "address": "0x140c051b0",
+        "references": [
+          {
+            "from": "0x140c05210",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\stream\\scrcpy.rs:366aimllama::stream::scrcpysrc\\stream\\scrcpy.rs"
+      },
+      {
+        "address": "0x140c08018",
+        "references": [
+          {
+            "from": "0x140c08048",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\stream\\scrcpy.rs:400"
+      },
+      {
+        "address": "0x140c080b0",
+        "references": [
+          {
+            "from": "0x140c080e0",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\stream\\scrcpy.rs:409"
+      },
+      {
+        "address": "0x140c09368",
+        "references": [
+          {
+            "from": "0x140c09398",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\stream\\scrcpy.rs:661"
+      },
+      {
+        "address": "0x140c09400",
+        "references": [
+          {
+            "from": "0x140c09430",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\stream\\scrcpy.rs:891"
+      },
+      {
+        "address": "0x140c09498",
+        "references": [
+          {
+            "from": "0x140c094c8",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\stream\\scrcpy.rs:899"
+      },
+      {
+        "address": "0x140c09530",
+        "references": [
+          {
+            "from": "0x140c09560",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\stream\\scrcpy.rs:910"
+      },
+      {
+        "address": "0x140c095c8",
+        "references": [
+          {
+            "from": "0x140c095f8",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\stream\\scrcpy.rs:912"
+      },
+      {
+        "address": "0x140c09660",
+        "references": [
+          {
+            "from": "0x140c09690",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\stream\\scrcpy.rs:916"
+      },
+      {
+        "address": "0x140c096f8",
+        "references": [
+          {
+            "from": "0x140c09728",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\stream\\scrcpy.rs:920"
+      },
+      {
+        "address": "0x140c09790",
+        "references": [
+          {
+            "from": "0x140c097c0",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "event src\\stream\\scrcpy.rs:894"
+      }
+    ],
+    "total": 35
+  },
+  "summary": "35 strings match \"scrcpy\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 35,
+    "total": 35
+  },
+  "locations": [],
+  "links": []
+}

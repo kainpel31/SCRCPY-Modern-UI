@@ -1,0 +1,42 @@
+{
+  "id": "ev_b58060f14df8d5a602e9749b0872a31a67d16a81332ed24ba78807c973a9cc0c",
+  "subject": {
+    "kind": "pe",
+    "sha256": "ed7869ce32f9c393e4ebd08e6f430e5aea56d684cde1ceb0e34d43b56c7a466f",
+    "name": "aimllama.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "--audio"
+  },
+  "result": {
+    "matches": [],
+    "total": 0
+  },
+  "summary": "0 strings match \"--audio\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 0,
+    "total": 0
+  },
+  "locations": [],
+  "links": []
+}

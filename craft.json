@@ -1,0 +1,26 @@
+{
+  "version": 5,
+  "name": "aimllama",
+  "request": "app yang mirip tapi dengan settingan scrcpy yang lebih fleksibel, seperti qtsrcpy yang memiliki seluruh settingan scrcpy, dan juga saya ingin agar scrcpy yang digunakan aplikasi ini bisa di update menggunakan versi terbaru",
+  "target": {
+    "kind": "local",
+    "path": "D:\\Aimllama\\aimllama.exe"
+  },
+  "stack": "Rust + egui (eframe)",
+  "status": "building",
+  "note": "Building the first version…",
+  "created_ms": 1795781063362,
+  "updated_ms": 1795781970008,
+  "checks": [],
+  "agent_session": "022bd4b0-d9d9-402a-8d45-f59a12b80d73",
+  "agent_session_by": "claude-code",
+  "agent_session_deep": true,
+  "capture_deep": true,
+  "allowed_actions": [
+    "tool:build_command_run"
+  ],
+  "last_reply": "",
+  "asset_budget_usd": 5.0,
+  "generate_assets": false,
+  "decompiled": true
+}

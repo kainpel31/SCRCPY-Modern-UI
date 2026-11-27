@@ -1,0 +1,10 @@
+{
+  "id": "1795781946036-8388-1",
+  "kind": "approval",
+  "title": "Allow: Run a build command",
+  "detail": "Run a build command runs code or changes a device, so it needs your OK first.",
+  "choices": [],
+  "allow_text": false,
+  "action": "tool:build_command_run",
+  "created_ms": 1795781946036
+}
