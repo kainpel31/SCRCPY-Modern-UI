@@ -1,6 +1,6 @@
 use crate::settings::{Settings, ScrcpyPath};
 use crate::scrcpy_options::{ScrcpyOptions, OptionCategory, OptionItem, OptionType};
-use eframe::egui::{self, Ui};
+use eframe::egui::{self};
 use egui::{Color32, RichText, Ui, Widget};
 use std::path::{Path, PathBuf};
 use std::process::{Command, Stdio};
