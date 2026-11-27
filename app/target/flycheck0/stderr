@@ -1,5 +1,87 @@
-error: duplicate key
-  --> Cargo.toml:15:1
-   |
-15 | anyhow = "1.0"
-   | ^^^^^^
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling serde_core v1.0.229
+   Compiling windows_x86_64_msvc v0.52.6
+error: could not compile `windows_x86_64_msvc` (build script) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+   Compiling parking_lot_core v0.9.12
+error: could not compile `quote` (build script) due to 1 previous error
+   Compiling serde v1.0.229
+error: could not compile `proc-macro2` (build script) due to 1 previous error
+   Compiling khronos_api v3.1.0
+error: could not compile `serde_core` (build script) due to 1 previous error
+   Compiling libc v0.2.191
+error: could not compile `parking_lot_core` (build script) due to 1 previous error
+   Compiling getrandom v0.4.3
+error: could not compile `serde` (build script) due to 1 previous error
+   Compiling generic-array v0.14.7
+error: could not compile `khronos_api` (build script) due to 1 previous error
+   Compiling syn v1.0.109
+error: could not compile `getrandom` (build script) due to 1 previous error
+   Compiling icu_normalizer_data v2.4.0
+error: could not compile `generic-array` (build script) due to 1 previous error
+   Compiling icu_properties_data v2.4.0
+error: could not compile `icu_properties_data` (build script) due to 1 previous error
+   Compiling thiserror v1.0.69
+error: could not compile `icu_normalizer_data` (build script) due to 1 previous error
+   Compiling zerocopy v0.8.66
+error: could not compile `syn` (build script) due to 1 previous error
+   Compiling ahash v0.8.14
+error: could not compile `libc` (build script) due to 1 previous error
+   Compiling winapi v0.3.9
+error: could not compile `ahash` (build script) due to 1 previous error
+   Compiling winit v0.30.13
+error: could not compile `thiserror` (build script) due to 1 previous error
+   Compiling naga v22.1.0
+error: could not compile `zerocopy` (build script) due to 1 previous error
+   Compiling crc32fast v1.5.6
+error: could not compile `naga` (build script) due to 1 previous error
+   Compiling ash v0.38.0+1.3.281
+error: could not compile `crc32fast` (build script) due to 1 previous error
+   Compiling khronos-egl v6.0.0
+error: could not compile `winit` (build script) due to 1 previous error
+   Compiling windows_x86_64_msvc v0.48.5
+error: could not compile `winapi` (build script) due to 1 previous error
+   Compiling wgpu-hal v22.0.0
+error: could not compile `ash` (build script) due to 1 previous error
+   Compiling paste v1.0.15
+error: could not compile `windows_x86_64_msvc` (build script) due to 1 previous error
+   Compiling httparse v1.10.1
+error: could not compile `khronos-egl` (build script) due to 1 previous error
+   Compiling rustversion v1.0.23
+error: could not compile `paste` (build script) due to 1 previous error
+   Compiling num-traits v0.2.19
+error: could not compile `wgpu-hal` (build script) due to 1 previous error
+   Compiling wgpu-core v22.1.0
+error: could not compile `num-traits` (build script) due to 1 previous error
+   Compiling native-tls v0.2.18
+error: could not compile `httparse` (build script) due to 1 previous error
+   Compiling document-features v0.2.12
+error: could not compile `rustversion` (build script) due to 1 previous error
+   Compiling memoffset v0.9.1
+error: could not compile `wgpu-core` (build script) due to 1 previous error
+   Compiling glutin v0.32.3
+error: could not compile `native-tls` (build script) due to 1 previous error
+   Compiling wgpu v22.1.0
+error: could not compile `memoffset` (build script) due to 1 previous error
+   Compiling zmij v1.0.23
+error: could not compile `wgpu` (build script) due to 1 previous error
+   Compiling zstd-safe v5.0.2+zstd.1.5.2
+error: could not compile `glutin` (build script) due to 1 previous error
+   Compiling mime_guess2 v2.3.1
+error: could not compile `zmij` (build script) due to 1 previous error
+   Compiling glutin-winit v0.5.0
+error: could not compile `zstd-safe` (build script) due to 1 previous error
+   Compiling serde_json v1.0.154
+error: could not compile `document-features` (lib) due to 1 previous error
+   Compiling rustix v0.38.44
+error: could not compile `serde_json` (build script) due to 1 previous error
+   Compiling multiversion_no_op v1.0.0
+error: could not compile `mime_guess2` (build script) due to 1 previous error
+   Compiling rfd v0.13.0
+error: could not compile `glutin-winit` (build script) due to 1 previous error
+   Compiling anyhow v1.0.105
+error: could not compile `rustix` (build script) due to 1 previous error
+error: could not compile `multiversion_no_op` (lib) due to 1 previous error
+error: could not compile `rfd` (build script) due to 1 previous error
+error: could not compile `anyhow` (build script) due to 1 previous error
